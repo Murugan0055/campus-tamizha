@@ -18,13 +18,15 @@ const AboutandCounter = ({ AnimatedCounter }) => {
                   <img
                     loading="lazy"
                     className="aboutarea__2__img__1"
-                    src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_2.png"
+                    src="https://placehold.co/440x330?text=About+Image+1"
+                    // src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_2.png"
                     alt="education"
                   />
                   <img
                     loading="lazy"
                     className="aboutarea__2__img__2"
-                    src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_3.png"
+                    src="https://placehold.co/440x330?text=About+Image+2"
+                    // src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_3.png"
                     alt="education"
                   />
                   <img

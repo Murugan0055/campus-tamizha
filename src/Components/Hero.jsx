@@ -30,9 +30,9 @@ const Hero = () => {
                 </div>
 
                 <div className="hreobannerarea__button">
-                <Link className="herobannerarea__button__1" to="/apply">
-                   Apply Now
-                 </Link>
+                  <Link className="herobannerarea__button__1" to="/apply">
+                    Apply Now
+                  </Link>
                 </div>
               </div>
             </div>
@@ -46,13 +46,14 @@ const Hero = () => {
                   <img
                     loading="lazy"
                     className="aboutimg__1"
-                    src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_8.png"
+                    src="/images/about_8.png"
                     alt="aboutimg"
                   />
                   <img
                     loading="lazy"
                     className="aboutimg__2"
-                    src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_1.png"
+                    src="https://placehold.co/440x330?text=Hero+Image+2"
+                    // src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_1.png"
                     alt="aboutimg"
                   />
                 </div>
@@ -65,25 +66,25 @@ const Hero = () => {
           <img
             loading="lazy"
             className="hero__icon__1"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/register/register__2.png"
+            src="/images/register__2.png"
             alt="photo"
           />
           <img
             loading="lazy"
             className="hero__icon__2"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/herobanner/herobanner__6.png"
+            src="/images/herobanner__6.png"
             alt="photo"
           />
           <img
             loading="lazy"
             className="hero__icon__3"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/herobanner/herobanner__7.png"
+            src="/images/herobanner__7.png"
             alt="photo"
           />
           <img
             loading="lazy"
             className="hero__icon__4"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/herobanner/herobanner__7.png"
+            src="/images/herobanner__7.png"
             alt="photo"
           />
         </div>

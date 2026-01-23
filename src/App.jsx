@@ -40,7 +40,7 @@ function App() {
   //   applyTheme(newTheme);
   // };
 
-  
+
 
   return (
     <>
@@ -49,7 +49,7 @@ function App() {
           <div id="back__circle_loader"></div>
           <div className="back__loader_logo">
             <img
-              src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/pre.png"
+              src="/images/pre.png"
               alt="Loading"
             />
           </div>
@@ -58,17 +58,17 @@ function App() {
 
       {!loading && (
         <>
-          <NavHeader  />          {/*  theme={theme} toggleTheme={toggleTheme} */}
+          <NavHeader />          {/*  theme={theme} toggleTheme={toggleTheme} */}
 
           {/* ROUTES */}
           <Routes>
-          <Route path="/" element={<Home />} />      {/*  theme={theme} toggleTheme={toggleTheme} */}
+            <Route path="/" element={<Home />} />      {/*  theme={theme} toggleTheme={toggleTheme} */}
             <Route path="/apply" element={<ApplyForm />} />
           </Routes>
 
-      
+
           <Footer />
-          
+
         </>
       )}
     </>

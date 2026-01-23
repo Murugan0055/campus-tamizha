@@ -14839,7 +14839,7 @@ Dark Mode
 /********* Header **************/
 
      .headerarea__has__dropdown.active {
-          color: #FF6B35 !important;
+          color: var(--primaryColor)!important;
           font-weight: 600;
         }
         
@@ -14850,7 +14850,7 @@ Dark Mode
           left: 0;
           width: 100%;
           height: 2px;
-          background-color: #FF6B35;
+          background-color: var(--primaryColor);
         }
         
         .headerarea__has__dropdown {

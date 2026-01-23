@@ -13,7 +13,7 @@ const PopulerSection = () => {
               <div className="service__animate__shape__1">
                 <img
                   loading="lazy"
-                  src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/service/service__shape__1.png"
+                  src="/images/service__shape__1.png"
                   alt=""
                 />
               </div>
@@ -62,7 +62,7 @@ const PopulerSection = () => {
               <div className="service__animate__shape__2">
                 <img
                   loading="lazy"
-                  src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/service/service__shape__bg__1.png"
+                  src="/images/service__shape__bg__1.png"
                   alt=""
                 />
               </div>

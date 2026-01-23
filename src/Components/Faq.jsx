@@ -56,63 +56,61 @@ const Faq = () => {
       {/* about__section__3__start */}
       <div className="aboutarea__3 testimonial__area__2 sp_bottom_90 sp_top_120">
         <div className="container">
-<div className="row">
-  {/* LEFT SIDE */}
-  <div className="col-xl-4 col-lg-4 col-md-12">
-    <div className="section__title aboutarea__3__section__title">
-      <div className="default__small__button">FAQs</div>
-      <h2>
-        Frequently Asked <br /> Questions
-      </h2>
-      <p className="mt-3">
-        Find answers to common questions about college admissions, counselling,
-        and how Campus Tamizha helps students.
-      </p>
-      {/* <div class="aboutarea__3__button">
+          <div className="row">
+            {/* LEFT SIDE */}
+            <div className="col-xl-4 col-lg-4 col-md-12">
+              <div className="section__title aboutarea__3__section__title">
+                <div className="default__small__button">FAQs</div>
+                <h2>
+                  Frequently Asked <br /> Questions
+                </h2>
+                <p className="mt-3">
+                  Find answers to common questions about college admissions, counselling,
+                  and how Campus Tamizha helps students.
+                </p>
+                {/* <div class="aboutarea__3__button">
       <a className="default__button mt-4" href="/contact">
         Contact Support <i className="icofont-long-arrow-right"></i>
       </a>
       </div> */}
-    </div>
-  </div>
-
-  {/* RIGHT SIDE – FAQs */}
-  <div className="col-xl-8 col-lg-8 col-md-12">
-    <div className="row faq__row">
-
-      {faqData.map((faq, index) => (
-        <div
-          key={index}
-          className="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-4"
-        >
-          <div
-            className={`faq__card ${
-              activeIndex === index ? "active" : ""
-            }`}
-            onClick={() => toggleFaq(index)}
-          >
-            <div className="faq__header">
-              <p>{faq.question}</p>
-              <span className="faq__icon">
-                <i
-                  className={`fa-solid ${
-                    activeIndex === index ? "fa-minus" : "fa-plus"
-                  }`}
-                ></i>
-              </span>
+              </div>
             </div>
 
-            {activeIndex === index && (
-              <div className="faq__body">
-                <p>{faq.answer}</p>
+            {/* RIGHT SIDE – FAQs */}
+            <div className="col-xl-8 col-lg-8 col-md-12">
+              <div className="row faq__row">
+
+                {faqData.map((faq, index) => (
+                  <div
+                    key={index}
+                    className="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-4"
+                  >
+                    <div
+                      className={`faq__card ${activeIndex === index ? "active" : ""
+                        }`}
+                      onClick={() => toggleFaq(index)}
+                    >
+                      <div className="faq__header">
+                        <p>{faq.question}</p>
+                        <span className="faq__icon">
+                          <i
+                            className={`fa-solid ${activeIndex === index ? "fa-minus" : "fa-plus"
+                              }`}
+                          ></i>
+                        </span>
+                      </div>
+
+                      {activeIndex === index && (
+                        <div className="faq__body">
+                          <p>{faq.answer}</p>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                ))}
               </div>
-            )}
+            </div>
           </div>
-        </div>
-      ))}
-    </div>
-  </div>
-</div>
 
         </div>
 
@@ -121,19 +119,19 @@ const Faq = () => {
           <img
             loading="lazy"
             className="aboutarea__3__img__1"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_6.png"
+            src="/images/about_6.png"
             alt="about"
           />
           <img
             loading="lazy"
             className="aboutarea__3__img__2"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_7.png"
+            src="/images/about_7.png"
             alt="about"
           />
           <img
             loading="lazy"
             className="aboutarea__3__img__3"
-            src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_9.png"
+            src="/images/about_9.png"
             alt="about"
           />
         </div>
