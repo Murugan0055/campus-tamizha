@@ -22,7 +22,7 @@ const PopulerSection = () => {
                 <div className="section__title">
                   <div className="section__title__button">
                     <div className="default__small__button">
-                      Why Campus Tamizha?
+                      Why Campus Thamizha?
                     </div>
                   </div>
 
@@ -37,7 +37,7 @@ const PopulerSection = () => {
 
                 <div className="populerarea__content__2">
                   <p className="populerarea__para__1">
-                    Campus Tamizha simplifies the entire college admission
+                    Campus Thamizha simplifies the entire college admission
                     journey by connecting students with verified institutions,
                     courses, and expert guidance.
                   </p>

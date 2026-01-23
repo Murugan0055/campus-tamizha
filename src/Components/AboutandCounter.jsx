@@ -65,7 +65,7 @@ const AboutandCounter = ({ AnimatedCounter }) => {
               <div className="aboutarea__content__wraper">
                 <div className="aboutarea__button">
                   <div className="default__small__button">
-                    About Campus Tamizha
+                    About Campus Thamizha
                   </div>
                 </div>
 
@@ -77,7 +77,7 @@ const AboutandCounter = ({ AnimatedCounter }) => {
 
                 <div className="aboutarea__para aboutarea__para__2">
                   <p>
-                    Campus Tamizha is a smart admission platform that helps
+                    Campus Thamizha is a smart admission platform that helps
                     students discover colleges, compare courses, and apply
                     seamlessly. We bridge the gap between students and
                     institutions through transparency, guidance, and
@@ -125,7 +125,7 @@ const AboutandCounter = ({ AnimatedCounter }) => {
                       <AnimatedCounter end={5000} duration={2} suffix="+" />
                     </span>
                   </div>
-                  <p>STUDENTS HELPED – CAMPUS TAMIZHA</p>
+                  <p>STUDENTS HELPED – CAMPUS THAMIZHA</p>
                 </div>
               </motion.div>
             </div>

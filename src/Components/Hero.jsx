@@ -14,7 +14,7 @@ const Hero = () => {
               <div className="herobannerarea__content__wraper">
                 <div className="herobannerarea__title">
                   <div className="herobannerarea__small__title">
-                    <span>Campus Tamizha</span>
+                    <span>Campus Thamizha</span>
                   </div>
                   <div className="herobannerarea__title__heading__2">
                     <h2>Your Trusted Platform for College Admissions</h2>
@@ -23,7 +23,7 @@ const Hero = () => {
 
                 <div className="herobannerarea__text">
                   <p>
-                    Campus Tamizha helps students find the right colleges,
+                    Campus Thamizha helps students find the right colleges,
                     courses, and admission opportunities with expert guidance
                     and a smooth application process.
                   </p>

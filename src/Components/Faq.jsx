@@ -2,9 +2,9 @@ import React, { useState } from "react";
 
 const faqData = [
   {
-    question: "What is Campus Tamizha?",
+    question: "What is Campus Thamizha?",
     answer:
-      "Campus Tamizha is a trusted college admission platform helping students choose colleges, courses, and apply with expert guidance."
+      "Campus Thamizha is a trusted college admission platform helping students choose colleges, courses, and apply with expert guidance."
   },
   {
     question: "Can I apply to multiple colleges?",
@@ -17,7 +17,7 @@ const faqData = [
       "Yes. Our professional counsellors guide students from college selection to admission confirmation."
   },
   {
-    question: "Is Campus Tamizha free to use?",
+    question: "Is Campus Thamizha free to use?",
     answer:
       "Yes. Browsing colleges and courses is free. Some premium services may vary."
   },
@@ -37,7 +37,7 @@ const faqData = [
       "Yes. We follow strict data protection policies to keep student information safe."
   },
   {
-    question: "How can I contact Campus Tamizha?",
+    question: "How can I contact Campus Thamizha?",
     answer:
       "You can contact us via phone, email, or through the Contact Support page."
   }
@@ -66,7 +66,7 @@ const Faq = () => {
                 </h2>
                 <p className="mt-3">
                   Find answers to common questions about college admissions, counselling,
-                  and how Campus Tamizha helps students.
+                  and how Campus Thamizha helps students.
                 </p>
                 {/* <div class="aboutarea__3__button">
       <a className="default__button mt-4" href="/contact">

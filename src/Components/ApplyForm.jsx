@@ -72,7 +72,7 @@ const STREAMS = {
   ]
 };
 
-export default function CampusTamizhaForm() {
+export default function CampusThamizhaForm() {
   const [step, setStep] = useState(1);
   const [showCollegeModal, setShowCollegeModal] = useState(false);
   const [formData, setFormData] = useState({
@@ -402,7 +402,7 @@ export default function CampusTamizhaForm() {
     <div className="app-container">
       <div className="main-wrapper">
         <div className="header">
-          <h1 className="main-title">Campus Tamizha</h1>
+          <h1 className="main-title">Campus Thamizha</h1>
           <p className="subtitle">Student Registration Portal</p>
         </div>
 
@@ -1021,7 +1021,7 @@ export default function CampusTamizhaForm() {
               </svg>
             </div>
             <h3 className="modal-title">Application Submitted!</h3>
-            <p className="modal-text">Your Campus Tamizha application has been successfully submitted.</p>
+            <p className="modal-text">Your Campus Thamizha application has been successfully submitted.</p>
             <div className="application-id-box">
               <p className="app-id-label">Application ID</p>
               <p className="app-id-value">#{applicationId}</p>

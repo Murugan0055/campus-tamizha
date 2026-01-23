@@ -55,7 +55,7 @@ const Footer = () => {
                   </h3>
                   <p>
                     Get expert college admission counseling and course guidance
-                    from Campus Tamizha.
+                    from Campus Thamizha.
                   </p>
                 </div>
               </div>
@@ -104,11 +104,11 @@ const Footer = () => {
               <div className="col-xl-4 col-lg-4 col-md-6 col-sm-12">
                 <div className="footerarea__inner footerarea__about__us">
                   <div className="footerarea__heading">
-                    <h3>About Campus Tamizha</h3>
+                    <h3>About Campus Thamizha</h3>
                   </div>
                   <div className="footerarea__content">
                     <p>
-                      Campus Tamizha helps students find the right colleges,
+                      Campus Thamizha helps students find the right colleges,
                       courses, and scholarships across Tamil Nadu with trusted
                       admission guidance.
                     </p>
@@ -238,7 +238,7 @@ const Footer = () => {
                   <a href="/" className="footer-logo-wrap">
                     <img
                       src={campusLogoWhite}
-                      alt="Campus Tamizha Logo"
+                      alt="Campus Thamizha Logo"
                       className="footer-logo"
                       loading="lazy"
                     />
@@ -250,7 +250,7 @@ const Footer = () => {
               <div className="col-xl-6 col-lg-6 col-md-12">
                 <div className="footerarea__copyright__content footerarea__copyright__content__2">
                   <p>
-                    © {new Date().getFullYear()} <span>Campus Tamizha</span>. All Rights Reserved.
+                    © {new Date().getFullYear()} <span>Campus Thamizha</span>. All Rights Reserved.
                   </p>
                 </div>
               </div>
