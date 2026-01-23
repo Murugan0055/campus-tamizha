@@ -69,7 +69,7 @@ const NavHeader = () => {
     <>
       <header>
         <div className={`headerarea headerarea__2 header__sticky header__area ${isScrolled ? 'sticky' : ''}`}>
-          <div className="container desktop__menu__wrapper">
+          <div className="container desktop__menu__wrapper px-5">
             <div className="row">
               <div style={{ flex: '0 0 auto', width: '16.666%' }}>
                 <div className="headerarea__left">

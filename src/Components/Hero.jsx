@@ -52,8 +52,10 @@ const Hero = () => {
                   <img
                     loading="lazy"
                     className="aboutimg__2"
-                    src="https://placehold.co/440x330?text=Hero+Image+2"
-                    // src="https://html.themewin.com/edurcok-preview-tailwind/edurock/assets/images/about/about_1.png"
+                    width={480}
+                    height={350}
+                    // src="https://placehold.co/440x330?text=Hero+Image+2"
+                    src="/images/about_1.png"
                     alt="aboutimg"
                   />
                 </div>
