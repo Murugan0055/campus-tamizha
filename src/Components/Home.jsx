@@ -87,15 +87,15 @@ export default function Home() {                 //    { theme, toggleTheme }
   return (
     <>
       <Helmet>
-        <title>Campus Tamizha | Find Tamil Nadu Colleges</title>
+        <title>Campus Thamizha | Find Tamil Nadu Colleges</title>
         <meta
           name="description"
-          content="Search, compare, and apply to top Tamil Nadu colleges in one place with Campus Tamizha."
+          content="Search, compare, and apply to top Tamil Nadu colleges in one place with Campus Thamizha."
         />
         <link rel="canonical" href="https://campustamizha.com/" />
 
 
-        <meta property="og:title" content="Campus Tamizha" />
+        <meta property="og:title" content="Campus Thamizha" />
         <meta
           property="og:description"
           content="One platform to apply for Tamil Nadu colleges"

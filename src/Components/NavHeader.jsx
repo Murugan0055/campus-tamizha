@@ -75,7 +75,7 @@ const NavHeader = () => {
                 <div className="headerarea__left">
                   <img
                     src={campusLogo}
-                    alt="Campus Tamizha Logo"
+                    alt="Campus Thamizha Logo"
                     className="campus-logo"
                     loading="lazy"
                   />
@@ -163,7 +163,7 @@ const NavHeader = () => {
                 <div className="headerarea__left">
                   <img
                     src={campusLogo}
-                    alt="Campus Tamizha Logo"
+                    alt="Campus Thamizha Logo"
                     className="campus-logo"
                     loading="lazy"
                   />
@@ -205,7 +205,7 @@ const NavHeader = () => {
               <div className="headerarea__left">
                 <img
                   src={campusLogo}
-                  alt="Campus Tamizha Logo"
+                  alt="Campus Thamizha Logo"
                   className="campus-logo"
                   loading="lazy"
                 />
