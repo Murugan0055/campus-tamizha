@@ -4443,10 +4443,11 @@ Popular Area
 .single__service:hover .service__content h3 a:hover {
   color: var(--secondaryColor);
 }
-.single__service:hover .service__content p {
+.single__service:hover .service__content p  {
   color: var(--whiteColor);
 }
-.single__service:hover .service__button a {
+
+.single__service:hover .service__button p {
   color: var(--whiteColor);
 }
 .single__service.ss_margin {
@@ -4570,7 +4571,7 @@ Popular Area
     margin-bottom: 0;
   }
 }
-.service__button a {
+.service__button p {
   font-weight: 500;
   font-size: 14px;
   line-height: 17px;

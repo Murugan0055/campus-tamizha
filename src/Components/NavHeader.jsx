@@ -54,9 +54,15 @@ const NavHeader = () => {
   };
 
   const handleMobileMenuClick = (e, section) => {
+
     e.preventDefault();
     setActiveSection(section);
     setIsMobileMenuOpen(false);
+
+      if (window.location.pathname !== '/') {
+    window.location.href = `/#${section}`;
+    return;
+  }
 
     // Smooth scroll to section
     const element = document.getElementById(section);
@@ -90,7 +96,7 @@ const NavHeader = () => {
                       <li className="mega__menu position-static">
                         <a
                           className={`headerarea__has__dropdown ${isActive('hero') ? 'active' : ''}`}
-                          href="#hero"
+                          href="/"
                           onClick={(e) => handleMenuClick(e, 'hero')}
                         >
                           Home
@@ -224,7 +230,7 @@ const NavHeader = () => {
               <div className="mobile-menu-items">
                 <a
                   className={`mobile-menu-link ${isActive('hero') ? 'active' : ''}`}
-                  href="#hero"
+                  href="/"
                   onClick={(e) => handleMobileMenuClick(e, 'hero')}
                 >
                   Home
