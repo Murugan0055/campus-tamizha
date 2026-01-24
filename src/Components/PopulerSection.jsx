@@ -84,10 +84,10 @@ const PopulerSection = () => {
                     </div>
 
                     <div className="service__button">
-                      <a href="#">
+                      <p>
                         Explore Colleges
                         <i className="icofont-long-arrow-right"></i>
-                      </a>
+                      </p>
                     </div>
                   </div>
 
@@ -102,10 +102,10 @@ const PopulerSection = () => {
                     </div>
 
                     <div className="service__button">
-                      <a href="#">
+                      <p>
                         Compare Courses
                         <i className="icofont-long-arrow-right"></i>
-                      </a>
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -126,10 +126,10 @@ const PopulerSection = () => {
                     </div>
 
                     <div className="service__button">
-                      <a href="#">
+                      <p>
                         Get Guidance
                         <i className="icofont-long-arrow-right"></i>
-                      </a>
+                      </p>
                     </div>
                   </div>
 
@@ -144,10 +144,10 @@ const PopulerSection = () => {
                     </div>
 
                     <div className="service__button">
-                      <a href="/apply">
+                      <p>
                         Apply Online
                         <i className="icofont-long-arrow-right"></i>
-                      </a>
+                      </p>
                     </div>
                   </div>
                 </div>

@@ -129,7 +129,7 @@ const Footer = () => {
                   <div className="footerarea__icon footerarea__icon__2">
                     <ul>
                       <li>
-                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.facebook.com/agamathikalvi/" target="_blank" rel="noopener noreferrer">
                           <i className="fa-brands fa-facebook-f"></i>
                         </a>
                       </li>
@@ -139,7 +139,7 @@ const Footer = () => {
                         </a>
                       </li>
                       <li>
-                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.instagram.com/agamathi_educationals?igsh=MTliamkyYmx1eThvZA==" target="_blank" rel="noopener noreferrer">
                           <i className="fa-brands fa-instagram"></i>
                         </a>
                       </li>
