@@ -85,7 +85,7 @@ const PopulerSection = () => {
 
                     <div className="service__button">
                       <p>
-                        Explore Colleges
+                        Carefully verified institutions you can trust
                         <i className="icofont-long-arrow-right"></i>
                       </p>
                     </div>
@@ -103,7 +103,7 @@ const PopulerSection = () => {
 
                     <div className="service__button">
                       <p>
-                        Compare Courses
+                        Make informed decisions with side-by-side course comparisons.
                         <i className="icofont-long-arrow-right"></i>
                       </p>
                     </div>
@@ -127,7 +127,7 @@ const PopulerSection = () => {
 
                     <div className="service__button">
                       <p>
-                        Get Guidance
+                       Personalized support to guide you at every admission step.
                         <i className="icofont-long-arrow-right"></i>
                       </p>
                     </div>
@@ -145,7 +145,7 @@ const PopulerSection = () => {
 
                     <div className="service__button">
                       <p>
-                        Apply Online
+                        A smooth, hassle-free way to apply to multiple colleges.
                         <i className="icofont-long-arrow-right"></i>
                       </p>
                     </div>
