@@ -2437,11 +2437,42 @@ Mobile Menu
 Hero Banner Area
 -------------------------------*/
 .herobannerarea {
-  background: var(--darkdeep1);
+  /* background: var(--darkdeep1); */
+  background: url("https://static.vecteezy.com/system/resources/previews/027/183/857/large_2x/college-student-walking-to-university-campus-education-banner-concept-free-photo.jpg");
   padding-top: 80px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
   padding-bottom: 140px;
   position: relative;
 }
+/* overlay */
+.herobannerarea::before {
+  content: "";
+  border-radius: 15px;
+  position: absolute;
+  inset: 0;
+  background: rgba(68, 70, 73, 0.55);
+}
+.herobannerarea .row {
+   min-height: 60vh;
+ }
+ 
+ .herobannerarea__content__wraper.text-center {
+   text-align: center;
+   max-width: 800px;
+ }
+ 
+ .herobannerarea__content__wraper.text-center .herobannerarea__title,
+ .herobannerarea__content__wraper.text-center .herobannerarea__text,
+ .herobannerarea__content__wraper.text-center .hreobannerarea__button {
+   text-align: center;
+ }
+ 
+ .herobannerarea__content__wraper.text-center .hreobannerarea__button {
+   justify-content: center;
+ }
+
 @media (min-width: 768px) and (max-width: 991px) {
   .herobannerarea {
     padding-top: 80px;
@@ -2451,6 +2482,7 @@ Hero Banner Area
   .herobannerarea {
     padding-top: 50px;
     padding-bottom: 205px;
+    background-position: right center; 
   }
 }
 .herobannerarea.herobannerarea__2 {
@@ -2573,7 +2605,7 @@ Hero Banner Area
 @media (max-width: 767px) {
   .herobannerarea__icon .hero__icon__1 {
     left: 40%;
-    bottom: 54%;
+    bottom: 45%;
   }
 }
 .herobannerarea__icon .hero__icon__2 {
@@ -14834,6 +14866,26 @@ Dark Mode
     height: 32px;
   }
 }
+.footerarea__newsletter input {
+  background: #1c2340;
+  color: #ffffff;
+  border: 1px solid #3b4cff;
+}
+
+.footerarea__newsletter input:disabled {
+  background: #1c2340;      
+  color: #ffffff;
+  opacity: 0.7;             
+  cursor: not-allowed;
+}
+.footerarea__newsletter input::placeholder {
+  color: #bfc6ff;
+}
+
+.footerarea__newsletter input:disabled::placeholder {
+  color: #bfc6ff;
+}
+
 
 
 
@@ -14858,7 +14910,7 @@ Dark Mode
           position: relative;
           transition: all 0.3s ease;
         }
-                    /* Mobile Menu Overlay */
+         /* Mobile Menu Overlay */
             .mobile-menu-overlay {
               position: fixed;
               top: 0;

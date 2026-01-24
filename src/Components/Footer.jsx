@@ -10,8 +10,8 @@ const Footer = () => {
   const [message, setMessage] = useState('');
 
   // Replace with your actual Google Apps Script URL
-  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbybcb0iSmnnEduzu0ncLItNoToWPzCLeug0fcjO-8sfixEvN5fvDzhsye0wRS0J6Bl0/exec';
-
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwMCuKGh0Cej73xB-o8ITsbxOVxOgHFkW2Y0iKyS1Jdeic5B7xTmNQmP-gVsFYn4FoM/exec';
+                      
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);

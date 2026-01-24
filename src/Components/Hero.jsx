@@ -6,12 +6,12 @@ const Hero = () => {
     <>
       <div className="herobannerarea herobannerarea__box">
         <div className="container">
-          <div className="row">
+          <div className="row justify-content-center align-items-center">
             <div
-              className="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12"
+              className="col-xl-8 col-lg-10 col-md-12 col-sm-12 col-12"
               data-aos="fade-up"
             >
-              <div className="herobannerarea__content__wraper">
+              <div className="herobannerarea__content__wraper text-center mx-auto">
                 <div className="herobannerarea__title">
                   <div className="herobannerarea__small__title">
                     <span>Campus Thamizha</span>
@@ -29,7 +29,7 @@ const Hero = () => {
                   </p>
                 </div>
 
-                <div className="hreobannerarea__button">
+                <div className="hreobannerarea__button justify-content-center">
                   <Link className="herobannerarea__button__1" to="/apply">
                     Apply Now
                   </Link>
@@ -37,7 +37,7 @@ const Hero = () => {
               </div>
             </div>
 
-            <div
+            {/* <div
               className="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12"
               data-aos="fade-up"
             >
@@ -60,7 +60,7 @@ const Hero = () => {
                   />
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
 
