@@ -2634,6 +2634,7 @@ Hero Banner Area
 .herobannerarea__icon .hero__icon__4 {
   bottom: 15%;
   right: 5%;
+  z-index: -1;
 }
 .herobannerarea__icon img {
   position: absolute;
