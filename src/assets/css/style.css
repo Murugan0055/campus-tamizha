@@ -2438,7 +2438,7 @@ Hero Banner Area
 -------------------------------*/
 .herobannerarea {
   /* background: var(--darkdeep1); */
-  background: url("https://static.vecteezy.com/system/resources/previews/027/183/857/large_2x/college-student-walking-to-university-campus-education-banner-concept-free-photo.jpg");
+  background: url("/images/hero-desktop.jpg");
   padding-top: 80px;
   background-repeat: no-repeat;
   background-size: cover;
@@ -2475,14 +2475,16 @@ Hero Banner Area
 
 @media (min-width: 768px) and (max-width: 991px) {
   .herobannerarea {
+    background: url("/images/hero-mobile.jpg");
     padding-top: 80px;
   }
 }
 @media (max-width: 767px) {
   .herobannerarea {
+    background: url("/images/hero-mobile.jpg");
     padding-top: 50px;
     padding-bottom: 205px;
-    background-position: right center; 
+    background-position: center; 
   }
 }
 .herobannerarea.herobannerarea__2 {
@@ -2605,7 +2607,7 @@ Hero Banner Area
 @media (max-width: 767px) {
   .herobannerarea__icon .hero__icon__1 {
     left: 40%;
-    bottom: 45%;
+    bottom: 25%;
   }
 }
 .herobannerarea__icon .hero__icon__2 {
