@@ -46,6 +46,10 @@ const NavHeader = () => {
     e.preventDefault();
     setActiveSection(section);
 
+    if (window.location.pathname !== '/') {
+    window.location.href = `/#${section}`;
+    return;
+   }
 
     const element = document.getElementById(section);
     if (element) {
