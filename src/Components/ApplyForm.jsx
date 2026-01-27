@@ -321,13 +321,6 @@ export default function CampusThamizhaForm() {
     if (step > 1) setStep(step - 1);
   };
 
-  const formatDOB = (isoDate) => {
-    if (!isoDate) return "";
-    const [year, month, day] = isoDate.split("-");
-    return `${day}-${month}-${year}`;
-  };
-
-
   const handleSubmit = async () => {
     if (isSubmitting) return;
     if (!validateStep()) return;
@@ -340,7 +333,7 @@ export default function CampusThamizhaForm() {
         email: formData.email,
         mobile: formData.mobile,
         city: formData.city,
-        dob: formatDOB(formData.dob),
+        dob: formData.dob, // Send date in YYYY-MM-DD format (ISO standard)
         gender: formData.gender,
         sslc_percentage: parseFloat(formData.tenth_percentage),
         hsc_percentage: parseFloat(formData.twelfth_percentage),
