@@ -1,0 +1,1613 @@
+[
+  {
+    "id": 1,
+    "name": "College of Engineering, Guindy (CEG)",
+    "district": "Chennai",
+    "type": "Government",
+    "affiliation": "University",
+    "tneaCode": "1",
+    "rank": 1,
+    "established": "1794",
+    "website": "https://www.annauniv.edu/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Anna_University%2C_Chennai.jpg/1200px-Anna_University%2C_Chennai.jpg",
+    "naac": "A++",
+    "nirf": 12,
+    "totalIntake": 1200,
+    "campus": "134 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 199.5,
+        "BC": 198.5,
+        "MBC": 197,
+        "SC": 185,
+        "ST": 170
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 198,
+        "BC": 197,
+        "MBC": 195,
+        "SC": 180,
+        "ST": 165
+      },
+      "Mechanical Engineering": {
+        "OC": 195,
+        "BC": 193,
+        "MBC": 190,
+        "SC": 170,
+        "ST": 155
+      },
+      "Civil Engineering": {
+        "OC": 192,
+        "BC": 190,
+        "MBC": 187,
+        "SC": 165,
+        "ST": 150
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 196,
+        "BC": 194,
+        "MBC": 192,
+        "SC": 175,
+        "ST": 160
+      },
+      "Information Technology": {
+        "OC": 198.5,
+        "BC": 197.5,
+        "MBC": 196,
+        "SC": 183,
+        "ST": 168
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Madras Institute of Technology (MIT)",
+    "district": "Chennai",
+    "type": "Government",
+    "affiliation": "University",
+    "tneaCode": "2",
+    "rank": 2,
+    "established": "1949",
+    "website": "https://www.annauniv.edu/mit/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 12,
+    "totalIntake": 900,
+    "campus": "60 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 198,
+        "BC": 197,
+        "MBC": 195,
+        "SC": 182,
+        "ST": 167
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 197,
+        "BC": 196,
+        "MBC": 194,
+        "SC": 178,
+        "ST": 163
+      },
+      "Mechanical Engineering": {
+        "OC": 193,
+        "BC": 191,
+        "MBC": 188,
+        "SC": 168,
+        "ST": 153
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 195,
+        "BC": 193,
+        "MBC": 191,
+        "SC": 173,
+        "ST": 158
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "PSG College of Technology",
+    "district": "Coimbatore",
+    "type": "Private (Aided)",
+    "affiliation": "Autonomous",
+    "tneaCode": "114",
+    "rank": 3,
+    "established": "1951",
+    "website": "https://www.psgtech.edu/",
+    "image": "https://www.agarum.com//photos/1/1/3/171/c/l/79c9e7edac12a85a81ce8bf4869f98ff.jpg",
+    "naac": "A+",
+    "nirf": 37,
+    "totalIntake": 1500,
+    "campus": "45 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 197,
+        "BC": 195.5,
+        "MBC": 193,
+        "SC": 178,
+        "ST": 162
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 195,
+        "BC": 193,
+        "MBC": 190,
+        "SC": 174,
+        "ST": 158
+      },
+      "Mechanical Engineering": {
+        "OC": 190,
+        "BC": 188,
+        "MBC": 185,
+        "SC": 165,
+        "ST": 150
+      },
+      "Civil Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 160,
+        "ST": 145
+      },
+      "Information Technology": {
+        "OC": 196,
+        "BC": 194.5,
+        "MBC": 192,
+        "SC": 176,
+        "ST": 160
+      },
+      "Biomedical Engineering": {
+        "OC": 188,
+        "BC": 186,
+        "MBC": 183,
+        "SC": 163,
+        "ST": 148
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Thiagarajar College of Engineering",
+    "district": "Madurai",
+    "type": "Private (Aided)",
+    "affiliation": "Autonomous",
+    "tneaCode": "240",
+    "rank": 4,
+    "established": "1957",
+    "website": "https://www.tce.edu/",
+    "image": "https://images.unsplash.com/photo-1592284323281-9c8fdcc818c4?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": 62,
+    "totalIntake": 1050,
+    "campus": "150 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 195,
+        "BC": 193,
+        "MBC": 190,
+        "SC": 175,
+        "ST": 160
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 192,
+        "BC": 190,
+        "MBC": 187,
+        "SC": 170,
+        "ST": 155
+      },
+      "Mechanical Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 162,
+        "ST": 147
+      },
+      "Civil Engineering": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 158,
+        "ST": 143
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 190,
+        "BC": 188,
+        "MBC": 185,
+        "SC": 168,
+        "ST": 153
+      },
+      "Information Technology": {
+        "OC": 194,
+        "BC": 192,
+        "MBC": 189,
+        "SC": 173,
+        "ST": 158
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Government College of Technology",
+    "district": "Coimbatore",
+    "type": "Government",
+    "affiliation": "Autonomous",
+    "tneaCode": "115",
+    "rank": 5,
+    "established": "1945",
+    "website": "https://www.gct.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": 75,
+    "totalIntake": 800,
+    "campus": "125 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 196,
+        "BC": 194,
+        "MBC": 192,
+        "SC": 177,
+        "ST": 162
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 194,
+        "BC": 192,
+        "MBC": 189,
+        "SC": 173,
+        "ST": 158
+      },
+      "Mechanical Engineering": {
+        "OC": 189,
+        "BC": 187,
+        "MBC": 184,
+        "SC": 165,
+        "ST": 150
+      },
+      "Civil Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 161,
+        "ST": 146
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 192,
+        "BC": 190,
+        "MBC": 187,
+        "SC": 170,
+        "ST": 155
+      },
+      "Information Technology": {
+        "OC": 195,
+        "BC": 193.5,
+        "MBC": 191,
+        "SC": 175,
+        "ST": 160
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "Kongu Engineering College",
+    "district": "Erode",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "157",
+    "rank": 6,
+    "established": "1984",
+    "website": "https://www.kongu.edu/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 85,
+    "totalIntake": 1800,
+    "campus": "175 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 192,
+        "BC": 190,
+        "MBC": 187,
+        "SC": 170,
+        "ST": 155
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 188,
+        "BC": 186,
+        "MBC": 183,
+        "SC": 165,
+        "ST": 150
+      },
+      "Mechanical Engineering": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 158,
+        "ST": 143
+      },
+      "Civil Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 154,
+        "ST": 139
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 163,
+        "ST": 148
+      },
+      "Information Technology": {
+        "OC": 191,
+        "BC": 189,
+        "MBC": 186,
+        "SC": 168,
+        "ST": 153
+      },
+      "Biomedical Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 156,
+        "ST": 141
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "Coimbatore Institute of Technology",
+    "district": "Coimbatore",
+    "type": "Government (Aided)",
+    "affiliation": "Autonomous",
+    "tneaCode": "113",
+    "rank": 7,
+    "established": "1956",
+    "website": "https://www.cit.edu.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/CITentrance.jpg",
+    "naac": "A",
+    "nirf": 98,
+    "totalIntake": 750,
+    "campus": "105 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 194,
+        "BC": 192,
+        "MBC": 189,
+        "SC": 174,
+        "ST": 159
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 191,
+        "BC": 189,
+        "MBC": 186,
+        "SC": 170,
+        "ST": 155
+      },
+      "Mechanical Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      },
+      "Civil Engineering": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 159,
+        "ST": 144
+      },
+      "Information Technology": {
+        "OC": 193,
+        "BC": 191,
+        "MBC": 188,
+        "SC": 172,
+        "ST": 157
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Mepco Schlenk Engineering College",
+    "district": "Sivakasi",
+    "type": "Private (Aided)",
+    "affiliation": "Autonomous",
+    "tneaCode": "523",
+    "rank": 8,
+    "established": "1984",
+    "website": "https://www.mepcoeng.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/en/d/df/Mainblock.jpg",
+    "naac": "A+",
+    "nirf": 110,
+    "totalIntake": 900,
+    "campus": "120 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 190,
+        "BC": 188,
+        "MBC": 185,
+        "SC": 168,
+        "ST": 153
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      },
+      "Mechanical Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 156,
+        "ST": 141
+      },
+      "Civil Engineering": {
+        "OC": 176,
+        "BC": 174,
+        "MBC": 171,
+        "SC": 152,
+        "ST": 137
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 160,
+        "ST": 145
+      },
+      "Information Technology": {
+        "OC": 189,
+        "BC": 187,
+        "MBC": 184,
+        "SC": 166,
+        "ST": 151
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Velammal Engineering College",
+    "district": "Chennai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1218",
+    "rank": 12,
+    "established": "1995",
+    "website": "https://www.velammal.edu.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Velammal_Engineering_College_Vision.JPG",
+    "naac": "A+",
+    "nirf": 130,
+    "totalIntake": 1650,
+    "campus": "42 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 188,
+        "BC": 186,
+        "MBC": 183,
+        "SC": 165,
+        "ST": 150
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 160,
+        "ST": 145
+      },
+      "Mechanical Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Civil Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Information Technology": {
+        "OC": 187,
+        "BC": 185,
+        "MBC": 182,
+        "SC": 163,
+        "ST": 148
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 162,
+        "ST": 147
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Sri Sivasubramaniya Nadar College of Engineering",
+    "district": "Kalavakkam",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1399",
+    "rank": 9,
+    "established": "1996",
+    "website": "https://www.ssn.edu.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sri_Sivasubramaniya_Nadar_College_of_Engineering.svg",
+    "naac": "A+",
+    "nirf": 42,
+    "totalIntake": 1050,
+    "campus": "250 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 197,
+        "BC": 195,
+        "MBC": 193,
+        "SC": 180,
+        "ST": 165
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 195,
+        "BC": 193,
+        "MBC": 190,
+        "SC": 176,
+        "ST": 161
+      },
+      "Mechanical Engineering": {
+        "OC": 189,
+        "BC": 187,
+        "MBC": 184,
+        "SC": 166,
+        "ST": 151
+      },
+      "Civil Engineering": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 161,
+        "ST": 146
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 192,
+        "BC": 190,
+        "MBC": 187,
+        "SC": 172,
+        "ST": 157
+      },
+      "Information Technology": {
+        "OC": 196,
+        "BC": 194,
+        "MBC": 192,
+        "SC": 178,
+        "ST": 163
+      },
+      "Biomedical Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      }
+    }
+  },
+  {
+    "id": 11,
+    "name": "Kumaraguru College of Technology",
+    "district": "Coimbatore",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "154",
+    "rank": 10,
+    "established": "1984",
+    "website": "https://www.kct.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/KCT_Banner.jpg",
+    "naac": "A+",
+    "nirf": 95,
+    "totalIntake": 1500,
+    "campus": "150 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 191,
+        "BC": 189,
+        "MBC": 186,
+        "SC": 170,
+        "ST": 155
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 187,
+        "BC": 185,
+        "MBC": 182,
+        "SC": 165,
+        "ST": 150
+      },
+      "Mechanical Engineering": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 158,
+        "ST": 143
+      },
+      "Information Technology": {
+        "OC": 190,
+        "BC": 188,
+        "MBC": 185,
+        "SC": 168,
+        "ST": 153
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 189,
+        "BC": 187,
+        "MBC": 184,
+        "SC": 167,
+        "ST": 152
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "Sri Venkateswara College of Engineering",
+    "district": "Sriperumbudur",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1215",
+    "rank": 11,
+    "established": "1985",
+    "website": "https://www.svce.ac.in/",
+    "image": "https://images.unsplash.com/photo-1622397333309-3056849bc70b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": 120,
+    "totalIntake": 1200,
+    "campus": "80 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 189,
+        "BC": 187,
+        "MBC": 184,
+        "SC": 167,
+        "ST": 152
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 162,
+        "ST": 147
+      },
+      "Mechanical Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Information Technology": {
+        "OC": 188,
+        "BC": 186,
+        "MBC": 183,
+        "SC": 165,
+        "ST": 150
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "Rajalakshmi Engineering College",
+    "district": "Chennai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1225",
+    "rank": 15,
+    "established": "1997",
+    "website": "https://www.rajalakshmi.org/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rajalakshmi_Institutions_Main_Head_Office.jpg",
+    "naac": "A+",
+    "nirf": 140,
+    "totalIntake": 1800,
+    "campus": "58 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 158,
+        "ST": 143
+      },
+      "Mechanical Engineering": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 150,
+        "ST": 135
+      },
+      "Civil Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Information Technology": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 161,
+        "ST": 146
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 160,
+        "ST": 145
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "Saveetha Engineering College",
+    "district": "Chennai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1401",
+    "rank": 18,
+    "established": "2001",
+    "website": "https://www.saveetha.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Saveetha_Engineering_College%2C_Main_circular_block_.jpg",
+    "naac": "A+",
+    "nirf": 155,
+    "totalIntake": 1500,
+    "campus": "40 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 160,
+        "ST": 145
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Mechanical Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Biomedical Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Information Technology": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 158,
+        "ST": 143
+      }
+    }
+  },
+  {
+    "id": 15,
+    "name": "SRM Valliammai Engineering College",
+    "district": "Kattankulathur",
+    "type": "Private",
+    "affiliation": "Affiliated",
+    "tneaCode": "1226",
+    "rank": 22,
+    "established": "1999",
+    "website": "https://www.srmvalliammai.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Srm_vec_logo.jpg",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "50 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Mechanical Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Information Technology": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 155,
+        "ST": 140
+      }
+    }
+  },
+  {
+    "id": 16,
+    "name": "Sethu Institute of Technology",
+    "district": "Virudhunagar",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "524",
+    "rank": 24,
+    "established": "1995",
+    "website": "https://www.sethu.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 900,
+    "campus": "100 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 150,
+        "ST": 135
+      },
+      "Mechanical Engineering": {
+        "OC": 165,
+        "BC": 163,
+        "MBC": 160,
+        "SC": 142,
+        "ST": 127
+      },
+      "Civil Engineering": {
+        "OC": 160,
+        "BC": 158,
+        "MBC": 155,
+        "SC": 137,
+        "ST": 122
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      }
+    }
+  },
+  {
+    "id": 17,
+    "name": "Bannari Amman Institute of Technology",
+    "district": "Erode",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "160",
+    "rank": 13,
+    "established": "1996",
+    "website": "https://www.bitsathy.ac.in/",
+    "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 88,
+    "totalIntake": 1650,
+    "campus": "200 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 188,
+        "BC": 186,
+        "MBC": 183,
+        "SC": 165,
+        "ST": 150
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 160,
+        "ST": 145
+      },
+      "Mechanical Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Information Technology": {
+        "OC": 187,
+        "BC": 185,
+        "MBC": 182,
+        "SC": 163,
+        "ST": 148
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 162,
+        "ST": 147
+      }
+    }
+  },
+  {
+    "id": 18,
+    "name": "Sri Krishna College of Engineering and Technology",
+    "district": "Coimbatore",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "156",
+    "rank": 16,
+    "established": "1986",
+    "website": "https://www.skcet.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SKI-Coimbatore-Logo.webp",
+    "naac": "A+",
+    "nirf": 135,
+    "totalIntake": 1200,
+    "campus": "60 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 162,
+        "ST": 147
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Mechanical Engineering": {
+        "OC": 172,
+        "BC": 170,
+        "MBC": 167,
+        "SC": 149,
+        "ST": 134
+      },
+      "Information Technology": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 160,
+        "ST": 145
+      }
+    }
+  },
+  {
+    "id": 19,
+    "name": "Alagappa Chettiar Government College of Engineering",
+    "district": "Karaikudi",
+    "type": "Government",
+    "affiliation": "Autonomous",
+    "tneaCode": "402",
+    "rank": 14,
+    "established": "1966",
+    "website": "https://www.acgcet.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Accet_Administrative_Building.jpg",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 600,
+    "campus": "130 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 190,
+        "BC": 188,
+        "MBC": 185,
+        "SC": 168,
+        "ST": 153
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      },
+      "Mechanical Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Civil Engineering": {
+        "OC": 176,
+        "BC": 174,
+        "MBC": 171,
+        "SC": 153,
+        "ST": 138
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 161,
+        "ST": 146
+      }
+    }
+  },
+  {
+    "id": 20,
+    "name": "Government College of Engineering, Salem",
+    "district": "Salem",
+    "type": "Government",
+    "affiliation": "Autonomous",
+    "tneaCode": "301",
+    "rank": 17,
+    "established": "1966",
+    "website": "https://gcesalem.edu.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Gcesalem.jpg",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 700,
+    "campus": "110 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 192,
+        "BC": 190,
+        "MBC": 187,
+        "SC": 170,
+        "ST": 155
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 188,
+        "BC": 186,
+        "MBC": 183,
+        "SC": 165,
+        "ST": 150
+      },
+      "Mechanical Engineering": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 159,
+        "ST": 144
+      },
+      "Civil Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      },
+      "Information Technology": {
+        "OC": 191,
+        "BC": 189,
+        "MBC": 186,
+        "SC": 168,
+        "ST": 153
+      }
+    }
+  },
+  {
+    "id": 21,
+    "name": "Government College of Engineering, Tirunelveli",
+    "district": "Tirunelveli",
+    "type": "Government",
+    "affiliation": "Autonomous",
+    "tneaCode": "502",
+    "rank": 19,
+    "established": "1981",
+    "website": "https://www.gcetly.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 600,
+    "campus": "100 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 191,
+        "BC": 189,
+        "MBC": 186,
+        "SC": 169,
+        "ST": 154
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 187,
+        "BC": 185,
+        "MBC": 182,
+        "SC": 164,
+        "ST": 149
+      },
+      "Mechanical Engineering": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 158,
+        "ST": 143
+      },
+      "Civil Engineering": {
+        "OC": 177,
+        "BC": 175,
+        "MBC": 172,
+        "SC": 154,
+        "ST": 139
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 162,
+        "ST": 147
+      }
+    }
+  },
+  {
+    "id": 22,
+    "name": "St. Joseph's College of Engineering",
+    "district": "Chennai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1210",
+    "rank": 20,
+    "established": "1994",
+    "website": "https://www.stjosephs.ac.in/",
+    "image": "https://images.unsplash.com/photo-1592284323281-9c8fdcc818c4?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 145,
+    "totalIntake": 1350,
+    "campus": "55 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 161,
+        "ST": 146
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 156,
+        "ST": 141
+      },
+      "Mechanical Engineering": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      },
+      "Information Technology": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 159,
+        "ST": 144
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 158,
+        "ST": 143
+      }
+    }
+  },
+  {
+    "id": 23,
+    "name": "Sona College of Technology",
+    "district": "Salem",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "303",
+    "rank": 21,
+    "established": "1997",
+    "website": "https://www.sonatech.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/SonaCollegeOfTechnology.jpg",
+    "naac": "A+",
+    "nirf": 150,
+    "totalIntake": 1500,
+    "campus": "130 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 159,
+        "ST": 144
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 177,
+        "BC": 175,
+        "MBC": 172,
+        "SC": 154,
+        "ST": 139
+      },
+      "Mechanical Engineering": {
+        "OC": 169,
+        "BC": 167,
+        "MBC": 164,
+        "SC": 146,
+        "ST": 131
+      },
+      "Information Technology": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 157,
+        "ST": 142
+      }
+    }
+  },
+  {
+    "id": 24,
+    "name": "R.M.K. Engineering College",
+    "district": "Kavaraipettai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1213",
+    "rank": 23,
+    "established": "1995",
+    "website": "https://www.rmkec.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/RMK_Engineering_College.gif",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 1500,
+    "campus": "75 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 158,
+        "ST": 143
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 176,
+        "BC": 174,
+        "MBC": 171,
+        "SC": 153,
+        "ST": 138
+      },
+      "Mechanical Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Information Technology": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 156,
+        "ST": 141
+      }
+    }
+  },
+  {
+    "id": 25,
+    "name": "Panimalar Engineering College",
+    "district": "Chennai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1230",
+    "rank": 25,
+    "established": "2001",
+    "website": "https://www.panimalar.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 2100,
+    "campus": "30 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Mechanical Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Information Technology": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 155,
+        "ST": 140
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 154,
+        "ST": 139
+      }
+    }
+  },
+  {
+    "id": 26,
+    "name": "Sri Ramakrishna Engineering College",
+    "district": "Coimbatore",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "155",
+    "rank": 26,
+    "established": "1994",
+    "website": "https://www.srec.ac.in/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 160,
+    "totalIntake": 1350,
+    "campus": "72 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 161,
+        "ST": 146
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 156,
+        "ST": 141
+      },
+      "Mechanical Engineering": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      },
+      "Information Technology": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 159,
+        "ST": 144
+      }
+    }
+  },
+  {
+    "id": 27,
+    "name": "National Engineering College",
+    "district": "Kovilpatti",
+    "type": "Private (Aided)",
+    "affiliation": "Autonomous",
+    "tneaCode": "521",
+    "rank": 27,
+    "established": "1984",
+    "website": "https://www.nec.edu.in/",
+    "image": "https://images.unsplash.com/photo-1622397333309-3056849bc70b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 600,
+    "campus": "95 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 183,
+        "BC": 181,
+        "MBC": 178,
+        "SC": 160,
+        "ST": 145
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Mechanical Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 176,
+        "BC": 174,
+        "MBC": 171,
+        "SC": 153,
+        "ST": 138
+      }
+    }
+  },
+  {
+    "id": 28,
+    "name": "Easwari Engineering College",
+    "district": "Chennai",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1227",
+    "rank": 28,
+    "established": "1996",
+    "website": "https://sfrengineering.org/",
+    "image": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "20 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 177,
+        "BC": 175,
+        "MBC": 172,
+        "SC": 154,
+        "ST": 139
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 172,
+        "BC": 170,
+        "MBC": 167,
+        "SC": 149,
+        "ST": 134
+      },
+      "Mechanical Engineering": {
+        "OC": 164,
+        "BC": 162,
+        "MBC": 159,
+        "SC": 141,
+        "ST": 126
+      },
+      "Information Technology": {
+        "OC": 176,
+        "BC": 174,
+        "MBC": 171,
+        "SC": 152,
+        "ST": 137
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 151,
+        "ST": 136
+      }
+    }
+  },
+  {
+    "id": 29,
+    "name": "Adhiyamaan College of Engineering",
+    "district": "Hosur",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "161",
+    "rank": 29,
+    "established": "1993",
+    "website": "https://www.adhiyamaan.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/BargurEng.jpg",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "110 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 174,
+        "BC": 172,
+        "MBC": 169,
+        "SC": 151,
+        "ST": 136
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 169,
+        "BC": 167,
+        "MBC": 164,
+        "SC": 146,
+        "ST": 131
+      },
+      "Mechanical Engineering": {
+        "OC": 161,
+        "BC": 159,
+        "MBC": 156,
+        "SC": 138,
+        "ST": 123
+      },
+      "Information Technology": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 149,
+        "ST": 134
+      }
+    }
+  },
+  {
+    "id": 30,
+    "name": "Annamalai University Faculty of Engineering",
+    "district": "Chidambaram",
+    "type": "Government (Deemed)",
+    "affiliation": "Deemed University",
+    "tneaCode": "350",
+    "rank": 30,
+    "established": "1945",
+    "website": "https://annamalaiuniversity.ac.in/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Administrative_Building%2C_Annamalai_University_01.JPG",
+    "naac": "A+",
+    "nirf": 58,
+    "totalIntake": 800,
+    "campus": "950 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 186,
+        "BC": 184,
+        "MBC": 181,
+        "SC": 163,
+        "ST": 148
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 158,
+        "ST": 143
+      },
+      "Mechanical Engineering": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 150,
+        "ST": 135
+      },
+      "Civil Engineering": {
+        "OC": 169,
+        "BC": 167,
+        "MBC": 164,
+        "SC": 146,
+        "ST": 131
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 156,
+        "ST": 141
+      }
+    }
+  }
+]

@@ -10,6 +10,7 @@ import AboutandCounter from "./AboutandCounter.jsx";
 import PopulerSection from "./PopulerSection.jsx";
 // import Footer from "./Footer.jsx";
 import Faq from "./Faq.jsx";
+import CollegePredictor from "./CollegePredictor";
 
 // Counter Component with scroll trigger - FIXED VERSION
 const AnimatedCounter = ({ end, duration = 2, suffix = "" }) => {
@@ -176,6 +177,10 @@ export default function Home() {                 //    { theme, toggleTheme }
 
           <div id="about">
             <AboutandCounter AnimatedCounter={AnimatedCounter} />
+          </div>
+
+          <div id="predictor">
+            <CollegePredictor />
           </div>
 
           <div id="testimonials">

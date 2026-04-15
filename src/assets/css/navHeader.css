@@ -1,0 +1,259 @@
+/* ═══════════════════════════════════════════════
+   NavHeader – Premium Modern UI
+   ═══════════════════════════════════════════════ */
+
+/* ── Base Header Container ── */
+.headerarea {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  background: transparent;
+  padding: 20px 0;
+}
+
+/* ── Sticky State (Glassmorphism) ── */
+.headerarea.sticky {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 12px 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  /* border-bottom: 1px solid rgba(255, 255, 255, 0.3); */
+}
+
+/* ── Logo Styling ── */
+.campus-logo {
+  height: 45px;
+  width: auto;
+  transition: all 0.4s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05));
+}
+
+.headerarea.sticky .campus-logo {
+  height: 38px;
+}
+
+/* ── Main Menu ── */
+.headerarea__main__menu nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.headerarea__main__menu nav ul li a {
+  position: relative;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--blackColor);
+  text-decoration: none;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+  font-family: var(--bodyFont);
+}
+
+/* Advanced Hover Effect: Sliding Underline */
+.headerarea__main__menu nav ul li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primaryColor), #7c4dff);
+  transition: width 0.3s cubic-bezier(0.65, 0.05, 0.36, 1);
+  border-radius: 2px;
+}
+
+.headerarea__main__menu nav ul li a:hover {
+  color: var(--primaryColor);
+}
+
+.headerarea__main__menu nav ul li a:hover::after,
+.headerarea__main__menu nav ul li a.active::after {
+  width: 100%;
+}
+
+.headerarea__main__menu nav ul li a.active {
+  color: var(--primaryColor);
+}
+
+/* ── CTA Button ── */
+.headerarea__button a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, var(--primaryColor), #7c4dff);
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 15px rgba(95, 45, 237, 0.2);
+  border: none;
+}
+
+.headerarea__button a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(95, 45, 237, 0.3);
+  background: linear-gradient(135deg, #7c4dff, var(--primaryColor));
+}
+
+.headerarea__button a:active {
+  transform: translateY(0);
+}
+
+/* ── Mobile Menu Toggle ── */
+.mobile-aside-button {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(95, 45, 237, 0.08);
+  border-radius: 12px;
+  color: var(--primaryColor);
+  font-size: 20px;
+  transition: all 0.3s;
+}
+
+.mobile-aside-button:hover {
+  background: var(--primaryColor);
+  color: #fff;
+}
+
+/* ── Mobile Menu Sidebar ── */
+.mobile-menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  z-index: 1100;
+  animation: fadeIn 0.3s ease;
+}
+
+.mobile-menu-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100vh;
+  background: #fff;
+  z-index: 1200;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+  animation: slideInRight 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.mobile-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.mobile-menu-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--borderColor);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mobile-menu-close:hover {
+  background: #f8f9fa;
+  transform: rotate(90deg);
+}
+
+.mobile-menu-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mobile-menu-link {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--blackColor);
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+
+.mobile-menu-link:hover,
+.mobile-menu-link.active {
+  background: rgba(95, 45, 237, 0.05);
+  color: var(--primaryColor);
+  padding-left: 20px;
+}
+
+.mobile-menu-button-wrapper {
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.mobile-menu-button {
+  display: block;
+  text-align: center;
+  padding: 16px;
+  background: var(--primaryColor);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(95, 45, 237, 0.2);
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* ── Responsive Spacing Fixes ── */
+@media (max-width: 991px) {
+  .desktop__menu__wrapper {
+    display: none !important;
+  }
+
+  .mob_menu_wrapper {
+    display: block !important;
+  }
+}
+
+@media (min-width: 992px) {
+  .mob_menu_wrapper {
+    display: none !important;
+  }
+}

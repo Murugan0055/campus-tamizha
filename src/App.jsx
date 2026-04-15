@@ -3,6 +3,11 @@ import { Routes, Route } from "react-router-dom";
 
 import Home from "./Components/Home";
 import ApplyForm from "./Components/ApplyForm";
+import CollegeResults from "./Components/CollegeResults";
+import Courses from "./Components/Courses";
+import CourseDetails from "./Components/CourseDetails";
+import CourseCompare from "./Components/CourseCompare";
+import Colleges from "./Components/Colleges";
 import NavHeader from "./Components/NavHeader";
 import Footer from "./Components/Footer";
 
@@ -64,6 +69,11 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />      {/*  theme={theme} toggleTheme={toggleTheme} */}
             <Route path="/apply" element={<ApplyForm />} />
+            <Route path="/college-results" element={<CollegeResults />} />
+            <Route path="/colleges" element={<Colleges />} />
+            <Route path="/courses" element={<Courses />} />
+            <Route path="/courses/:courseId" element={<CourseDetails />} />
+            <Route path="/compare" element={<CourseCompare />} />
           </Routes>
 
 

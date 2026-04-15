@@ -1,292 +1,165 @@
 import React, { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
 import campusLogo from "../assets/campus-tamila_colour.svg";
-
+import '../assets/css/navHeader.css';
 
 const NavHeader = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState('hero'); // Default to 'hero' (Home)
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 100) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
-
-      // Detect which section is in view
-      const sections = ['hero', 'about', 'testimonials', 'why', 'tn', 'faq'];
-      const scrollPosition = window.scrollY + 150;
-
-      for (const section of sections) {
-        const element = document.getElementById(section);
-        if (element) {
-          const offsetTop = element.offsetTop;
-          const offsetBottom = offsetTop + element.offsetHeight;
-
-          if (scrollPosition >= offsetTop && scrollPosition < offsetBottom) {
-            setActiveSection(section);
-            break;
-          }
-        }
-      }
+      setIsScrolled(window.scrollY > 50);
     };
-
-    // Set initial active section on mount
-    handleScroll();
 
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const isActive = (section) => activeSection === section;
+  const menuItems = [
+    { name: 'Home', path: '/' },
+    { name: 'Courses', path: '/courses' },
+    { name: 'Colleges', path: '/colleges' },
+    { name: 'Entrance Exams', path: '/#faq' },
+    { name: 'Scholarship', path: '/#faq' },
+  ];
 
-  const handleMenuClick = (e, section) => {
-    e.preventDefault();
-    setActiveSection(section);
-
-    if (window.location.pathname !== '/') {
-    window.location.href = `/#${section}`;
-    return;
-   }
-
-    const element = document.getElementById(section);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
-  const handleMobileMenuClick = (e, section) => {
-
-    e.preventDefault();
-    setActiveSection(section);
-    setIsMobileMenuOpen(false);
-
-      if (window.location.pathname !== '/') {
-    window.location.href = `/#${section}`;
-    return;
-  }
-
-    // Smooth scroll to section
-    const element = document.getElementById(section);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+  const isActive = (path) => {
+    if (path.startsWith('/#')) return false; // Anchor links handled differently
+    return location.pathname === path;
   };
 
   return (
     <>
-      <header>
-        <div className={`headerarea headerarea__2 header__sticky header__area ${isScrolled ? 'sticky' : ''}`}>
-          <div className="container desktop__menu__wrapper px-5">
-            <div className="row">
-              <div style={{ flex: '0 0 auto', width: '16.666%' }}>
-                <div className="headerarea__left">
-                  <img
-                    src={campusLogo}
-                    alt="Campus Thamizha Logo"
-                    className="campus-logo"
-                    loading="lazy"
-                  />
-                </div>
+      <header className={`headerarea ${isScrolled ? 'sticky' : ''}`}>
+        {/* Desktop Menu */}
+        <div className="container desktop__menu__wrapper">
+          <div className="row align-items-center">
+            {/* Logo */}
+            <div className="col-lg-2">
+              <Link to="/" className="headerarea__left">
+                <img src={campusLogo} alt="Campus Thamizha" className="campus-logo" />
+              </Link>
+            </div>
 
-              </div>
-
-              <div style={{ flex: '0 0 auto', width: '58.333%' }}>
-                <div className="headerarea__main__menu">
-                  <nav>
-                    <ul>
-                      <li className="mega__menu position-static">
-                        <a
-                          className={`headerarea__has__dropdown ${isActive('hero') ? 'active' : ''}`}
-                          href="/"
-                          onClick={(e) => handleMenuClick(e, 'hero')}
-                        >
-                          Home
-                        </a>
+            {/* Navigation */}
+            <div className="col-lg-8">
+              <div className="headerarea__main__menu">
+                <nav>
+                  <ul>
+                    {menuItems.map((item) => (
+                      <li key={item.name}>
+                        {item.path.startsWith('/#') ? (
+                          <a href={item.path}>{item.name}</a>
+                        ) : (
+                          <Link 
+                            to={item.path} 
+                            className={isActive(item.path) ? 'active' : ''}
+                          >
+                            {item.name}
+                          </Link>
+                        )}
                       </li>
-                      <li className="mega__menu position-static">
-                        <a
-                          className={`headerarea__has__dropdown ${isActive('about') ? 'active' : ''}`}
-                          href="#about"
-                          onClick={(e) => handleMenuClick(e, 'about')}
-                        >
-                          About
-                        </a>
-                      </li>
-                      <li className="mega__menu position-static">
-                        <a
-                          className={`headerarea__has__dropdown ${isActive('testimonials') ? 'active' : ''}`}
-                          href="#testimonials"
-                          onClick={(e) => handleMenuClick(e, 'testimonials')}
-                        >
-                          Success Stories
-                        </a>
-                      </li>
-                      <li>
-                        <a
-                          className={`headerarea__has__dropdown ${isActive('why') ? 'active' : ''}`}
-                          href="#why"
-                          onClick={(e) => handleMenuClick(e, 'why')}
-                        >
-                          Why Choose Us
-                        </a>
-                      </li>
-                      <li>
-                        <a
-                          className={`headerarea__has__dropdown ${isActive('tn') ? 'active' : ''}`}
-                          href="#tn"
-                          onClick={(e) => handleMenuClick(e, 'tn')}
-                        >
-                          Explore Colleges
-                        </a>
-                      </li>
-                      <li>
-                        <a
-                          className={`headerarea__has__dropdown ${isActive('faq') ? 'active' : ''}`}
-                          href="#faq"
-                          onClick={(e) => handleMenuClick(e, 'faq')}
-                        >
-                          Need Help?
-                        </a>
-                      </li>
-                    </ul>
-                  </nav>
-                </div>
-              </div>
-
-              <div style={{ flex: '0 0 auto', width: '25%' }}>
-                <div className="headerarea__right">
-                  <div className="headerarea__button">
-                    <a href="/apply">Get Started</a>
-                  </div>
-                </div>
+                    ))}
+                  </ul>
+                </nav>
               </div>
             </div>
-          </div>
 
-          {/* Mobile Menu */}
-          <div className="container-fluid mob_menu_wrapper">
-            <div className="row" style={{ justifyContent: 'space-between' }}>
-              <div style={{ flex: '0 0 auto', width: '50%' }}>
-                <div className="headerarea__left">
-                  <img
-                    src={campusLogo}
-                    alt="Campus Thamizha Logo"
-                    className="campus-logo"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-              <div style={{ flex: '0 0 auto', width: '50%' }}>
-                <div className="header-right-wrap">
-                  <div className="mobile-off-canvas">
-                    <a
-                      className="mobile-aside-button"
-                      href="#menu"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        setIsMobileMenuOpen(!isMobileMenuOpen);
-                      }}
-                    >
-                      <i className="fa-solid fa-bars"></i>
-                    </a>
-                  </div>
-                </div>
+            {/* CTA */}
+            <div className="col-lg-2 text-end">
+              <div className="headerarea__button">
+                <Link to="/apply">Get Started</Link>
               </div>
             </div>
           </div>
         </div>
+
+        {/* Mobile Menu Bar */}
+        <div className="container mob_menu_wrapper">
+          <div className="d-flex align-items-center justify-content-between">
+            <Link to="/" className="headerarea__left">
+              <img src={campusLogo} alt="Campus Thamizha" className="campus-logo" />
+            </Link>
+            <button 
+              className="mobile-aside-button"
+              onClick={() => setIsMobileMenuOpen(true)}
+            >
+              <i className="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
       </header>
 
-      {/* Mobile Menu Sidebar */}
-      {isMobileMenuOpen && (
-        <>
-          {/* Overlay */}
-          <div
-            className="mobile-menu-overlay"
-            onClick={() => setIsMobileMenuOpen(false)}
-          />
-
-          {/* Sidebar Menu */}
-          <div className="mobile-menu-sidebar">
-            <div className="mobile-menu-header">
-              <div className="headerarea__left">
-                <img
-                  src={campusLogo}
-                  alt="Campus Thamizha Logo"
-                  className="campus-logo"
-                  loading="lazy"
-                />
+      {/* Mobile Drawer */}
+      <AnimatePresence>
+        {isMobileMenuOpen && (
+          <>
+            <motion.div 
+              className="mobile-menu-overlay"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setIsMobileMenuOpen(false)}
+            />
+            <motion.div 
+              className="mobile-menu-sidebar"
+              initial={{ x: '100%' }}
+              animate={{ x: 0 }}
+              exit={{ x: '100%' }}
+              transition={{ type: 'spring', damping: 25, stiffness: 200 }}
+            >
+              <div className="mobile-menu-header">
+                <img src={campusLogo} alt="Logo" className="campus-logo" />
+                <button 
+                  className="mobile-menu-close"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  <i className="fa-solid fa-xmark"></i>
+                </button>
               </div>
-              {/* Close Button */}
-              <button
-                onClick={() => setIsMobileMenuOpen(false)}
-                className="mobile-menu-close"
-              >
-                <i className="fa-solid fa-times"></i>
-              </button>
-            </div>
 
-            {/* Menu Items */}
-            <nav className="mobile-menu-nav">
-              <div className="mobile-menu-items">
-                <a
-                  className={`mobile-menu-link ${isActive('hero') ? 'active' : ''}`}
-                  href="/"
-                  onClick={(e) => handleMobileMenuClick(e, 'hero')}
+              <nav className="mobile-menu-nav">
+                <div className="mobile-menu-items">
+                  {menuItems.map((item) => (
+                    item.path.startsWith('/#') ? (
+                      <a 
+                        key={item.name}
+                        href={item.path} 
+                        className="mobile-menu-link"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        {item.name}
+                      </a>
+                    ) : (
+                      <Link 
+                        key={item.name}
+                        to={item.path} 
+                        className={`mobile-menu-link ${isActive(item.path) ? 'active' : ''}`}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        {item.name}
+                      </Link>
+                    )
+                  ))}
+                </div>
+              </nav>
+
+              <div className="mobile-menu-button-wrapper">
+                <Link 
+                  to="/apply" 
+                  className="mobile-menu-button"
+                  onClick={() => setIsMobileMenuOpen(false)}
                 >
-                  Home
-                </a>
-                <a
-                  className={`mobile-menu-link ${isActive('about') ? 'active' : ''}`}
-                  href="#about"
-                  onClick={(e) => handleMobileMenuClick(e, 'about')}
-                >
-                  About
-                </a>
-                <a
-                  className={`mobile-menu-link ${isActive('testimonials') ? 'active' : ''}`}
-                  href="#testimonials"
-                  onClick={(e) => handleMobileMenuClick(e, 'testimonials')}
-                >
-                  Success Stories
-                </a>
-                <a
-                  className={`mobile-menu-link ${isActive('why') ? 'active' : ''}`}
-                  href="#why"
-                  onClick={(e) => handleMobileMenuClick(e, 'why')}
-                >
-                  Why Choose Us
-                </a>
-                <a
-                  className={`mobile-menu-link ${isActive('tn') ? 'active' : ''}`}
-                  href="#tn"
-                  onClick={(e) => handleMobileMenuClick(e, 'tn')}
-                >
-                  Explore Colleges
-                </a>
-                <a
-                  className={`mobile-menu-link ${isActive('faq') ? 'active' : ''}`}
-                  href="#faq"
-                  onClick={(e) => handleMobileMenuClick(e, 'faq')}
-                >
-                  Need Help?
-                </a>
+                  Get Started
+                </Link>
               </div>
-            </nav>
-
-            {/* Get Started Button */}
-            <div className="mobile-menu-button-wrapper">
-              <a href="/apply" className="mobile-menu-button">
-                Get Started
-              </a>
-            </div>
-          </div>
-
-        </>
-      )}
+            </motion.div>
+          </>
+        )}
+      </AnimatePresence>
     </>
   );
 };

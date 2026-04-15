@@ -138,6 +138,7 @@ const TnColleges = () => {
           </div>
         </div>
       </div>
+
     </>
   );
 };
