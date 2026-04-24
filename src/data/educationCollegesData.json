@@ -1,0 +1,1206 @@
+[
+  {
+    "id": 8000,
+    "name": "Institute of Advanced Study in Education (IASE)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNTEU",
+    "tneaCode": "101",
+    "rank": 1,
+    "established": "1956",
+    "category": "Education",
+    "website": "http://www.iasemadras.edu.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Saidapet, Chennai",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      },
+      "M.Phil": {
+        "Cutoff": "M.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Education Technology Labs",
+      "Hostel",
+      "Seminar Hall"
+    ],
+    "notes": "Government institution under TNTEU. Top-rated for placements, academics, and accommodation."
+  },
+  {
+    "id": 8001,
+    "name": "Lady Willingdon Institute of Advanced Study in Education",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNTEU",
+    "tneaCode": "102",
+    "rank": 2,
+    "established": "1922",
+    "category": "Education",
+    "website": "http://ladywillingdon.com/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Triplicane, Chennai - 600005",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Top CBSE Schools",
+        "Government Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Heritage Building",
+      "Library",
+      "Education Technology Labs",
+      "Women Hostel"
+    ],
+    "notes": "Premier historic institution for women's teacher education. Established 1922."
+  },
+  {
+    "id": 8002,
+    "name": "Government College of Education",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNTEU",
+    "tneaCode": "103",
+    "rank": 3,
+    "established": "1974",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Komarapalayam, Namakkal - 638183",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Government Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Sports",
+      "Hostel"
+    ],
+    "notes": "Government college located at Komarapalayam, Namakkal district."
+  },
+  {
+    "id": 8003,
+    "name": "Government College of Education for Women",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNTEU",
+    "tneaCode": "106",
+    "rank": 6,
+    "established": "1958",
+    "category": "Education",
+    "website": "https://gcewcbe.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Coimbatore - 641001",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "Navodaya Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Education Technology Labs",
+      "Women Hostel",
+      "Seminar Hall",
+      "Sports"
+    ],
+    "notes": "Top government B.Ed college in Tamil Nadu. Women-only institution in Coimbatore."
+  },
+  {
+    "id": 8004,
+    "name": "Annammal College of Education for Women",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "201",
+    "rank": 8,
+    "established": "1960",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Thoothukudi - 628003",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Government Schools",
+        "Private Schools",
+        "Christian Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Women Hostel",
+      "Chapel"
+    ],
+    "notes": "Government-aided women's college in Thoothukudi."
+  },
+  {
+    "id": 8005,
+    "name": "Lakshmi College of Education, Gandhigram",
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "202",
+    "rank": 9,
+    "established": "1956",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Gandhigram, Dindigul - 624302",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "93%",
+      "topRecruiters": [
+        "Government Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Located in the Gandhigram rural campus area, Dindigul district."
+  },
+  {
+    "id": 8006,
+    "name": "N.K.T. National College of Education for Women (Autonomous)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "203",
+    "rank": 10,
+    "established": "1935",
+    "category": "Education",
+    "website": "https://www.nktnatcollege.com/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Triplicane, Chennai - 600005",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      },
+      "M.Phil": {
+        "Cutoff": "M.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "98%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Education Technology Labs",
+      "Women Hostel",
+      "Seminar Hall"
+    ],
+    "notes": "Autonomous women's college. UGC and NAAC accredited. One of the premier teacher education colleges in Chennai."
+  },
+  {
+    "id": 8007,
+    "name": "Sri Ramakrishna Mission Vidyalaya College of Education (SRKVCOE)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "204",
+    "rank": 11,
+    "established": "1946",
+    "category": "Education",
+    "website": "https://www.srmvcoe.edu.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Coimbatore - 641020",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      },
+      "M.Phil": {
+        "Cutoff": "M.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Schools",
+        "Navodaya Schools",
+        "KV Schools",
+        "CBSE Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports",
+      "Meditation Hall",
+      "Canteen"
+    ],
+    "notes": "Top-ranked government-aided college in Tamil Nadu. Men-only institution. Run by Ramakrishna Mission."
+  },
+  {
+    "id": 8008,
+    "name": "Sri Sarada College of Education (Autonomous)",
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "205",
+    "rank": 12,
+    "established": "1964",
+    "category": "Education",
+    "website": "https://www.saradacollege.net/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Salem - 636016",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "98%",
+      "topRecruiters": [
+        "Government Schools",
+        "Aided Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Seminar Hall"
+    ],
+    "notes": "Autonomous government-aided college in Salem. Women-focused teacher education."
+  },
+  {
+    "id": 8009,
+    "name": "Thiagarajar College of Preceptors",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "206",
+    "rank": 13,
+    "established": "1955",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Madurai - 625009",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "93%",
+      "topRecruiters": [
+        "Government Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Government-aided college in Madurai under Thiagarajar group."
+  },
+  {
+    "id": 8010,
+    "name": "V.O.C. College of Education",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "207",
+    "rank": 14,
+    "established": "1965",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Thoothukudi - 628008",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "92%",
+      "topRecruiters": [
+        "Government Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹27,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Named after freedom fighter V.O. Chidambaram Pillai. Government-aided college in Thoothukudi."
+  },
+  {
+    "id": 8011,
+    "name": "Meston College of Education (Autonomous)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "208",
+    "rank": 15,
+    "established": "1937",
+    "category": "Education",
+    "website": "https://www.mestoncollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Rayapettah, Chennai - 600014",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "97%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹32,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Education Technology Labs",
+      "Hostel",
+      "Seminar Hall",
+      "Canteen"
+    ],
+    "notes": "Autonomous college. One of the oldest teacher education colleges in Tamil Nadu, established 1937. NCTE accredited."
+  },
+  {
+    "id": 8012,
+    "name": "St. Xavier's College of Education",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "209",
+    "rank": 16,
+    "established": "1956",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Palayamkottai, Tirunelveli - 627002",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Government Schools",
+        "Christian Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹22,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Chapel",
+      "Sports"
+    ],
+    "notes": "Jesuit-run government-aided college. One of the top institutions in Tirunelveli region."
+  },
+  {
+    "id": 8013,
+    "name": "Stella Matutina College of Education (Autonomous)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "210",
+    "rank": 17,
+    "established": "1961",
+    "category": "Education",
+    "website": "https://smcedn.edu.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Ashok Nagar, Chennai - 600083",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      },
+      "M.Phil": {
+        "Cutoff": "M.Ed Merit"
+      },
+      "Ph.D": {
+        "Cutoff": "Entrance Test"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "98%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹40,000/year",
+      "managementQuota": "₹92,000/year",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Modern Labs",
+      "Women Hostel",
+      "Sports",
+      "Auditorium",
+      "Cafeteria"
+    ],
+    "notes": "Autonomous women's college run by Franciscan Sisters. NAAC 5-star (2000), re-accredited 'A' grade. Offers B.Ed, M.Ed, M.Phil, Ph.D."
+  },
+  {
+    "id": 8014,
+    "name": "St. Christopher's College of Education",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "211",
+    "rank": 18,
+    "established": "1923",
+    "category": "Education",
+    "website": "https://www.stchristophers.ac.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Vepery, Chennai - 600007",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "98%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹32,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Chapel",
+      "Seminar Hall",
+      "Sports"
+    ],
+    "notes": "Established 1923. UGC and NAAC accredited. One of the oldest and most reputed teacher education colleges in Tamil Nadu."
+  },
+  {
+    "id": 8015,
+    "name": "St. Justin College of Education (Women)",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "212",
+    "rank": 19,
+    "established": "1960",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Madurai - 625009",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "93%",
+      "topRecruiters": [
+        "Government Schools",
+        "Aided Schools",
+        "Christian Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Women Hostel",
+      "Chapel",
+      "Sports"
+    ],
+    "notes": "Women's government-aided college in Madurai. Run by Catholic religious institution."
+  },
+  {
+    "id": 8016,
+    "name": "St. Ignatius College of Education",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "213",
+    "rank": 20,
+    "established": "1958",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Palayamkottai, Tirunelveli - 627002",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "92%",
+      "topRecruiters": [
+        "Government Schools",
+        "Aided Schools",
+        "Christian Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹27,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Chapel",
+      "Sports"
+    ],
+    "notes": "Government-aided college in Palayamkottai, Tirunelveli district."
+  },
+  {
+    "id": 8017,
+    "name": "N.V.K.S.D. College of Education",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "type": "Government-Aided",
+    "affiliation": "TNTEU",
+    "tneaCode": "214",
+    "rank": 21,
+    "established": "1975",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Attoor, Thiruvataru, Kanyakumari - 629177",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Government Schools",
+        "Private Schools",
+        "Christian Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹27,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Government-aided college in Kanyakumari district."
+  },
+  {
+    "id": 8018,
+    "name": "Loyola College of Education",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNTEU",
+    "tneaCode": "N/A",
+    "rank": 22,
+    "established": "1985",
+    "category": "Education",
+    "website": "https://www.loyolacollege.edu/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Chennai",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "98%",
+      "topRecruiters": [
+        "CBSE Schools",
+        "International Schools",
+        "Jesuit Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹15,000/year",
+      "managementQuota": "₹40,000/year",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Chapel",
+      "Sports",
+      "Canteen"
+    ],
+    "notes": "Part of Loyola institutions. Jesuit-run, renowned for quality teacher education."
+  },
+  {
+    "id": 8019,
+    "name": "Christian College of Education",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNTEU",
+    "tneaCode": "N/A",
+    "rank": 23,
+    "established": "1960",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Kanyakumari",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Government Schools",
+        "Christian Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹35,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Chapel",
+      "Sports"
+    ],
+    "notes": "Top B.Ed college in Kanyakumari district. Best private B.Ed college in the region."
+  },
+  {
+    "id": 8020,
+    "name": "St. Joseph College of Education (SJCE)",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNTEU",
+    "tneaCode": "N/A",
+    "rank": 24,
+    "established": "1975",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Tirunelveli",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "92%",
+      "topRecruiters": [
+        "Government Schools",
+        "Catholic Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹35,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Chapel",
+      "Sports"
+    ],
+    "notes": "Private B.Ed college in Tirunelveli. Affiliated to TNTEU."
+  },
+  {
+    "id": 8021,
+    "name": "Dhanalakshmi Srinivasan College of Education",
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNTEU",
+    "tneaCode": "N/A",
+    "rank": 25,
+    "established": "2005",
+    "category": "Education",
+    "website": "https://www.dsi.edu.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Perambalur",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Private Schools",
+        "CBSE Schools",
+        "Government Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹20,000/year",
+      "managementQuota": "₹50,000/year",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports",
+      "Canteen"
+    ],
+    "notes": "Top private B.Ed college in Perambalur. Part of Dhanalakshmi Srinivasan group."
+  },
+  {
+    "id": 8022,
+    "name": "Vels Institute of Science Technology and Advanced Studies (VELS University) - Education",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 26,
+    "established": "2008",
+    "category": "Education",
+    "website": "https://www.velsuniv.ac.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Pallavaram, Chennai",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "CBSE Schools",
+        "Private Schools",
+        "International Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹60,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports",
+      "Canteen"
+    ],
+    "notes": "Deemed university in Chennai offering B.Ed and M.Ed programs."
+  },
+  {
+    "id": 8023,
+    "name": "Annamalai University - Department of Education",
+    "district": "Cuddalore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Annamalai University (Constituent)",
+    "tneaCode": "N/A",
+    "rank": 27,
+    "established": "1929",
+    "category": "Education",
+    "website": "https://www.annamalaiuniversity.ac.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Chidambaram, Cuddalore",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      },
+      "M.Ed": {
+        "Cutoff": "B.Ed Merit"
+      },
+      "M.Phil": {
+        "Cutoff": "M.Ed Merit"
+      },
+      "Ph.D": {
+        "Cutoff": "Entrance Test"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "Universities"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹84,000 (total)",
+      "managementQuota": "N/A",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Library",
+      "Hostel",
+      "Sports",
+      "Seminar Hall"
+    ],
+    "notes": "Part of Annamalai University. Offers research programs including Ph.D in Education."
+  },
+  {
+    "id": 8024,
+    "name": "Imayam College of Education",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNTEU",
+    "tneaCode": "N/A",
+    "rank": 28,
+    "established": "2003",
+    "category": "Education",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Tiruchirappalli",
+    "fields": {
+      "B.Ed": {
+        "Cutoff": "UG Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Government Schools",
+        "CBSE Schools",
+        "Private Schools"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹15,000/year",
+      "managementQuota": "₹40,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Labs",
+      "Hostel",
+      "Sports",
+      "Canteen"
+    ],
+    "notes": "One of the top 3 B.Ed colleges affiliated with TNTEU in Tiruchirappalli."
+  }
+]

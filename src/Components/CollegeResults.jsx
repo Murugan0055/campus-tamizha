@@ -59,12 +59,28 @@ export default function CollegeResults() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
+  
   const [expandedCollege, setExpandedCollege] = useState(null);
   const [selectedCourse, setSelectedCourse] = useState('');
   const [sortBy, setSortBy] = useState('rank');
   const [showAll, setShowAll] = useState(false);
   const [filterDistrict, setFilterDistrict] = useState('');
   const [filterType, setFilterType] = useState('');
+  
+  const [bookmarked, setBookmarked] = useState([]);
+
+  useEffect(() => {
+    setBookmarked(JSON.parse(localStorage.getItem('savedColleges') || '[]'));
+  }, []);
+
+  const toggleBookmark = (e, id) => {
+    e.stopPropagation();
+    let updated;
+    if (bookmarked.includes(id)) updated = bookmarked.filter(bid => bid !== id);
+    else updated = [...bookmarked, id];
+    setBookmarked(updated);
+    localStorage.setItem('savedColleges', JSON.stringify(updated));
+  };
 
   // Unique districts and types for filter dropdowns
   const districtOptions = useMemo(() => [
@@ -76,19 +92,27 @@ export default function CollegeResults() {
     ...[...new Set(collegeData.map(c => c.affiliation))].sort().map(t => ({ value: t, label: t }))
   ], []);
 
+  const calculateProbability = (req, cutoff) => {
+    if (req === null || req === undefined) return 'N/A';
+    if (cutoff >= req) return 'High Chance';
+    if (cutoff >= req - 1.0) return 'Good Chance';
+    if (cutoff >= req - 2.5) return 'Borderline';
+    return 'Low/No Chance';
+  };
+
   const results = useMemo(() => {
     if (!field || !community) return [];
     return collegeData
-      .filter(college => {
+      .map(college => {
         const fieldData = college.fields[field];
-        if (!fieldData) return false;
-        const req = fieldData[community];
-        return req !== undefined && cutoff >= req;
+        const req = fieldData ? fieldData[community] : null;
+        return {
+          ...college,
+          matchedCutoff: req,
+          probability: calculateProbability(req, cutoff)
+        };
       })
-      .map(college => ({
-        ...college,
-        matchedCutoff: college.fields[field][community],
-      }))
+      .filter(college => college.probability === 'High Chance' || college.probability === 'Good Chance' || college.probability === 'Borderline')
       .sort((a, b) => {
         if (sortBy === 'rank') return a.rank - b.rank;
         if (sortBy === 'cutoff-high') return b.matchedCutoff - a.matchedCutoff;
@@ -107,9 +131,11 @@ export default function CollegeResults() {
       })
       .map(college => {
         const fieldData = college.fields[field];
+        const req = fieldData ? fieldData[community] : null;
         return {
           ...college,
-          matchedCutoff: fieldData && fieldData[community] ? fieldData[community] : null,
+          matchedCutoff: req,
+          probability: calculateProbability(req, cutoff)
         };
       })
       .sort((a, b) => {
@@ -119,7 +145,7 @@ export default function CollegeResults() {
         if (sortBy === 'cutoff-low') return (a.matchedCutoff || 999) - (b.matchedCutoff || 999);
         return 0;
       });
-  }, [field, community, sortBy, filterDistrict, filterType]);
+  }, [field, community, cutoff, sortBy, filterDistrict, filterType]);
 
   const displayedColleges = showAll ? allColleges : results;
 
@@ -250,15 +276,25 @@ export default function CollegeResults() {
                       {college.naac && <span className="cr__badge__naac">NAAC {college.naac}</span>}
                     </div>
 
-                    <div className="cr__card__info">
+                    <div className={`cr__card__info ${college.probability ? 'has-prob' : ''}`}>
                       <div className="cr__card__header">
-                        <h3 className="cr__card__name">
-                          <a href={college.website} target="_blank" rel="noopener noreferrer">{college.name}</a>
-                        </h3>
-                        <div className="cr__card__badges">
-                          <span className="cr__pill cr__pill--type">{college.affiliation}</span>
-                          <span className="cr__pill cr__pill--code">TNEA: {college.tneaCode}</span>
+                        <div className="cr__card__header_content">
+                          <h3 className="cr__card__name">
+                            <a href={college.website} target="_blank" rel="noopener noreferrer">{college.name}</a>
+                          </h3>
+                          <div className="cr__card__badges">
+                            {college.probability === 'High Chance' && <span className="cr__pill cr__prob--high"><i className="fa-solid fa-circle-check"></i> High Chance</span>}
+                            {college.probability === 'Good Chance' && <span className="cr__pill cr__prob--good"><i className="fa-solid fa-thumbs-up"></i> Good Chance</span>}
+                            {college.probability === 'Borderline' && <span className="cr__pill cr__prob--borderline"><i className="fa-solid fa-triangle-exclamation"></i> Borderline</span>}
+                          </div>
                         </div>
+                        <button 
+                          className={`cr__bookmark__btn ${bookmarked.includes(college.id) ? 'active' : ''}`}
+                          onClick={(e) => toggleBookmark(e, college.id)}
+                          title="Save to Shortlist"
+                        >
+                          <i className={`${bookmarked.includes(college.id) ? 'fa-solid' : 'fa-regular'} fa-bookmark`}></i>
+                        </button>
                       </div>
 
                       <div className="cr__card__meta">
@@ -266,7 +302,7 @@ export default function CollegeResults() {
                         <span><i className="fa-solid fa-building-columns"></i> {college.type}</span>
                         <span><i className="fa-solid fa-calendar"></i> Est. {college.established}</span>
                         {college.nirf && <span><i className="fa-solid fa-ranking-star"></i> NIRF #{college.nirf}</span>}
-                        {college.campus && <span><i className="fa-solid fa-map"></i> {college.campus}</span>}
+                        {college.placements?.averagePackage && <span><i className="fa-solid fa-briefcase"></i> {college.placements.averagePackage} Avg</span>}
                         <span><i className="fa-solid fa-users"></i> Intake: {college.totalIntake}</span>
                       </div>
 
@@ -299,7 +335,32 @@ export default function CollegeResults() {
                   <AnimatePresence>
                     {expandedCollege === college.id && (
                       <motion.div className="cr__expanded" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.35 }}>
-
+                        
+                        {/* Rich Meta Grid (Placements & Fees) */}
+                        {expandedData.placements && (
+                          <div className="cr__expanded__rich">
+                            <div className="cr__rich__box cr__rich--placements">
+                              <div className="cr__rich__icon"><i className="fa-solid fa-briefcase"></i></div>
+                              <div className="cr__rich__content">
+                                <h4>Placement Stats</h4>
+                                <p>Average: <strong>{expandedData.placements.averagePackage}</strong></p>
+                                <p>Highest: <strong>{expandedData.placements.highestPackage}</strong> ({expandedData.placements.placementPercentage} Placed)</p>
+                                <p className="cr__rich__recruiters">Top Recruiters: {expandedData.placements.topRecruiters.join(', ')}</p>
+                              </div>
+                            </div>
+                            <div className="cr__rich__box cr__rich--fees">
+                              <div className="cr__rich__icon"><i className="fa-solid fa-indian-rupee-sign"></i></div>
+                              <div className="cr__rich__content">
+                                <h4>Fee Structure</h4>
+                                <p>Government Quota: <strong>{expandedData.fees.governmentQuota}</strong></p>
+                                <p>Management Quota: <strong>{expandedData.fees.managementQuota}</strong></p>
+                                <p className="cr__rich__facilities">
+                                  <strong>Facilities:</strong> {expandedData.facilities?.map(f => <span key={f} className="cr__facility__tag">{f}</span>)}
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        )}
                         {/* Course selector */}
                         <div className="cr__course__selector">
                           <h4>Select a Course to View Cutoffs</h4>

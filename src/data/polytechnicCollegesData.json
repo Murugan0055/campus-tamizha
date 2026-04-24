@@ -1,0 +1,1049 @@
+[
+  {
+    "id": 7000,
+    "name": "Central Polytechnic College (Autonomous)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "101",
+    "rank": 1,
+    "established": "1916",
+    "category": "Polytechnic",
+    "website": "https://www.centralpolytechnic.ac.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in ECE": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "High Merit"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "L&T",
+        "BHEL",
+        "TVS",
+        "Hyundai",
+        "Ford"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Industry Grade Workshops",
+      "CAD Labs",
+      "Library",
+      "Hostels",
+      "Sports"
+    ],
+    "notes": "Originally 'The Madras Trades School' (1916), renamed Central Polytechnic College in 1946. Oldest and top-ranked government polytechnic in Tamil Nadu. Autonomous since 1976."
+  },
+  {
+    "id": 7001,
+    "name": "Institute of Printing Technology",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "102",
+    "rank": 2,
+    "established": "1953",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 240,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Printing Technology": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Printing & Media Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Publishing Houses",
+        "Printing Firms",
+        "Media Companies"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Printing Labs",
+      "Pre-Press Labs",
+      "Library"
+    ],
+    "notes": "Specialised government polytechnic for printing technology. Located in Tharamani, Chennai."
+  },
+  {
+    "id": 7002,
+    "name": "Institute of Chemical Technology",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "103",
+    "rank": 3,
+    "established": "1955",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 180,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Chemical Engineering": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Plastic Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Chemical Plants",
+        "CIPET",
+        "Refineries",
+        "Pharma Companies"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Chemical Labs",
+      "Research Facilities",
+      "Library"
+    ],
+    "notes": "Specialised government polytechnic for chemical technology. Located in Tharamani, Chennai."
+  },
+  {
+    "id": 7003,
+    "name": "Institute of Leather Technology",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "104",
+    "rank": 4,
+    "established": "1956",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Leather Technology": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Footwear Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Leather Export Companies",
+        "Footwear Brands",
+        "Tanneries"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Leather Technology Labs",
+      "Workshop",
+      "Library"
+    ],
+    "notes": "Only specialised government institute for leather technology diploma in South India."
+  },
+  {
+    "id": 7004,
+    "name": "Institute of Textile Technology",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "105",
+    "rank": 5,
+    "established": "1956",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 180,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Textile Technology": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Garment Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Textile Mills",
+        "Garment Exporters",
+        "Spinning Mills"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Weaving Labs",
+      "Textile Testing Labs",
+      "Library"
+    ],
+    "notes": "Specialised institute for textile technology diploma. Part of the Tharamani cluster."
+  },
+  {
+    "id": 7005,
+    "name": "State Institute of Commerce Education",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "106",
+    "rank": 6,
+    "established": "1960",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Commercial Practice": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Office Management": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Banks",
+        "Corporate Offices",
+        "Government Departments"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Computer Labs",
+      "Library",
+      "Seminar Hall"
+    ],
+    "notes": "Unique commerce-focused government polytechnic in Tamil Nadu. Located in Tharamani, Chennai."
+  },
+  {
+    "id": 7006,
+    "name": "TPEVR Government Polytechnic College",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "109",
+    "rank": 7,
+    "established": "1961",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 480,
+    "campus": "Vellore",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in ECE": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Local Industries",
+        "Government Departments",
+        "Private Firms"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Workshops",
+      "Labs",
+      "Library",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Named after freedom fighter T.P.E.V. Ramasamy. Government polytechnic serving Vellore district."
+  },
+  {
+    "id": 7007,
+    "name": "Government Polytechnic College",
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "110",
+    "rank": 8,
+    "established": "1968",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 360,
+    "campus": "Krishnagiri",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Hosur Industries",
+        "Automobile Sector",
+        "Government PWD"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Workshops",
+      "Labs",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Located in Krishnagiri. Serves students from Hosur industrial belt."
+  },
+  {
+    "id": 7008,
+    "name": "PSG Polytechnic College",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government (Aided)",
+    "affiliation": "DOTE",
+    "tneaCode": "N/A",
+    "rank": 10,
+    "established": "1939",
+    "category": "Polytechnic",
+    "website": "https://psgpolytech.ac.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 600,
+    "campus": "Part of PSG Campus",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "85% in 10th"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in ECE": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "82% in 10th"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "L&T",
+        "TVS",
+        "Roots",
+        "Pricol",
+        "Elgi Equipments"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹15,000/year",
+      "managementQuota": "₹35,000/year",
+      "hostelFees": "₹60,000/year"
+    },
+    "facilities": [
+      "Industry Grade Workshops",
+      "CAD Labs",
+      "Library",
+      "Hostels",
+      "Sports"
+    ],
+    "notes": "Established 1939. Government-aided, ISO 9001 certified, Autonomous status since 1976. One of India's oldest and top polytechnics."
+  },
+  {
+    "id": 7009,
+    "name": "Murugappa Polytechnic College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government (Aided)",
+    "affiliation": "DOTE",
+    "tneaCode": "N/A",
+    "rank": 11,
+    "established": "1957",
+    "category": "Polytechnic",
+    "website": "https://murugappapoly.ac.in/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 400,
+    "campus": "12.5 Hectares, Avadi, Chennai",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "78% in 10th"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in ECE": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "82% in 10th"
+      },
+      "Diploma in Robotics": {
+        "Cutoff": "85% in 10th"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Ashok Leyland",
+        "Murugappa Group",
+        "Hyundai",
+        "Ford",
+        "TAFE"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹30,000/year",
+      "hostelFees": "₹45,000/year"
+    },
+    "facilities": [
+      "Advanced Robotics Lab",
+      "Tool Room",
+      "Library",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Founded by AMM Charities Trust in memory of Dewan Bahadur AM Murugappa Chettiar. 12.5-hectare campus. Known for core manufacturing placements."
+  },
+  {
+    "id": 7010,
+    "name": "Tamil Nadu Polytechnic College (Autonomous)",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "116",
+    "rank": 15,
+    "established": "1955",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 720,
+    "campus": "Madurai",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in ECE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "TVS Motors",
+        "Rane Group",
+        "L&T",
+        "Madurai Industries"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Workshops",
+      "Advanced Labs",
+      "Library",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Autonomous government polytechnic. One of the premier government polytechnics in South Tamil Nadu."
+  },
+  {
+    "id": 7011,
+    "name": "Dr. Dharmambal Government Polytechnic College for Women",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "175",
+    "rank": 21,
+    "established": "1962",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 480,
+    "campus": "Tharamani, Chennai",
+    "fields": {
+      "Diploma in Garment Technology": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in ECE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Commercial Practice": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Garment Exporters",
+        "IT Companies",
+        "Government Departments"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Garment Labs",
+      "Computer Labs",
+      "Library",
+      "Women Hostel"
+    ],
+    "notes": "First women's polytechnic in Chennai (1962). Exclusively for women students. Named after Dr. Dharmambal."
+  },
+  {
+    "id": 7012,
+    "name": "Government Polytechnic College for Women",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "176",
+    "rank": 22,
+    "established": "1970",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 360,
+    "campus": "Coimbatore",
+    "fields": {
+      "Diploma in ECE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Textile Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "4.5 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Textile Firms",
+        "IT Companies",
+        "Garment Industries"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Computer Labs",
+      "Textile Labs",
+      "Library",
+      "Women Hostel"
+    ],
+    "notes": "Government women's polytechnic in Coimbatore."
+  },
+  {
+    "id": 7013,
+    "name": "Bharathiar Centenary Memorial Government Women's Polytechnic College",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "178",
+    "rank": 24,
+    "established": "1995",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 240,
+    "campus": "Ettayapuram, Thoothukudi",
+    "fields": {
+      "Diploma in ECE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Textile Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "4.5 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Textile Firms",
+        "IT Companies",
+        "TNEB"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Computer Labs",
+      "Textile Labs",
+      "Library",
+      "Women Hostel"
+    ],
+    "notes": "Named in memory of poet Bharathiar. Women-only government polytechnic at Ettayapuram."
+  },
+  {
+    "id": 7014,
+    "name": "Institute of Ceramic Technology",
+    "district": "Cuddalore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "405",
+    "rank": 25,
+    "established": "1958",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "Virudhachalam, Cuddalore",
+    "fields": {
+      "Diploma in Ceramic Technology": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Ceramic Industries",
+        "Tile Manufacturers",
+        "Glass Industries"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Ceramic Technology Labs",
+      "Kilns",
+      "Library"
+    ],
+    "notes": "Only government polytechnic specialising in Ceramic Technology in Tamil Nadu. Located at Virudhachalam."
+  },
+  {
+    "id": 7015,
+    "name": "Institute of Tool Engineering",
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "DOTE",
+    "tneaCode": "413",
+    "rank": 26,
+    "established": "1963",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "Dindigul",
+    "fields": {
+      "Diploma in Tool & Die Making": {
+        "Cutoff": "High Merit"
+      },
+      "Diploma in Production Engineering": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Tool Rooms",
+        "Auto Components",
+        "Defence Industries"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,150/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹27,000/year"
+    },
+    "facilities": [
+      "Tool Room",
+      "CNC Machines",
+      "Precision Labs",
+      "Library"
+    ],
+    "notes": "Specialised government polytechnic for Tool Engineering in Dindigul. High demand for graduates in manufacturing sector."
+  },
+  {
+    "id": 7016,
+    "name": "P.T. Lee Chengalvaraya Naicker Polytechnic College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government (Aided)",
+    "affiliation": "DOTE",
+    "tneaCode": "201",
+    "rank": 27,
+    "established": "1960",
+    "category": "Polytechnic",
+    "website": "https://dte.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 300,
+    "campus": "Vepery, Chennai",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "Merit Based"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Chennai Industries",
+        "Government Departments",
+        "Private Firms"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹10,000/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Workshops",
+      "Labs",
+      "Library"
+    ],
+    "notes": "Named after philanthropist P.T. Lee Chengalvaraya Naicker. Government-aided college in Vepery, Chennai."
+  },
+  {
+    "id": 7017,
+    "name": "Ramakrishna Mission Polytechnic College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government (Aided)",
+    "affiliation": "DOTE",
+    "tneaCode": "202",
+    "rank": 28,
+    "established": "1954",
+    "category": "Polytechnic",
+    "website": "https://rkmpolytechnicchennai.org/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 360,
+    "campus": "Chennai",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "80% in 10th"
+      },
+      "Diploma in Civil": {
+        "Cutoff": "78% in 10th"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "78% in 10th"
+      },
+      "Diploma in CSE": {
+        "Cutoff": "80% in 10th"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "L&T",
+        "TVS",
+        "TCS",
+        "Government Departments"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹28,000/year",
+      "hostelFees": "₹42,000/year"
+    },
+    "facilities": [
+      "Workshops",
+      "Labs",
+      "Library",
+      "Hostel",
+      "Sports",
+      "Meditation Hall"
+    ],
+    "notes": "Run by Ramakrishna Mission. Values-based technical education. One of the top-rated aided polytechnics in Chennai."
+  },
+  {
+    "id": 7018,
+    "name": "CPAT – TVS Polytechnic College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "DOTE",
+    "tneaCode": "N/A",
+    "rank": 29,
+    "established": "1984",
+    "category": "Polytechnic",
+    "website": "https://tvspolytechnic.com/",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 240,
+    "campus": "Chennai",
+    "fields": {
+      "Diploma in Mechanical": {
+        "Cutoff": "75% in 10th"
+      },
+      "Diploma in Mechatronics": {
+        "Cutoff": "78% in 10th"
+      },
+      "Diploma in Robotics & Automation": {
+        "Cutoff": "78% in 10th"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "75% in 10th"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "TVS Group",
+        "Sundaram Industries",
+        "Lucas TVS",
+        "Delphi TVS"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹40,000/year",
+      "hostelFees": "₹50,000/year"
+    },
+    "facilities": [
+      "Industry-Grade Workshops",
+      "Automation Labs",
+      "Robotics Lab",
+      "Library",
+      "Sports"
+    ],
+    "notes": "Sponsored by the TVS Group. AICTE-approved. Strong industry connection with TVS group companies. Known for multiskilled training."
+  },
+  {
+    "id": 7019,
+    "name": "CPCL Polytechnic College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "DOTE",
+    "tneaCode": "N/A",
+    "rank": 30,
+    "established": "1986",
+    "category": "Polytechnic",
+    "website": "https://cpcl.co.in/",
+    "image": "https://images.unsplash.com/photo-1541888062823-3dbd181050e1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 240,
+    "campus": "Manali, Chennai",
+    "fields": {
+      "Diploma in Chemical Engineering": {
+        "Cutoff": "75% in 10th"
+      },
+      "Diploma in Mechanical": {
+        "Cutoff": "75% in 10th"
+      },
+      "Diploma in EEE": {
+        "Cutoff": "73% in 10th"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "92%",
+      "topRecruiters": [
+        "CPCL",
+        "Indian Oil",
+        "HPCL",
+        "Chemical Plants"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹38,000/year",
+      "hostelFees": "₹45,000/year"
+    },
+    "facilities": [
+      "Chemical Process Labs",
+      "Workshops",
+      "Library",
+      "Sports"
+    ],
+    "notes": "Founded by CPCL Educational Trust. Strong industry tie-ups with petroleum and petrochemical sector. Located in Manali, Chennai."
+  }
+]

@@ -12,8 +12,21 @@
     "avgFees": "₹50,000 – ₹4,00,000/year",
     "avgSalary": "₹4 – ₹12 LPA",
     "popular": true,
-    "specializations": ["Computer Science", "Mechanical", "ECE", "Civil", "Information Technology", "Electrical"],
-    "skills": ["Algorithms", "System Design", "Technical Problem Solving", "Data Analysis", "Project Management"],
+    "specializations": [
+      "Computer Science",
+      "Mechanical",
+      "ECE",
+      "Civil",
+      "Information Technology",
+      "Electrical"
+    ],
+    "skills": [
+      "Algorithms",
+      "System Design",
+      "Technical Problem Solving",
+      "Data Analysis",
+      "Project Management"
+    ],
     "description": "B.Tech is a four-year undergraduate engineering degree that covers core and applied aspects of engineering and technology. It is one of India's most sought-after programs with specializations in Computer Science, Mechanical, Electrical, Civil, Electronics, and more.",
     "highlights": [
       "Wide range of specializations available",
@@ -23,21 +36,62 @@
       "Eligibility for government engineering services (IES/ESE)"
     ],
     "topColleges": [
-      { "name": "IIT Madras", "location": "Chennai, TN", "fees": "₹2,20,000/year" },
-      { "name": "NIT Trichy", "location": "Tiruchirappalli, TN", "fees": "₹1,50,000/year" },
-      { "name": "Anna University (CEG)", "location": "Chennai, TN", "fees": "₹35,000/year" },
-      { "name": "IIT Bombay", "location": "Mumbai, MH", "fees": "₹2,20,000/year" },
-      { "name": "VIT Vellore", "location": "Vellore, TN", "fees": "₹1,97,000/year" },
-      { "name": "SRM IST", "location": "Chennai, TN", "fees": "₹2,50,000/year" }
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "IIT Bombay",
+        "location": "Mumbai, MH",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹1,97,000/year"
+      }
     ],
     "jobOpportunities": [
-      { "role": "Software Engineer", "avgSalary": "₹6 – ₹15 LPA" },
-      { "role": "Data Scientist", "avgSalary": "₹8 – ₹20 LPA" },
-      { "role": "Mechanical Engineer", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Civil Engineer", "avgSalary": "₹3.5 – ₹7 LPA" },
-      { "role": "DevOps Engineer", "avgSalary": "₹7 – ₹18 LPA" }
+      {
+        "role": "Software Engineer",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Data Scientist",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Mechanical Engineer",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Civil Engineer",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "DevOps Engineer",
+        "avgSalary": "₹7 – ₹18 LPA"
+      }
     ],
-    "entranceExams": ["JEE Main", "JEE Advanced", "TNEA", "BITSAT", "VITEEE", "SRMJEEE"],
+    "entranceExams": [
+      "JEE Main",
+      "JEE Advanced",
+      "TNEA",
+      "BITSAT",
+      "VITEEE",
+      "SRMJEEE"
+    ],
     "syllabus": [
       "Year 1: Engineering Mathematics, Physics, Chemistry, Basic Electronics, Programming (C/Python), Workshop",
       "Year 2: Data Structures, Digital Electronics, Engineering Mechanics, Electrical Circuits, OOP",
@@ -45,861 +99,14 @@
       "Year 4: Advanced electives, Industry internship, Major Project / Thesis"
     ],
     "faqs": [
-      { "q": "What is the difference between B.Tech and BE?", "a": "B.Tech focuses more on practical and skill-based learning, while BE emphasizes theoretical knowledge. However, both are equivalent in terms of job eligibility and value." },
-      { "q": "Is JEE Main mandatory for B.Tech admission?", "a": "JEE Main is required for NITs, IIITs, and central universities. State-level exams like TNEA (Tamil Nadu) use 12th marks for admission to state colleges." },
-      { "q": "What is the scope after B.Tech?", "a": "Graduates can pursue jobs in IT, core engineering, or go for higher studies like M.Tech, MBA, MS, or appear for government exams like IES, GATE." }
-    ]
-  },
-  {
-    "id": "mtech",
-    "name": "M.Tech",
-    "fullForm": "Master of Technology",
-    "category": "Engineering",
-    "icon": "fa-solid fa-gears",
-    "duration": "2 Years",
-    "level": "Postgraduate",
-    "eligibility": "B.Tech / BE with valid GATE score, minimum 60% in graduation",
-    "admissionProcess": "GATE score-based counselling / Institute-level entrance exams",
-    "avgFees": "₹30,000 – ₹3,00,000/year",
-    "avgSalary": "₹6 – ₹18 LPA",
-    "popular": false,
-    "specializations": ["VLSI Design", "Structural Engineering", "Computer Science Research", "Power Systems", "Thermal Engineering"],
-    "skills": ["Advanced Research", "Specialized Technical Analysis", "Simulation & Modeling", "Theoretical Research"],
-    "description": "M.Tech is a two-year postgraduate program that provides advanced technical knowledge and research skills in engineering. It helps professionals specialize in niche areas and opens doors to R&D, teaching, and high-paying industry roles.",
-    "highlights": [
-      "Deep specialization in engineering domains",
-      "GATE-qualified candidates eligible for stipend (₹12,400/month)",
-      "Opens doors to PhD and academic careers",
-      "Higher salary packages compared to B.Tech",
-      "Strong R&D and innovation focus"
-    ],
-    "topColleges": [
-      { "name": "IIT Madras", "location": "Chennai, TN", "fees": "₹40,000/year" },
-      { "name": "IIT Delhi", "location": "New Delhi", "fees": "₹40,000/year" },
-      { "name": "NIT Trichy", "location": "Tiruchirappalli, TN", "fees": "₹60,000/year" },
-      { "name": "Anna University", "location": "Chennai, TN", "fees": "₹25,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Senior Software Engineer", "avgSalary": "₹10 – ₹25 LPA" },
-      { "role": "Research Scientist", "avgSalary": "₹8 – ₹20 LPA" },
-      { "role": "Assistant Professor", "avgSalary": "₹6 – ₹12 LPA" },
-      { "role": "Machine Learning Engineer", "avgSalary": "₹12 – ₹30 LPA" }
-    ],
-    "entranceExams": ["GATE", "PGECET", "TANCET"],
-    "syllabus": [
-      "Year 1: Advanced core subjects, Research Methodology, Lab work, Seminars",
-      "Year 2: Elective specializations, Thesis / Dissertation, Industry project"
-    ],
-    "faqs": [
-      { "q": "Is GATE mandatory for M.Tech?", "a": "GATE is mandatory for admission to IITs, NITs, and government colleges. Some private universities have their own entrance exams." },
-      { "q": "Can I do M.Tech without work experience?", "a": "Yes, fresh B.Tech graduates with a valid GATE score can directly pursue M.Tech." }
-    ]
-  },
-  {
-    "id": "mbbs",
-    "name": "MBBS",
-    "fullForm": "Bachelor of Medicine and Bachelor of Surgery",
-    "category": "Medical",
-    "icon": "fa-solid fa-stethoscope",
-    "duration": "5.5 Years (incl. internship)",
-    "level": "Undergraduate",
-    "eligibility": "10+2 with PCB (Physics, Chemistry, Biology), minimum 50% aggregate, NEET qualified",
-    "admissionProcess": "NEET UG score-based counselling (All India + State quota)",
-    "avgFees": "₹20,000 – ₹25,00,000/year",
-    "avgSalary": "₹6 – ₹15 LPA",
-    "popular": true,
-    "specializations": ["Anatomy", "Physiology", "Pathology", "General Medicine", "Surgery", "Pediatrics"],
-    "skills": ["Clinical Diagnosis", "Patient Care", "Medical Ethics", "Emergency Response", "Health Advocacy"],
-    "description": "MBBS is the most prestigious medical degree in India, covering comprehensive medical education including anatomy, physiology, pharmacology, pathology, surgery, and clinical rotations. It is the primary qualification to become a practicing doctor.",
-    "highlights": [
-      "Most respected medical degree in India",
-      "Mandatory for practicing medicine legally",
-      "Leads to specialization via MD/MS",
-      "Government medical colleges offer affordable education",
-      "High social impact and job security"
-    ],
-    "topColleges": [
-      { "name": "Madras Medical College", "location": "Chennai, TN", "fees": "₹28,000/year" },
-      { "name": "AIIMS Delhi", "location": "New Delhi", "fees": "₹5,500/year" },
-      { "name": "JIPMER Puducherry", "location": "Puducherry", "fees": "₹10,950/year" },
-      { "name": "Stanley Medical College", "location": "Chennai, TN", "fees": "₹25,000/year" },
-      { "name": "CMC Vellore", "location": "Vellore, TN", "fees": "₹2,50,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "General Physician", "avgSalary": "₹6 – ₹12 LPA" },
-      { "role": "Surgeon (after MD/MS)", "avgSalary": "₹15 – ₹40 LPA" },
-      { "role": "Medical Officer (Govt.)", "avgSalary": "₹8 – ₹14 LPA" },
-      { "role": "Hospital Administrator", "avgSalary": "₹8 – ₹15 LPA" }
-    ],
-    "entranceExams": ["NEET UG"],
-    "syllabus": [
-      "Year 1: Anatomy, Physiology, Biochemistry",
-      "Year 2: Pharmacology, Pathology, Microbiology, Forensic Medicine",
-      "Year 3: Community Medicine, ENT, Ophthalmology, Clinical postings",
-      "Year 4: Medicine, Surgery, Obstetrics & Gynaecology, Paediatrics",
-      "Year 5: Compulsory Rotatory Residential Internship (CRRI)"
-    ],
-    "faqs": [
-      { "q": "Is NEET the only entrance exam for MBBS?", "a": "Yes, as of 2024, NEET UG is the only entrance exam for MBBS admission in India (All India and State quota)." },
-      { "q": "What is the total cost of MBBS in government colleges?", "a": "Government medical college fees range from ₹20,000 to ₹50,000/year, making it very affordable. Private colleges can cost ₹10-25 lakhs/year." },
-      { "q": "Can I practice after MBBS without PG?", "a": "Yes, you can practice as a general physician after MBBS. However, specialization (MD/MS) is recommended for career growth." }
-    ]
-  },
-  {
-    "id": "bds",
-    "name": "BDS",
-    "fullForm": "Bachelor of Dental Surgery",
-    "category": "Medical",
-    "icon": "fa-solid fa-tooth",
-    "duration": "5 Years (incl. internship)",
-    "level": "Undergraduate",
-    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
-    "admissionProcess": "NEET UG score-based counselling",
-    "avgFees": "₹25,000 – ₹10,00,000/year",
-    "avgSalary": "₹3.5 – ₹8 LPA",
-    "popular": false,
-    "specializations": ["Orthodontics", "Oral Surgery", "Prosthodontics", "Periodontics", "Endodontics"],
-    "skills": ["Dental Surgery", "Oral Examination", "Prosthetics", "Patient Communication"],
-    "description": "BDS is a five-year dental program covering oral health, dental surgery, prosthodontics, orthodontics, and clinical practice. Graduates can practice as dentists or pursue MDS for specialization.",
-    "highlights": [
-      "Opportunity to open own dental clinic",
-      "Growing demand for cosmetic dentistry",
-      "Less competitive than MBBS",
-      "Can specialize via MDS"
-    ],
-    "topColleges": [
-      { "name": "Madras Dental College", "location": "Chennai, TN", "fees": "₹30,000/year" },
-      { "name": "SRM Dental College", "location": "Chennai, TN", "fees": "₹4,00,000/year" },
-      { "name": "Maulana Azad Dental College", "location": "New Delhi", "fees": "₹15,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Dentist", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Orthodontist (after MDS)", "avgSalary": "₹8 – ₹20 LPA" },
-      { "role": "Dental Surgeon", "avgSalary": "₹6 – ₹12 LPA" }
-    ],
-    "entranceExams": ["NEET UG"],
-    "syllabus": [
-      "Year 1: General Anatomy, Physiology, Biochemistry, Dental Materials",
-      "Year 2: Dental Anatomy, Pharmacology, Pathology, Microbiology",
-      "Year 3: Prosthodontics, Oral Surgery, Conservative Dentistry",
-      "Year 4: Orthodontics, Periodontics, Community Dentistry, Internship"
-    ],
-    "faqs": [
-      { "q": "Is BDS a good career option?", "a": "Yes, BDS offers stable career opportunities with the ability to set up private practice and specialize in cosmetic or surgical dentistry." }
-    ]
-  },
-  {
-    "id": "bpharm",
-    "name": "B.Pharm",
-    "fullForm": "Bachelor of Pharmacy",
-    "category": "Medical",
-    "icon": "fa-solid fa-capsules",
-    "duration": "4 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 with PCM/PCB, minimum 50%",
-    "admissionProcess": "State-level entrance exams / Merit-based admission",
-    "avgFees": "₹30,000 – ₹2,50,000/year",
-    "avgSalary": "₹3 – ₹7 LPA",
-    "popular": false,
-    "specializations": ["Pharmaceutical Analysis", "Pharmacognosy", "Medicinal Chemistry", "Pharmacy Practice"],
-    "skills": ["Drug Formulation", "Chemical Analysis", "Pharmaceutical Regulations", "Inventory Management"],
-    "description": "B.Pharm is a four-year program focused on pharmaceutical sciences including drug formulation, pharmacology, medicinal chemistry, and clinical pharmacy. It equips students for careers in pharma industry, research, and healthcare.",
-    "highlights": [
-      "Gateway to pharmaceutical industry",
-      "Eligible for Drug Inspector exams",
-      "Can open own pharmacy store",
-      "R&D opportunities in pharma companies"
-    ],
-    "topColleges": [
-      { "name": "JSS College of Pharmacy", "location": "Ooty, TN", "fees": "₹1,50,000/year" },
-      { "name": "Madras Medical College (Pharmacy)", "location": "Chennai, TN", "fees": "₹15,000/year" },
-      { "name": "ICT Mumbai", "location": "Mumbai, MH", "fees": "₹80,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Pharmacist", "avgSalary": "₹3 – ₹5 LPA" },
-      { "role": "Drug Inspector", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "Pharmaceutical Research Analyst", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Medical Representative", "avgSalary": "₹3 – ₹6 LPA" }
-    ],
-    "entranceExams": ["TNPCEE", "GPAT (for M.Pharm)", "NEET (some states)"],
-    "syllabus": [
-      "Year 1: Pharmaceutical Chemistry, Anatomy, Physiology, Biochemistry",
-      "Year 2: Physical Pharmacy, Pharmacognosy, Pathophysiology",
-      "Year 3: Pharmacology, Medicinal Chemistry, Pharmaceutical Engineering",
-      "Year 4: Clinical Pharmacy, Pharmaceutical Analysis, Hospital Pharmacy, Project"
-    ],
-    "faqs": [
-      { "q": "What is the difference between B.Pharm and D.Pharm?", "a": "B.Pharm is a 4-year degree program, while D.Pharm is a 2-year diploma. B.Pharm offers better career prospects and eligibility for higher studies." }
-    ]
-  },
-  {
-    "id": "dpharm",
-    "name": "D.Pharm",
-    "fullForm": "Diploma in Pharmacy",
-    "category": "Medical",
-    "icon": "fa-solid fa-prescription-bottle-medical",
-    "duration": "2 Years",
-    "level": "Diploma",
-    "eligibility": "10+2 with PCM/PCB, minimum 50%",
-    "admissionProcess": "State-level entrance / Merit-based",
-    "avgFees": "₹20,000 – ₹1,50,000/year",
-    "avgSalary": "₹2 – ₹4 LPA",
-    "popular": false,
-    "specializations": ["Hopsital Pharmacy", "Clinical Pharmacy", "Community Pharmacy"],
-    "skills": ["Medicines Handling", "Billing", "Counseling", "Basic First Aid"],
-    "description": "D.Pharm is a two-year diploma program that trains students in basic pharmaceutical sciences to work as licensed pharmacists in retail, hospital, or clinical settings.",
-    "highlights": [
-      "Short duration – 2 years",
-      "Eligible to register as a pharmacist",
-      "Can open a medical store",
-      "Entry-level pharmacy career"
-    ],
-    "topColleges": [
-      { "name": "Govt. College of Pharmacy", "location": "Chennai, TN", "fees": "₹10,000/year" },
-      { "name": "PSG College of Pharmacy", "location": "Coimbatore, TN", "fees": "₹70,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Registered Pharmacist", "avgSalary": "₹2 – ₹4 LPA" },
-      { "role": "Hospital Pharmacist", "avgSalary": "₹2.5 – ₹4.5 LPA" },
-      { "role": "Medical Store Owner", "avgSalary": "Variable" }
-    ],
-    "entranceExams": ["State Pharmacy Entrance", "TNPCEE"],
-    "syllabus": [
-      "Year 1: Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Biochemistry, Human Anatomy",
-      "Year 2: Pharmacology, Community Pharmacy, Drug Store Management, Hospital Pharmacy"
-    ],
-    "faqs": [
-      { "q": "Can I do B.Pharm after D.Pharm?", "a": "Yes, D.Pharm holders can pursue B.Pharm through lateral entry into the 2nd year at many universities." }
-    ]
-  },
-  {
-    "id": "bams",
-    "name": "BAMS",
-    "fullForm": "Bachelor of Ayurvedic Medicine and Surgery",
-    "category": "Medical",
-    "icon": "fa-solid fa-leaf",
-    "duration": "5.5 Years (incl. internship)",
-    "level": "Undergraduate",
-    "eligibility": "10+2 with PCB, NEET UG qualified",
-    "admissionProcess": "NEET UG score-based counselling",
-    "avgFees": "₹25,000 – ₹5,00,000/year",
-    "avgSalary": "₹3 – ₹8 LPA",
-    "popular": false,
-    "specializations": ["Kayachikitsa", "Shalya Tantra", "Panchakarma", "Dravyaguna"],
-    "skills": ["Herbal Identification", "Nadi Pariksha", "Ayurvedic Surgery", "Panchakarma Therapy"],
-    "description": "BAMS is a degree in Ayurvedic Medicine that trains students in traditional Indian medicine, herbal remedies, diagnosis, and Ayurvedic surgical techniques alongside modern medical knowledge.",
-    "highlights": [
-      "Growing demand for alternative medicine globally",
-      "Can practice as an Ayurvedic doctor",
-      "Government job opportunities in AYUSH ministry",
-      "Lower fees compared to MBBS"
-    ],
-    "topColleges": [
-      { "name": "Govt. Siddha Medical College", "location": "Chennai, TN", "fees": "₹15,000/year" },
-      { "name": "BHU Faculty of Ayurveda", "location": "Varanasi, UP", "fees": "₹10,000/year" },
-      { "name": "SDM College of Ayurveda", "location": "Hassan, KA", "fees": "₹3,50,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Ayurvedic Doctor", "avgSalary": "₹3 – ₹8 LPA" },
-      { "role": "AYUSH Medical Officer (Govt.)", "avgSalary": "₹6 – ₹10 LPA" },
-      { "role": "Ayurvedic Consultant", "avgSalary": "₹4 – ₹12 LPA" }
-    ],
-    "entranceExams": ["NEET UG"],
-    "syllabus": [
-      "Year 1: Sanskrit, Padartha Vigyan, Rachana Sharir, Kriya Sharir",
-      "Year 2: Dravyaguna, Rasa Shastra, Roga Nidan",
-      "Year 3: Kayachikitsa, Shalya, Shalakya Tantra",
-      "Year 4: Prasuti & Stri Roga, Kaumarabhritya, Research",
-      "Year 5: Compulsory Rotatory Internship"
-    ],
-    "faqs": [
-      { "q": "Can BAMS doctors prescribe modern medicines?", "a": "BAMS doctors are primarily trained in Ayurvedic medicine. However, some states allow them to practice allopathy after a bridge course." }
-    ]
-  },
-  {
-    "id": "bcom",
-    "name": "B.Com",
-    "fullForm": "Bachelor of Commerce",
-    "category": "Commerce",
-    "icon": "fa-solid fa-indian-rupee-sign",
-    "duration": "3 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 in any stream (Commerce preferred), minimum 50%",
-    "admissionProcess": "Merit-based / CUET for central universities",
-    "avgFees": "₹10,000 – ₹3,00,000/year",
-    "avgSalary": "₹3 – ₹6 LPA",
-    "popular": true,
-    "specializations": ["Accounting & Finance", "Banking & Insurance", "Taxation", "Marketing", "International Business"],
-    "skills": ["Accounting", "Financial Literacy", "Taxation Principles", "Auditing", "Business Math"],
-    "description": "B.Com is a three-year undergraduate program covering accounting, economics, taxation, business law, and financial management. It is the most popular commerce degree and foundation for CA, CS, and MBA.",
-    "highlights": [
-      "Foundation for CA, ICWA, CS certifications",
-      "Wide career options in banking, finance, accounting",
-      "Available in most colleges across India",
-      "Low fees in government colleges",
-      "Can pursue MBA after B.Com"
-    ],
-    "topColleges": [
-      { "name": "SRCC (Shri Ram College of Commerce)", "location": "New Delhi", "fees": "₹28,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹35,000/year" },
-      { "name": "Madras Christian College", "location": "Chennai, TN", "fees": "₹40,000/year" },
-      { "name": "Presidency College", "location": "Chennai, TN", "fees": "₹5,000/year" },
-      { "name": "PSG College of Arts & Science", "location": "Coimbatore, TN", "fees": "₹25,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Accountant", "avgSalary": "₹3 – ₹5 LPA" },
-      { "role": "Tax Consultant", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Bank PO / Clerk", "avgSalary": "₹4 – ₹7 LPA" },
-      { "role": "Financial Analyst", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "Auditor (after CA)", "avgSalary": "₹7 – ₹20 LPA" }
-    ],
-    "entranceExams": ["CUET", "IPU CET", "State-level merit"],
-    "syllabus": [
-      "Year 1: Financial Accounting, Business Economics, Business Law, Business Communication",
-      "Year 2: Corporate Accounting, Cost Accounting, Taxation (Income Tax), Business Statistics",
-      "Year 3: Auditing, Management Accounting, Financial Management, Project / Internship"
-    ],
-    "faqs": [
-      { "q": "Is B.Com good for banking?", "a": "Yes, B.Com graduates are highly eligible for banking exams like IBPS PO, SBI PO, and RBI Grade B." },
-      { "q": "Can I do CA while doing B.Com?", "a": "Yes, many students pursue CA alongside B.Com. It's one of the most common combinations in India." },
-      { "q": "What is B.Com Honours?", "a": "B.Com Honours is an advanced version with in-depth study of accounting and finance, offered by top universities like DU." }
-    ]
-  },
-  {
-    "id": "mcom",
-    "name": "M.Com",
-    "fullForm": "Master of Commerce",
-    "category": "Commerce",
-    "icon": "fa-solid fa-chart-pie",
-    "duration": "2 Years",
-    "level": "Postgraduate",
-    "eligibility": "B.Com or equivalent with minimum 50%",
-    "admissionProcess": "Merit-based / University entrance exam",
-    "avgFees": "₹5,000 – ₹1,50,000/year",
-    "avgSalary": "₹4 – ₹8 LPA",
-    "popular": false,
-    "specializations": ["Investment Banking", "Corporate Finance", "Advanced Taxation", "Banking Management"],
-    "skills": ["Advanced Financial Analysis", "Investment Research", "Strategic Management", "Research Methodology"],
-    "description": "M.Com is a postgraduate program that deepens knowledge in commerce, accounting, taxation, and finance. It is ideal for those pursuing academic careers or advanced roles in financial services.",
-    "highlights": [
-      "Essential for NET/SET and teaching careers",
-      "Advanced finance and accounting knowledge",
-      "Low cost in government universities",
-      "Combine with CA/CS for best results"
-    ],
-    "topColleges": [
-      { "name": "Madras University", "location": "Chennai, TN", "fees": "₹8,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹30,000/year" },
-      { "name": "Delhi School of Economics", "location": "New Delhi", "fees": "₹15,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Assistant Professor", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "Senior Accountant", "avgSalary": "₹5 – ₹8 LPA" },
-      { "role": "Financial Controller", "avgSalary": "₹8 – ₹15 LPA" }
-    ],
-    "entranceExams": ["CUET PG", "TANCET", "University-specific exams"],
-    "syllabus": [
-      "Year 1: Advanced Accounting, Managerial Economics, Research Methodology, Business Environment",
-      "Year 2: Strategic Management, International Finance, Electives, Dissertation"
-    ],
-    "faqs": [
-      { "q": "Is M.Com better than MBA?", "a": "M.Com is more suited for academic/accounting careers, while MBA is better for managerial and corporate roles. It depends on your career goal." }
-    ]
-  },
-  {
-    "id": "bba",
-    "name": "BBA",
-    "fullForm": "Bachelor of Business Administration",
-    "category": "Management",
-    "icon": "fa-solid fa-briefcase",
-    "duration": "3 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 in any stream, minimum 50%",
-    "admissionProcess": "Merit-based / Entrance exams (IPMAT, SET, etc.)",
-    "avgFees": "₹30,000 – ₹4,00,000/year",
-    "avgSalary": "₹3 – ₹6 LPA",
-    "popular": true,
-    "specializations": ["Marketing Management", "Human Resource Management", "Operations Management", "Event Management", "Entrepreneurship"],
-    "skills": ["Communication", "Leadership", "Decision Making", "Strategic Planning", "Market Research"],
-    "description": "BBA is a management-focused undergraduate program that covers marketing, finance, HR, operations, and entrepreneurship. It is the ideal stepping stone for an MBA and builds strong business fundamentals.",
-    "highlights": [
-      "Strong foundation for MBA admission",
-      "Develops leadership and management skills",
-      "Practical learning through case studies and internships",
-      "Entrepreneurship development",
-      "Wide industry exposure"
-    ],
-    "topColleges": [
-      { "name": "Christ University", "location": "Bangalore, KA", "fees": "₹3,25,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹50,000/year" },
-      { "name": "NMIMS Mumbai", "location": "Mumbai, MH", "fees": "₹4,00,000/year" },
-      { "name": "IIM Indore (IPM)", "location": "Indore, MP", "fees": "₹5,50,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Business Analyst", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Marketing Executive", "avgSalary": "₹3 – ₹6 LPA" },
-      { "role": "HR Executive", "avgSalary": "₹3 – ₹5 LPA" },
-      { "role": "Operations Coordinator", "avgSalary": "₹3 – ₹6 LPA" }
-    ],
-    "entranceExams": ["IPMAT", "SET", "NPAT", "CUET", "DU JAT"],
-    "syllabus": [
-      "Year 1: Principles of Management, Business Communication, Financial Accounting, Microeconomics",
-      "Year 2: Marketing Management, HR Management, Business Law, Operations Management",
-      "Year 3: Strategic Management, Entrepreneurship, International Business, Internship/Project"
-    ],
-    "faqs": [
-      { "q": "Is BBA necessary for MBA?", "a": "No, MBA accepts graduates from any field. However, BBA gives you a strong foundation that helps in MBA entrance exams and coursework." }
-    ]
-  },
-  {
-    "id": "mba",
-    "name": "MBA",
-    "fullForm": "Master of Business Administration",
-    "category": "Management",
-    "icon": "fa-solid fa-chart-line",
-    "duration": "2 Years",
-    "level": "Postgraduate",
-    "eligibility": "Bachelor's degree in any discipline, minimum 50%",
-    "admissionProcess": "CAT / MAT / XAT / GMAT score + GD/PI rounds",
-    "avgFees": "₹1,00,000 – ₹25,00,000/year",
-    "avgSalary": "₹8 – ₹30 LPA",
-    "popular": true,
-    "specializations": ["Marketing", "Finance", "Logistics & SCM", "Human Resources", "Digital Marketing", "Business Analytics"],
-    "skills": ["Strategic Leadership", "Networking", "Risk Management", "Negotiation", "Financial Forecasting"],
-    "description": "MBA is the most sought-after postgraduate management degree globally. It covers strategy, finance, marketing, operations, and leadership through case studies, live projects, and industry interactions.",
-    "highlights": [
-      "Highest ROI postgraduate degree",
-      "Average placements at top B-schools exceed ₹20 LPA",
-      "Global career opportunities",
-      "Wide specialization options",
-      "Strong alumni networks"
-    ],
-    "topColleges": [
-      { "name": "IIM Bangalore", "location": "Bangalore, KA", "fees": "₹24,50,000/year" },
-      { "name": "IIM Ahmedabad", "location": "Ahmedabad, GJ", "fees": "₹23,00,000/year" },
-      { "name": "IIT Madras (DoMS)", "location": "Chennai, TN", "fees": "₹10,00,000/year" },
-      { "name": "Great Lakes Chennai", "location": "Chennai, TN", "fees": "₹16,00,000/year" },
-      { "name": "Anna University (DoMS)", "location": "Chennai, TN", "fees": "₹1,50,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Management Consultant", "avgSalary": "₹15 – ₹35 LPA" },
-      { "role": "Product Manager", "avgSalary": "₹12 – ₹30 LPA" },
-      { "role": "Investment Banker", "avgSalary": "₹15 – ₹50 LPA" },
-      { "role": "Marketing Manager", "avgSalary": "₹10 – ₹20 LPA" },
-      { "role": "Operations Manager", "avgSalary": "₹8 – ₹18 LPA" }
-    ],
-    "entranceExams": ["CAT", "XAT", "MAT", "CMAT", "GMAT", "TANCET"],
-    "syllabus": [
-      "Year 1: Organizational Behaviour, Financial Management, Marketing, Economics, IT for Managers, Quantitative Methods",
-      "Year 2: Specialization electives (Finance/Marketing/HR/Operations), Summer internship, Capstone project"
-    ],
-    "faqs": [
-      { "q": "What is the best entrance exam for MBA?", "a": "CAT (Common Admission Test) is the most widely accepted exam for top B-schools like IIMs. XAT, MAT, and GMAT are also popular." },
-      { "q": "Is work experience needed for MBA?", "a": "Not mandatory, but 1-3 years of work experience significantly improves admission chances at top B-schools." }
-    ]
-  },
-  {
-    "id": "ba",
-    "name": "BA",
-    "fullForm": "Bachelor of Arts",
-    "category": "Arts",
-    "icon": "fa-solid fa-palette",
-    "duration": "3 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 in any stream, minimum 45-50%",
-    "admissionProcess": "Merit-based / CUET for central universities",
-    "avgFees": "₹5,000 – ₹1,00,000/year",
-    "avgSalary": "₹2.5 – ₹5 LPA",
-    "popular": false,
-    "specializations": ["English Literature", "Economics", "Psychology", "History", "Sociology", "Political Science"],
-    "skills": ["Critical Thinking", "Writing Skills", "Social Analysis", "Research", "Public Speaking"],
-    "description": "BA is a versatile undergraduate degree offering specializations in English, History, Political Science, Economics, Sociology, Psychology, Tamil, and more. It opens doors to civil services, teaching, journalism, and more.",
-    "highlights": [
-      "Best preparation for UPSC Civil Services",
-      "Most affordable degree program",
-      "Flexible specialization options",
-      "Gateway to MA, B.Ed, Law (LLB)"
-    ],
-    "topColleges": [
-      { "name": "Presidency College", "location": "Chennai, TN", "fees": "₹3,00,000/year" },
-      { "name": "Madras Christian College", "location": "Chennai, TN", "fees": "₹30,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹25,000/year" },
-      { "name": "St. Stephen's College", "location": "New Delhi", "fees": "₹20,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Civil Services (IAS/IPS)", "avgSalary": "₹8 – ₹20 LPA" },
-      { "role": "Content Writer", "avgSalary": "₹3 – ₹6 LPA" },
-      { "role": "Journalist", "avgSalary": "₹3 – ₹8 LPA" },
-      { "role": "Teacher (after B.Ed)", "avgSalary": "₹3 – ₹6 LPA" },
-      { "role": "Social Worker", "avgSalary": "₹2.5 – ₹5 LPA" }
-    ],
-    "entranceExams": ["CUET", "State-level merit"],
-    "syllabus": [
-      "Year 1: Foundation papers in chosen major & minors, Language papers, Environmental Studies",
-      "Year 2: Core papers in specialization, Allied subjects, Skill-based electives",
-      "Year 3: Advanced core papers, Project / Dissertation, Internship"
-    ],
-    "faqs": [
-      { "q": "Is BA useful for government jobs?", "a": "Yes, BA graduates are eligible for most government exams including UPSC, SSC, Railways, and state PSC exams." }
-    ]
-  },
-  {
-    "id": "bsc",
-    "name": "B.Sc",
-    "fullForm": "Bachelor of Science",
-    "category": "Science",
-    "icon": "fa-solid fa-flask",
-    "duration": "3 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 with Science stream (PCM/PCB), minimum 50%",
-    "admissionProcess": "Merit-based / CUET for central universities",
-    "avgFees": "₹10,000 – ₹1,50,000/year",
-    "avgSalary": "₹2.5 – ₹6 LPA",
-    "popular": true,
-    "specializations": ["Physics", "Chemistry", "Mathematics", "Biotechnology", "Microbiology", "Data Science"],
-    "skills": ["Scientific Methodology", "Laboratory Skills", "Data Analysis", "Mathematical Computation"],
-    "description": "B.Sc is a foundational science degree offering specializations in Physics, Chemistry, Mathematics, Computer Science, Biotechnology, Microbiology, and more. It builds strong analytical and research skills.",
-    "highlights": [
-      "Foundation for M.Sc, PhD, and research careers",
-      "Specializations in emerging fields like Data Science, AI",
-      "Eligible for government science positions (ISRO, DRDO)",
-      "Affordable education",
-      "Good base for competitive exams"
-    ],
-    "topColleges": [
-      { "name": "Presidency College", "location": "Chennai, TN", "fees": "₹4,00,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹30,000/year" },
-      { "name": "St. Joseph's College", "location": "Tiruchirappalli, TN", "fees": "₹20,000/year" },
-      { "name": "Stella Maris College", "location": "Chennai, TN", "fees": "₹35,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Lab Technician", "avgSalary": "₹2.5 – ₹4 LPA" },
-      { "role": "Research Assistant", "avgSalary": "₹3 – ₹6 LPA" },
-      { "role": "Data Analyst (B.Sc CS)", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Quality Analyst", "avgSalary": "₹3 – ₹5 LPA" },
-      { "role": "Scientist (after M.Sc/PhD)", "avgSalary": "₹6 – ₹15 LPA" }
-    ],
-    "entranceExams": ["CUET", "NEST (NISER/CBS)", "State-level merit"],
-    "syllabus": [
-      "Year 1: Core papers in major subject, Allied subjects, Languages, Environmental Studies",
-      "Year 2: Advanced core, Practical labs, Elective papers",
-      "Year 3: Specialization papers, Project work, Skill-based elective, Internship"
-    ],
-    "faqs": [
-      { "q": "Which B.Sc has the best scope?", "a": "B.Sc Computer Science, Data Science, Biotechnology, and Physics have excellent career scope with both industry and research opportunities." },
-      { "q": "Can I do MBA after B.Sc?", "a": "Yes, B.Sc graduates are eligible for MBA entrance exams like CAT, MAT, and XAT." }
-    ]
-  },
-  {
-    "id": "msc",
-    "name": "M.Sc",
-    "fullForm": "Master of Science",
-    "category": "Science",
-    "icon": "fa-solid fa-atom",
-    "duration": "2 Years",
-    "level": "Postgraduate",
-    "eligibility": "B.Sc in relevant discipline, minimum 55%",
-    "admissionProcess": "Entrance exam (JAM, CUET PG, TANCET) / Merit-based",
-    "avgFees": "₹10,000 – ₹2,00,000/year",
-    "avgSalary": "₹3.5 – ₹8 LPA",
-    "popular": false,
-    "specializations": ["Theoretical Physics", "Organic Chemistry", "Genetics", "Cybersecurity", "Applied Mathematics"],
-    "skills": ["Scientific Research", "Data Modeling", "Peer Review", "Experiment Design"],
-    "description": "M.Sc is an advanced science degree that deepens subject expertise in areas like Physics, Chemistry, Mathematics, Biotechnology, and Computer Science. It is essential for research and academic careers.",
-    "highlights": [
-      "Required for PhD and research careers",
-      "Eligible for NET/SET for teaching",
-      "Specialization in emerging fields",
-      "Fellowship and stipend opportunities"
-    ],
-    "topColleges": [
-      { "name": "IIT Madras", "location": "Chennai, TN", "fees": "₹20,000/year" },
-      { "name": "Madras University", "location": "Chennai, TN", "fees": "₹8,000/year" },
-      { "name": "Bharathiar University", "location": "Coimbatore, TN", "fees": "₹10,000/year" },
-      { "name": "IISc Bangalore", "location": "Bangalore, KA", "fees": "₹15,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Research Scientist", "avgSalary": "₹5 – ₹12 LPA" },
-      { "role": "Data Scientist (M.Sc CS/Stats)", "avgSalary": "₹8 – ₹20 LPA" },
-      { "role": "Assistant Professor", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "Lab Manager", "avgSalary": "₹4 – ₹7 LPA" }
-    ],
-    "entranceExams": ["IIT JAM", "CUET PG", "TANCET", "BHU PET"],
-    "syllabus": [
-      "Year 1: Advanced core papers, Practical labs, Research Methodology, Seminar",
-      "Year 2: Specialization electives, Dissertation / Thesis, Viva voce"
-    ],
-    "faqs": [
-      { "q": "Is JAM mandatory for M.Sc?", "a": "JAM is required for IITs and some NITs. State universities use their own entrance exams or CUET PG." }
-    ]
-  },
-  {
-    "id": "llb",
-    "name": "LLB",
-    "fullForm": "Bachelor of Laws",
-    "category": "Law",
-    "icon": "fa-solid fa-scale-balanced",
-    "duration": "3 Years",
-    "level": "Undergraduate",
-    "eligibility": "Any Bachelor's degree with minimum 45%",
-    "admissionProcess": "Entrance exams (CLAT for 3-year LLB) / Merit-based",
-    "avgFees": "₹20,000 – ₹3,00,000/year",
-    "avgSalary": "₹3.5 – ₹8 LPA",
-    "popular": false,
-    "specializations": ["Criminal Law", "Civil Law", "Cyber Law", "Taxation Law", "Family Law"],
-    "skills": ["Legal Research", "Argumentation", "Drafting", "Critical Analysis", "Ethics"],
-    "description": "LLB is a three-year law degree for graduates who wish to enter the legal profession. It covers constitutional law, criminal law, civil procedures, corporate law, and more.",
-    "highlights": [
-      "Opens doors to legal practice and judiciary",
-      "Eligible for judicial service exams",
-      "Corporate law offers high salaries",
-      "Can pursue LLM for specialization"
-    ],
-    "topColleges": [
-      { "name": "Dr. Ambedkar Govt. Law College", "location": "Chennai, TN", "fees": "₹10,000/year" },
-      { "name": "Faculty of Law, DU", "location": "New Delhi", "fees": "₹15,000/year" },
-      { "name": "Govt. Law College Mumbai", "location": "Mumbai, MH", "fees": "₹8,000/year" },
-      { "name": "School of Excellence in Law (TNDALU)", "location": "Chennai, TN", "fees": "₹35,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Advocate / Lawyer", "avgSalary": "₹3 – ₹10 LPA" },
-      { "role": "Corporate Lawyer", "avgSalary": "₹8 – ₹25 LPA" },
-      { "role": "Legal Advisor", "avgSalary": "₹5 – ₹12 LPA" },
-      { "role": "Judge (after Judicial Service)", "avgSalary": "₹10 – ₹25 LPA" }
-    ],
-    "entranceExams": ["CLAT (3-year)", "AILET", "MH CET Law", "TNDALU Entrance"],
-    "syllabus": [
-      "Year 1: Constitutional Law, Law of Contracts, Criminal Law, Family Law",
-      "Year 2: Property Law, Company Law, Labour Law, Environmental Law",
-      "Year 3: Civil Procedure Code, Criminal Procedure Code, Evidence Act, Moot Court, Internship"
-    ],
-    "faqs": [
-      { "q": "What is the difference between 3-year LLB and 5-year BA LLB?", "a": "3-year LLB requires a prior bachelor's degree. 5-year BA LLB (integrated) is pursued directly after 12th and is preferred for NLUs." }
-    ]
-  },
-  {
-    "id": "ballb",
-    "name": "BA LLB",
-    "fullForm": "Bachelor of Arts + Bachelor of Laws (Integrated)",
-    "category": "Law",
-    "icon": "fa-solid fa-gavel",
-    "duration": "5 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 in any stream, minimum 45%",
-    "admissionProcess": "CLAT / AILET / LSAT entrance exams",
-    "avgFees": "₹50,000 – ₹5,00,000/year",
-    "avgSalary": "₹5 – ₹12 LPA",
-    "popular": true,
-    "specializations": ["Corporate Law", "International Law", "Intellectual Property Rights", "Human Rights"],
-    "skills": ["Academic Research", "Public Speaking", "Persuasion", "Analytical Writing"],
-    "description": "BA LLB is a five-year integrated law program that combines humanities and legal studies. It is the most popular route to enter National Law Universities (NLUs) and offers a comprehensive legal education.",
-    "highlights": [
-      "Preferred route for NLU admissions",
-      "Combines arts and legal education",
-      "Saves one year compared to BA + LLB separately",
-      "Top NLU graduates get ₹15-30 LPA placements"
-    ],
-    "topColleges": [
-      { "name": "NLSIU Bangalore", "location": "Bangalore, KA", "fees": "₹2,50,000/year" },
-      { "name": "NALSAR Hyderabad", "location": "Hyderabad, TS", "fees": "₹2,30,000/year" },
-      { "name": "TNDALU", "location": "Chennai, TN", "fees": "₹40,000/year" },
-      { "name": "NUJS Kolkata", "location": "Kolkata, WB", "fees": "₹2,20,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Litigation Lawyer", "avgSalary": "₹5 – ₹15 LPA" },
-      { "role": "Corporate Lawyer", "avgSalary": "₹10 – ₹30 LPA" },
-      { "role": "Legal Researcher", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Public Prosecutor", "avgSalary": "₹6 – ₹12 LPA" }
-    ],
-    "entranceExams": ["CLAT", "AILET", "LSAT India", "MH CET Law"],
-    "syllabus": [
-      "Year 1-2: Political Science, Economics, History, English, Legal Methods",
-      "Year 3: Constitutional Law, Criminal Law, Contract Law, Family Law",
-      "Year 4: Corporate Law, IP Law, International Law, Tax Law",
-      "Year 5: ADR, Drafting, Moot Court, Clinical Course, Dissertation"
-    ],
-    "faqs": [
-      { "q": "Which is better – BA LLB or BBA LLB?", "a": "BA LLB focuses on humanities + law, ideal for litigation and civil services. BBA LLB combines business + law, suited for corporate legal roles." }
-    ]
-  },
-  {
-    "id": "bca",
-    "name": "BCA",
-    "fullForm": "Bachelor of Computer Applications",
-    "category": "Computer Applications",
-    "icon": "fa-solid fa-laptop-code",
-    "duration": "3 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 in any stream (Maths in 12th preferred), minimum 50%",
-    "admissionProcess": "Merit-based / University entrance exams",
-    "avgFees": "₹20,000 – ₹2,50,000/year",
-    "avgSalary": "₹3 – ₹7 LPA",
-    "popular": true,
-    "specializations": ["Web Development", "App Development", "Cloud Computing", "database Management"],
-    "skills": ["Programming", "Logic Building", "Database Management", "UI/UX Awareness"],
-    "description": "BCA is a three-year program focused on computer applications, programming, software development, and web technologies. It is an alternative to B.Tech CSE for students from non-science backgrounds.",
-    "highlights": [
-      "IT career without engineering entrance exam",
-      "Covers programming, databases, networking",
-      "Gateway to MCA for advanced IT roles",
-      "Growing demand for web/app developers",
-      "Lower fees compared to B.Tech"
-    ],
-    "topColleges": [
-      { "name": "Christ University", "location": "Bangalore, KA", "fees": "₹2,25,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹40,000/year" },
-      { "name": "Madras Christian College", "location": "Chennai, TN", "fees": "₹35,000/year" },
-      { "name": "PSG College of Arts & Science", "location": "Coimbatore, TN", "fees": "₹30,00,00/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Software Developer", "avgSalary": "₹3.5 – ₹7 LPA" },
-      { "role": "Web Developer", "avgSalary": "₹3 – ₹6 LPA" },
-      { "role": "System Administrator", "avgSalary": "₹3 – ₹5 LPA" },
-      { "role": "Database Administrator", "avgSalary": "₹4 – ₹8 LPA" }
-    ],
-    "entranceExams": ["CUET", "IPU CET", "AIMA UGAT", "State-level merit"],
-    "syllabus": [
-      "Year 1: C Programming, Mathematics, Digital Electronics, PC Software, Web Technologies",
-      "Year 2: Data Structures, Java, DBMS (SQL), Operating Systems, Computer Networks",
-      "Year 3: Python, Software Engineering, Cloud Computing, Electives, Project"
-    ],
-    "faqs": [
-      { "q": "Is BCA equivalent to B.Tech?", "a": "BCA is a 3-year degree focused on IT applications, while B.Tech CSE is a 4-year engineering degree. Both lead to IT careers, but B.Tech has broader scope." },
-      { "q": "Can I do MCA after BCA?", "a": "Yes, BCA + MCA is a popular combination that provides a strong IT career path equivalent to B.Tech." }
-    ]
-  },
-  {
-    "id": "mca",
-    "name": "MCA",
-    "fullForm": "Master of Computer Applications",
-    "category": "Computer Applications",
-    "icon": "fa-solid fa-code",
-    "duration": "2 Years",
-    "level": "Postgraduate",
-    "eligibility": "BCA / B.Sc (CS/IT) / Any degree with Mathematics, minimum 50%",
-    "admissionProcess": "NIMCET / TANCET / University entrance exams",
-    "avgFees": "₹25,000 – ₹3,00,000/year",
-    "avgSalary": "₹5 – ₹12 LPA",
-    "popular": false,
-    "specializations": ["Artificial Intelligence", "Cyber Security", "Full Stack Development", "Mobile Computing"],
-    "skills": ["Advanced Programming", "System Architecture", "Scalable Dev", "Agile Management"],
-    "description": "MCA is a two-year postgraduate program that provides advanced knowledge in software development, AI/ML, cloud computing, and system design. It is equivalent to M.Tech CSE in terms of IT industry recognition.",
-    "highlights": [
-      "Advanced IT skills for industry readiness",
-      "Equivalent to M.Tech for IT roles",
-      "High placement rates at good colleges",
-      "Specializations in AI, ML, Cloud, Cybersecurity"
-    ],
-    "topColleges": [
-      { "name": "NIT Trichy", "location": "Tiruchirappalli, TN", "fees": "₹35,000/year" },
-      { "name": "Anna University", "location": "Chennai, TN", "fees": "₹25,000/year" },
-      { "name": "Bharathiar University", "location": "Coimbatore, TN", "fees": "₹15,000/year" },
-      { "name": "JNU Delhi", "location": "New Delhi", "fees": "₹10,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Senior Software Developer", "avgSalary": "₹6 – ₹15 LPA" },
-      { "role": "Full Stack Developer", "avgSalary": "₹5 – ₹12 LPA" },
-      { "role": "Cloud Architect", "avgSalary": "₹10 – ₹25 LPA" },
-      { "role": "AI/ML Engineer", "avgSalary": "₹8 – ₹20 LPA" }
-    ],
-    "entranceExams": ["NIMCET", "TANCET", "CUET PG", "MAH MCA CET"],
-    "syllabus": [
-      "Year 1: Advanced Programming (Java/.NET), DBMS, Data Structures, Computer Networks, Software Engineering, AI",
-      "Year 2: Cloud Computing, Machine Learning, Electives, Industry internship, Major Project"
-    ],
-    "faqs": [
-      { "q": "Is MCA still relevant in 2025?", "a": "Yes, MCA is highly relevant as it now covers modern topics like AI, Cloud, and Cybersecurity. The 2-year duration (revised from 3 years) makes it more efficient." }
-    ]
-  },
-  {
-    "id": "bdes",
-    "name": "B.Des",
-    "fullForm": "Bachelor of Design",
-    "category": "Design",
-    "icon": "fa-solid fa-pen-nib",
-    "duration": "4 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 in any stream, minimum 50%",
-    "admissionProcess": "UCEED / NID DAT / NIFT Entrance / Portfolio review",
-    "avgFees": "₹1,00,000 – ₹6,00,000/year",
-    "avgSalary": "₹4 – ₹10 LPA",
-    "popular": false,
-    "specializations": ["UX/UI Design", "Fashion Design", "Product Design", "Graphic Design", "Interior Design"],
-    "skills": ["Creative Design", "Sketching", "Prototyping Tools", "User Empathy", "Visual Communication"],
-    "description": "B.Des is a four-year creative program covering UI/UX design, product design, graphic design, fashion design, and communication design. It blends creativity with technology for modern design careers.",
-    "highlights": [
-      "Booming demand for UX/UI designers in tech industry",
-      "Creative career with high earning potential",
-      "Freelancing and entrepreneurship opportunities",
-      "Top institutes have excellent placement records"
-    ],
-    "topColleges": [
-      { "name": "NID Ahmedabad", "location": "Ahmedabad, GJ", "fees": "₹3,68,000/year" },
-      { "name": "NIFT Chennai", "location": "Chennai, TN", "fees": "₹1,50,000/year" },
-      { "name": "IIT Bombay (IDC)", "location": "Mumbai, MH", "fees": "₹2,00,000/year" },
-      { "name": "Srishti Manipal", "location": "Bangalore, KA", "fees": "₹5,50,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "UI/UX Designer", "avgSalary": "₹5 – ₹15 LPA" },
-      { "role": "Graphic Designer", "avgSalary": "₹3 – ₹8 LPA" },
-      { "role": "Product Designer", "avgSalary": "₹6 – ₹18 LPA" },
-      { "role": "Fashion Designer", "avgSalary": "₹4 – ₹12 LPA" }
-    ],
-    "entranceExams": ["UCEED", "NID DAT", "NIFT Entrance", "CEED"],
-    "syllabus": [
-      "Year 1: Design Fundamentals, Drawing, Color Theory, Digital Tools, Design History",
-      "Year 2: Typography, Branding, User Research, Prototyping, Photography",
-      "Year 3: UI/UX Design, Product Design, Studio projects, Internship",
-      "Year 4: Advanced specialization, Portfolio development, Thesis project"
-    ],
-    "faqs": [
-      { "q": "Is B.Des better than B.Tech for design careers?", "a": "Yes, B.Des is specifically tailored for design careers and provides the creative skills, portfolio, and industry connections that B.Tech does not." }
-    ]
-  },
-  {
-    "id": "bsc-agri",
-    "name": "B.Sc Agriculture",
-    "fullForm": "Bachelor of Science in Agriculture",
-    "category": "Agriculture",
-    "icon": "fa-solid fa-seedling",
-    "duration": "4 Years",
-    "level": "Undergraduate",
-    "eligibility": "10+2 with PCB/PCM or Agriculture, minimum 50%",
-    "admissionProcess": "State-level entrance (TNAU) / ICAR AIEEA / Merit",
-    "avgFees": "₹10,000 – ₹1,50,000/year",
-    "avgSalary": "₹3 – ₹7 LPA",
-    "popular": false,
-    "specializations": ["Crop Science", "Agribusiness Management", "Horticulture", "Soil Science"],
-    "skills": ["Plant Pathology", "Farm Management", "Agricultural Economics", "Modern Irrigation"],
-    "description": "B.Sc Agriculture is a four-year program covering crop science, horticulture, soil science, agricultural engineering, and agribusiness. It prepares students for modern farming, agritech, and government agricultural services.",
-    "highlights": [
-      "Essential for India's agricultural sector",
-      "Government job opportunities (NABARD, FCI, ICAR)",
-      "Scope in agritech startups",
-      "Practical fieldwork and village attachment",
-      "Low fees in state agricultural universities"
-    ],
-    "topColleges": [
-      { "name": "TNAU (Tamil Nadu Agricultural University)", "location": "Coimbatore, TN", "fees": "₹12,500/year" },
-      { "name": "IARI (Pusa)", "location": "New Delhi", "fees": "₹15,000/year" },
-      { "name": "Annamalai University", "location": "Chidambaram, TN", "fees": "₹20,000/year" }
-    ],
-    "jobOpportunities": [
-      { "role": "Agricultural Officer (Govt.)", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "Agronomist", "avgSalary": "₹3 – ₹7 LPA" },
-      { "role": "Agricultural Scientist (ICAR)", "avgSalary": "₹7 – ₹15 LPA" },
-      { "role": "Farm Manager", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Agritech Entrepreneur", "avgSalary": "Variable" }
-    ],
-    "entranceExams": ["TNAU Entrance", "ICAR AIEEA", "State CET"],
-    "syllabus": [
-      "Year 1: Fundamentals of Agriculture, Botany, Chemistry, Agronomy, Soil Science",
-      "Year 2: Crop Production, Entomology, Plant Pathology, Genetics",
-      "Year 3: Animal Husbandry, Horticulture, Agricultural Economics, Extension Education",
-      "Year 4: Agribusiness Management, Advanced electives, Village attachment, Project work"
-    ],
-    "faqs": [
-      { "q": "Is B.Sc Agriculture a good career option?", "a": "Yes, with India's focus on agricultural modernization and agritech, there are growing opportunities in both government and private sectors." }
+      {
+        "q": "What is the difference between B.Tech and BE?",
+        "a": "B.Tech focuses more on practical and skill-based learning, while BE emphasizes theoretical knowledge. However, both are equivalent in terms of job eligibility and value."
+      },
+      {
+        "q": "Is JEE Main mandatory for B.Tech admission?",
+        "a": "JEE Main is required for NITs, IIITs, and central universities. State-level exams like TNEA (Tamil Nadu) use 12th marks for admission to state colleges."
+      }
     ]
   },
   {
@@ -915,8 +122,19 @@
     "avgFees": "₹40,000 – ₹3,00,000/year",
     "avgSalary": "₹3.5 – ₹10 LPA",
     "popular": true,
-    "specializations": ["Mechanical Engineering", "Civil Engineering", "Computer Science", "ECE", "EEE"],
-    "skills": ["Engineering Design", "Machinery Ops", "Construction Management", "Electrical Circuits"],
+    "specializations": [
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Computer Science",
+      "ECE",
+      "EEE"
+    ],
+    "skills": [
+      "Engineering Design",
+      "Machinery Ops",
+      "Construction Management",
+      "Electrical Circuits"
+    ],
     "description": "BE is a four-year engineering degree with emphasis on theoretical foundations of engineering. Offered by universities like Anna University, it is the standard engineering degree in Tamil Nadu.",
     "highlights": [
       "Standard engineering degree in Tamil Nadu",
@@ -925,19 +143,41 @@
       "Strong alumni network across industries"
     ],
     "topColleges": [
-      { "name": "Anna University (CEG)", "location": "Chennai, TN", "fees": "₹35,000/year" },
-      { "name": "PSG College of Technology", "location": "Coimbatore, TN", "fees": "₹70,000/year" },
-      { "name": "TCE Madurai", "location": "Madurai, TN", "fees": "₹50,000/year" },
-      { "name": "SSN College of Engineering", "location": "Chennai, TN", "fees": "₹1,50,000/year" },
-      { "name": "Coimbatore Institute of Technology", "location": "Coimbatore, TN", "fees": "₹50,000/year" }
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      },
+      {
+        "name": "TCE Madurai",
+        "location": "Madurai, TN",
+        "fees": "₹50,000/year"
+      }
     ],
     "jobOpportunities": [
-      { "role": "Software Engineer", "avgSalary": "₹4 – ₹12 LPA" },
-      { "role": "Design Engineer", "avgSalary": "₹3.5 – ₹8 LPA" },
-      { "role": "Project Engineer", "avgSalary": "₹4 – ₹9 LPA" },
-      { "role": "Embedded Systems Engineer", "avgSalary": "₹4 – ₹10 LPA" }
+      {
+        "role": "Software Engineer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Design Engineer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Project Engineer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      }
     ],
-    "entranceExams": ["TNEA", "GATE (for PG)", "Company-specific tests"],
+    "entranceExams": [
+      "TNEA",
+      "GATE (for PG)",
+      "Company-specific tests"
+    ],
     "syllabus": [
       "Year 1: Engineering Mathematics, Physics, Chemistry, Computer Programming, Workshop",
       "Year 2: Core department subjects, Data Structures, Circuit Theory, Strength of Materials",
@@ -945,50 +185,1015 @@
       "Year 4: Electives, Industrial training, Final year project"
     ],
     "faqs": [
-      { "q": "Is BE the same as B.Tech?", "a": "BE and B.Tech are equivalent in terms of value and job eligibility. BE is offered by universities (like Anna University), while B.Tech is offered by autonomous institutions (like IITs)." }
+      {
+        "q": "Is BE the same as B.Tech?",
+        "a": "BE and B.Tech are equivalent in terms of value and job eligibility."
+      }
     ]
   },
   {
-    "id": "ma",
-    "name": "MA",
-    "fullForm": "Master of Arts",
-    "category": "Arts",
-    "icon": "fa-solid fa-book-open",
+    "id": "mtech",
+    "name": "M.Tech",
+    "fullForm": "Master of Technology",
+    "category": "Engineering",
+    "icon": "fa-solid fa-gears",
     "duration": "2 Years",
     "level": "Postgraduate",
-    "eligibility": "BA in relevant discipline, minimum 50%",
-    "admissionProcess": "Merit-based / CUET PG / University entrance exams",
-    "avgFees": "₹5,000 – ₹1,00,000/year",
-    "avgSalary": "₹3 – ₹7 LPA",
+    "eligibility": "B.Tech / BE with valid GATE score, minimum 60% in graduation",
+    "admissionProcess": "GATE score-based counselling / Institute-level entrance exams",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹6 – ₹18 LPA",
     "popular": false,
-    "specializations": ["English Literature", "Applied Psychology", "International Relations", "Public Administration", "History"],
-    "skills": ["Sociological Analysis", "Advanced Writing", "Archival Research", "Counseling Basics"],
-    "description": "MA is a postgraduate program offering advanced study in subjects like English, History, Political Science, Economics, Psychology, Sociology, and Tamil. It is the gateway to academic careers and civil services.",
+    "specializations": [
+      "VLSI Design",
+      "Structural Engineering",
+      "Computer Science Research",
+      "Power Systems",
+      "Thermal Engineering"
+    ],
+    "skills": [
+      "Advanced Research",
+      "Specialized Technical Analysis",
+      "Simulation & Modeling",
+      "Theoretical Research"
+    ],
+    "description": "M.Tech is a two-year postgraduate program that provides advanced technical knowledge and research skills in engineering.",
     "highlights": [
-      "Essential for teaching careers (after NET/SET)",
-      "Strong preparation for UPSC/TNPSC",
-      "PhD pathway for academic careers",
-      "Specialization in research areas"
+      "Deep specialization in engineering domains",
+      "GATE-qualified candidates eligible for stipend (₹12,400/month)",
+      "Opens doors to PhD and academic careers",
+      "Higher salary packages compared to B.Tech"
     ],
     "topColleges": [
-      { "name": "Madras University", "location": "Chennai, TN", "fees": "₹6,00,00/year" },
-      { "name": "JNU Delhi", "location": "New Delhi", "fees": "₹5,000/year" },
-      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹25,000/year" },
-      { "name": "Pondicherry University", "location": "Puducherry", "fees": "₹8,000/year" }
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "IIT Delhi",
+        "location": "New Delhi",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹60,000/year"
+      }
     ],
     "jobOpportunities": [
-      { "role": "Assistant Professor (after NET)", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "Content Strategist", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Civil Services (IAS/IPS)", "avgSalary": "₹8 – ₹20 LPA" },
-      { "role": "Research Fellow", "avgSalary": "₹3 – ₹6 LPA" }
+      {
+        "role": "Senior Software Engineer",
+        "avgSalary": "₹10 – ₹25 LPA"
+      },
+      {
+        "role": "Research Scientist",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Machine Learning Engineer",
+        "avgSalary": "₹12 – ₹30 LPA"
+      }
     ],
-    "entranceExams": ["CUET PG", "TANCET", "JNU Entrance", "BHU PET"],
+    "entranceExams": [
+      "GATE",
+      "PGECET",
+      "TANCET"
+    ],
     "syllabus": [
-      "Year 1: Advanced core papers, Research Methodology, Seminar presentations",
-      "Year 2: Specialization electives, Dissertation / Thesis, Viva voce"
+      "Year 1: Advanced core subjects, Research Methodology, Lab work, Seminars",
+      "Year 2: Elective specializations, Thesis / Dissertation, Industry project"
     ],
     "faqs": [
-      { "q": "Is MA useful for government jobs?", "a": "Yes, MA graduates are eligible for UPSC, TNPSC, and other government exams. MA in Public Administration or Political Science is especially popular for civil services." }
+      {
+        "q": "Is GATE mandatory for M.Tech?",
+        "a": "GATE is mandatory for admission to IITs, NITs, and government colleges."
+      }
+    ]
+  },
+  {
+    "id": "btech-ai",
+    "name": "B.Tech AI & DS",
+    "fullForm": "Bachelor of Technology in Artificial Intelligence & Data Science",
+    "category": "Engineering",
+    "icon": "fa-solid fa-robot",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%",
+    "admissionProcess": "JEE Main / TNEA / Institute-level entrance exams",
+    "avgFees": "₹80,000 – ₹4,50,000/year",
+    "avgSalary": "₹6 – ₹18 LPA",
+    "popular": true,
+    "specializations": [
+      "Machine Learning",
+      "Natural Language Processing",
+      "Big Data Engineering",
+      "Computer Vision",
+      "Reinforcement Learning"
+    ],
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Data Engineering",
+      "TensorFlow",
+      "Statistics"
+    ],
+    "description": "B.Tech AI & Data Science is a cutting-edge engineering program focused on machine learning, deep learning, big data analytics, and artificial intelligence.",
+    "highlights": [
+      "Highest-demand engineering branch in 2024-25",
+      "Average packages often exceed ₹10 LPA at top colleges",
+      "Growing demand across all industries"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "AI/ML Engineer",
+        "avgSalary": "₹8 – ₹25 LPA"
+      },
+      {
+        "role": "Data Scientist",
+        "avgSalary": "₹10 – ₹30 LPA"
+      },
+      {
+        "role": "NLP Engineer",
+        "avgSalary": "₹8 – ₹22 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main",
+      "TNEA",
+      "VITEEE",
+      "SRMJEEE",
+      "BITSAT"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, Programming (Python/C), Data Structures, Discrete Mathematics",
+      "Year 2: Machine Learning, Statistics, Databases, Algorithms, Linear Algebra",
+      "Year 3: Deep Learning, NLP, Computer Vision, Big Data Analytics, Cloud Computing",
+      "Year 4: Reinforcement Learning, AI Ethics, Capstone Project, Industry Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is AI & DS better than CSE?",
+        "a": "AI & DS is a specialization within CSE. If you're sure about AI/ML careers, it's excellent."
+      }
+    ]
+  },
+  {
+    "id": "barch",
+    "name": "B.Arch",
+    "fullForm": "Bachelor of Architecture",
+    "category": "Architecture",
+    "icon": "fa-solid fa-building-columns",
+    "duration": "5 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Mathematics, minimum 50%; NATA or JEE Paper 2 qualified",
+    "admissionProcess": "NATA score / JEE Paper 2 / State-level entrance exams",
+    "avgFees": "₹50,000 – ₹5,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Urban Design",
+      "Interior Architecture",
+      "Landscape Architecture",
+      "Sustainable Design",
+      "Heritage Conservation"
+    ],
+    "skills": [
+      "AutoCAD",
+      "3D Modeling",
+      "Sketching",
+      "Structural Analysis",
+      "Urban Planning"
+    ],
+    "description": "B.Arch is a five-year professional degree that trains students in architectural design, structural systems, urban planning, and building technology. Graduates can work as licensed architects, urban planners, or interior designers.",
+    "highlights": [
+      "Only professional degree for licensed architects",
+      "Council of Architecture (CoA) regulated",
+      "Growing opportunities in smart city projects",
+      "Scope in interior design, urban planning, and real estate",
+      "Freelance and entrepreneurship potential"
+    ],
+    "topColleges": [
+      {
+        "name": "School of Planning and Architecture (SPA)",
+        "location": "New Delhi",
+        "fees": "₹50,000/year"
+      },
+      {
+        "name": "IIT Roorkee (Arch)",
+        "location": "Roorkee, UK",
+        "fees": "₹2,00,000/year"
+      },
+      {
+        "name": "CEPT University",
+        "location": "Ahmedabad, GJ",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Sathyabama Institute",
+        "location": "Chennai, TN",
+        "fees": "₹1,80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Architect",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Urban Planner",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Interior Designer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Landscape Architect",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Real Estate Developer",
+        "avgSalary": "₹6 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NATA",
+      "JEE Paper 2",
+      "State-level entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Architectural Drawing, Building Construction, History of Architecture, Design Studio",
+      "Year 2: Structural Systems, Environmental Science, Design Studio II, Site Planning",
+      "Year 3: Urban Design, Building Services, Architectural Theory, Design Studio III",
+      "Year 4: Advanced Design, Professional Practice, Electives, Design Studio IV",
+      "Year 5: Thesis Project, Internship, Dissertation"
+    ],
+    "faqs": [
+      {
+        "q": "What is NATA?",
+        "a": "NATA (National Aptitude Test in Architecture) is the primary entrance exam for B.Arch conducted by the Council of Architecture."
+      },
+      {
+        "q": "Can I do B.Arch without Maths in 12th?",
+        "a": "No, Mathematics is compulsory in 12th grade for B.Arch admission."
+      }
+    ]
+  },
+  {
+    "id": "aerospace",
+    "name": "B.Tech Aerospace",
+    "fullForm": "Bachelor of Technology in Aerospace Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-plane",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%",
+    "admissionProcess": "JEE Main / JEE Advanced / TNEA / Institute-level exams",
+    "avgFees": "₹80,000 – ₹4,00,000/year",
+    "avgSalary": "₹5 – ₹15 LPA",
+    "popular": false,
+    "specializations": [
+      "Aerodynamics",
+      "Propulsion",
+      "Avionics",
+      "Spacecraft Design",
+      "Structural Analysis"
+    ],
+    "skills": [
+      "MATLAB",
+      "CFD Analysis",
+      "Propulsion Systems",
+      "Aircraft Design",
+      "CAD/CAM"
+    ],
+    "description": "Aerospace Engineering deals with the design, development, and testing of aircraft, spacecraft, and related systems. Graduates find careers in ISRO, DRDO, HAL, and civil aviation.",
+    "highlights": [
+      "Exciting careers in ISRO and defense sector",
+      "HAL, DRDO are major government employers",
+      "Growing civil aviation market in India",
+      "Scope for research in space technology"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Bombay",
+        "location": "Mumbai, MH",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "IIT Kanpur",
+        "location": "Kanpur, UP",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "MIT (Anna University)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Amrita University",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,90,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Aerospace Engineer (ISRO/HAL)",
+        "avgSalary": "₹7 – ₹15 LPA"
+      },
+      {
+        "role": "Aircraft Maintenance Engineer",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Defense Scientist (DRDO)",
+        "avgSalary": "₹8 – ₹18 LPA"
+      },
+      {
+        "role": "Flight Simulation Engineer",
+        "avgSalary": "₹6 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main",
+      "JEE Advanced",
+      "TNEA",
+      "BITSAT"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Chemistry, Programming, Workshop",
+      "Year 2: Aerodynamics, Fluid Mechanics, Thermodynamics, Materials Science",
+      "Year 3: Propulsion, Aircraft Structures, Avionics, Flight Mechanics",
+      "Year 4: Spacecraft Design, Electives, Industrial Training, Major Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is Aerospace Engineering good for government jobs?",
+        "a": "Yes, ISRO, DRDO, HAL, and IAF are major employers of Aerospace graduates in India."
+      }
+    ]
+  },
+  {
+    "id": "marine",
+    "name": "B.Tech Marine",
+    "fullForm": "Bachelor of Technology in Marine Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-ship",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%, medical fitness required",
+    "admissionProcess": "IMU CET / JEE / Institute-level entrance",
+    "avgFees": "₹1,00,000 – ₹5,00,000/year",
+    "avgSalary": "₹6 – ₹25 LPA",
+    "popular": false,
+    "specializations": [
+      "Ship Design",
+      "Naval Architecture",
+      "Marine Propulsion",
+      "Offshore Engineering"
+    ],
+    "skills": [
+      "Marine Diesel Engines",
+      "Navigation Systems",
+      "Ship Maintenance",
+      "CAD Designing"
+    ],
+    "description": "Marine Engineering involves the design, construction, and maintenance of ships, submarines, and offshore platforms. Graduates can work as marine engineers on ships or in shipyards with high salaries.",
+    "highlights": [
+      "Very high salaries especially for sea-going engineers",
+      "Global job opportunities on international ships",
+      "Shortage of skilled marine engineers in India",
+      "Scope in offshore oil & gas industry"
+    ],
+    "topColleges": [
+      {
+        "name": "IMU Chennai (Indian Maritime University)",
+        "location": "Chennai, TN",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "Tolani Maritime Institute",
+        "location": "Pune, MH",
+        "fees": "₹3,50,000/year"
+      },
+      {
+        "name": "BITS Pilani (Ocean Engg)",
+        "location": "Goa, GA",
+        "fees": "₹4,50,000/year"
+      },
+      {
+        "name": "SRM IST (Marine)",
+        "location": "Chennai, TN",
+        "fees": "₹2,80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Marine Engineer (Offshore)",
+        "avgSalary": "₹12 – ₹30 LPA"
+      },
+      {
+        "role": "Naval Architect",
+        "avgSalary": "₹7 – ₹18 LPA"
+      },
+      {
+        "role": "Ship Superintendent",
+        "avgSalary": "₹10 – ₹22 LPA"
+      },
+      {
+        "role": "Port Engineer",
+        "avgSalary": "₹8 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IMU CET",
+      "JEE Main",
+      "State entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Fluid Mechanics, Workshop",
+      "Year 2: Thermodynamics, Marine Engines, Ship Design, Electrical Machines",
+      "Year 3: Naval Architecture, Marine Propulsion, Electronics, Ship Stability",
+      "Year 4: Offshore Engineering, Safety, Sea Training, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "Do I need medical fitness for Marine Engineering?",
+        "a": "Yes, candidates must pass a medical examination as per Directorate General of Shipping (DGS) standards."
+      }
+    ]
+  },
+  {
+    "id": "mbbs",
+    "name": "MBBS",
+    "fullForm": "Bachelor of Medicine and Bachelor of Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-stethoscope",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB (Physics, Chemistry, Biology), minimum 50% aggregate, NEET qualified",
+    "admissionProcess": "NEET UG score-based counselling (All India + State quota)",
+    "avgFees": "₹20,000 – ₹25,00,000/year",
+    "avgSalary": "₹6 – ₹15 LPA",
+    "popular": true,
+    "specializations": [
+      "Anatomy",
+      "Physiology",
+      "Pathology",
+      "General Medicine",
+      "Surgery",
+      "Pediatrics"
+    ],
+    "skills": [
+      "Clinical Diagnosis",
+      "Patient Care",
+      "Medical Ethics",
+      "Emergency Response",
+      "Health Advocacy"
+    ],
+    "description": "MBBS is the most prestigious medical degree in India, covering comprehensive medical education including anatomy, physiology, pharmacology, pathology, surgery, and clinical rotations.",
+    "highlights": [
+      "Most respected medical degree in India",
+      "Mandatory for practicing medicine legally",
+      "Leads to specialization via MD/MS",
+      "Government medical colleges offer affordable education"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras Medical College",
+        "location": "Chennai, TN",
+        "fees": "₹28,000/year"
+      },
+      {
+        "name": "AIIMS Delhi",
+        "location": "New Delhi",
+        "fees": "₹5,500/year"
+      },
+      {
+        "name": "JIPMER Puducherry",
+        "location": "Puducherry",
+        "fees": "₹10,950/year"
+      },
+      {
+        "name": "CMC Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹2,50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "General Physician",
+        "avgSalary": "₹6 – ₹12 LPA"
+      },
+      {
+        "role": "Surgeon (after MD/MS)",
+        "avgSalary": "₹15 – ₹40 LPA"
+      },
+      {
+        "role": "Medical Officer (Govt.)",
+        "avgSalary": "₹8 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Biochemistry",
+      "Year 2: Pharmacology, Pathology, Microbiology, Forensic Medicine",
+      "Year 3: Community Medicine, ENT, Ophthalmology, Clinical postings",
+      "Year 4: Medicine, Surgery, Obstetrics & Gynaecology, Paediatrics",
+      "Year 5: Compulsory Rotatory Residential Internship (CRRI)"
+    ],
+    "faqs": [
+      {
+        "q": "Is NEET the only entrance exam for MBBS?",
+        "a": "Yes, NEET UG is the only entrance exam for MBBS admission in India."
+      }
+    ]
+  },
+  {
+    "id": "bds",
+    "name": "BDS",
+    "fullForm": "Bachelor of Dental Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-tooth",
+    "duration": "5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹25,000 – ₹10,00,000/year",
+    "avgSalary": "₹3.5 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Orthodontics",
+      "Oral Surgery",
+      "Prosthodontics",
+      "Periodontics",
+      "Endodontics"
+    ],
+    "skills": [
+      "Dental Surgery",
+      "Oral Examination",
+      "Prosthetics",
+      "Patient Communication"
+    ],
+    "description": "BDS is a five-year dental program covering oral health, dental surgery, prosthodontics, orthodontics, and clinical practice.",
+    "highlights": [
+      "Opportunity to open own dental clinic",
+      "Growing demand for cosmetic dentistry",
+      "Less competitive than MBBS"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras Dental College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "SRM Dental College",
+        "location": "Chennai, TN",
+        "fees": "₹4,00,000/year"
+      },
+      {
+        "name": "Maulana Azad Dental College",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Dentist",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Orthodontist (after MDS)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: General Anatomy, Physiology, Biochemistry, Dental Materials",
+      "Year 2: Dental Anatomy, Pharmacology, Pathology, Microbiology",
+      "Year 3: Prosthodontics, Oral Surgery, Conservative Dentistry",
+      "Year 4: Orthodontics, Periodontics, Community Dentistry, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BDS a good career option?",
+        "a": "Yes, BDS offers stable career opportunities with the ability to set up private practice."
+      }
+    ]
+  },
+  {
+    "id": "bams",
+    "name": "BAMS",
+    "fullForm": "Bachelor of Ayurvedic Medicine and Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-leaf",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹25,000 – ₹5,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Kayachikitsa",
+      "Shalya Tantra",
+      "Panchakarma",
+      "Dravyaguna"
+    ],
+    "skills": [
+      "Herbal Identification",
+      "Nadi Pariksha",
+      "Ayurvedic Surgery",
+      "Panchakarma Therapy"
+    ],
+    "description": "BAMS is a degree in Ayurvedic Medicine that trains students in traditional Indian medicine, herbal remedies, diagnosis, and Ayurvedic surgical techniques alongside modern medical knowledge.",
+    "highlights": [
+      "Growing demand for alternative medicine globally",
+      "Government job opportunities in AYUSH ministry",
+      "Lower fees compared to MBBS"
+    ],
+    "topColleges": [
+      {
+        "name": "Govt. Siddha Medical College",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "BHU Faculty of Ayurveda",
+        "location": "Varanasi, UP",
+        "fees": "₹10,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Ayurvedic Doctor",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "AYUSH Medical Officer (Govt.)",
+        "avgSalary": "₹6 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Sanskrit, Padartha Vigyan, Rachana Sharir, Kriya Sharir",
+      "Year 2: Dravyaguna, Rasa Shastra, Roga Nidan",
+      "Year 3: Kayachikitsa, Shalya, Shalakya Tantra",
+      "Year 4: Prasuti & Stri Roga, Kaumarabhritya, Research",
+      "Year 5: Compulsory Rotatory Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Can BAMS doctors prescribe modern medicines?",
+        "a": "BAMS doctors are primarily trained in Ayurvedic medicine. Some states allow allopathy after a bridge course."
+      }
+    ]
+  },
+  {
+    "id": "bhms",
+    "name": "BHMS",
+    "fullForm": "Bachelor of Homeopathic Medicine and Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-mortar-pestle",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹20,000 – ₹4,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Materia Medica",
+      "Repertory",
+      "Organon of Medicine",
+      "Homeopathic Pharmacy"
+    ],
+    "skills": [
+      "Homeopathic Diagnosis",
+      "Remedy Selection",
+      "Case Taking",
+      "Patient Management"
+    ],
+    "description": "BHMS is a five-year homeopathic medicine degree that trains students in the philosophy, materia medica, and practice of homeopathy. Graduates can practice as homeopathic doctors and open clinics.",
+    "highlights": [
+      "AYUSH ministry supports homeopathy growth",
+      "Can open own practice after registration",
+      "Lower cost of practice compared to allopathy",
+      "Growing global interest in alternative medicine"
+    ],
+    "topColleges": [
+      {
+        "name": "National Institute of Homeopathy",
+        "location": "Kolkata, WB",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Dr. D.Y. Patil Homeopathic College",
+        "location": "Pune, MH",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Sarada Krishna Homoeopathic Medical College",
+        "location": "Kulasekharam, TN",
+        "fees": "₹80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Homeopathic Doctor",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "AYUSH Medical Officer",
+        "avgSalary": "₹5 – ₹9 LPA"
+      },
+      {
+        "role": "Homeopathic Researcher",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Organon of Medicine, Materia Medica",
+      "Year 2: Pathology, Pharmacology, Homeopathic Pharmacy",
+      "Year 3: Practice of Medicine, Repertory, Surgery",
+      "Year 4: Gynaecology, Paediatrics, Psychiatry, Community Medicine",
+      "Year 5: Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BHMS recognized by the government?",
+        "a": "Yes, BHMS is recognized by the Central Council of Homeopathy (CCH) and AYUSH ministry."
+      }
+    ]
+  },
+  {
+    "id": "bpt",
+    "name": "BPT",
+    "fullForm": "Bachelor of Physiotherapy",
+    "category": "Medical",
+    "icon": "fa-solid fa-person-walking",
+    "duration": "4.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%",
+    "admissionProcess": "State-level entrance / Merit-based",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Orthopedic Physiotherapy",
+      "Neurological Physiotherapy",
+      "Sports Physiotherapy",
+      "Pediatric Physiotherapy",
+      "Cardiopulmonary Physiotherapy"
+    ],
+    "skills": [
+      "Manual Therapy",
+      "Exercise Prescription",
+      "Patient Assessment",
+      "Rehabilitation Techniques"
+    ],
+    "description": "BPT is a 4.5-year program that trains students in physical rehabilitation, therapeutic exercises, manual therapy, and patient care for musculoskeletal, neurological, and sports-related conditions.",
+    "highlights": [
+      "High demand in sports, hospitals, and rehab centers",
+      "Can practice independently after registration",
+      "Growing sports physiotherapy market",
+      "Opportunities abroad (UK, Canada, Australia)"
+    ],
+    "topColleges": [
+      {
+        "name": "AIIMS Delhi (Physiotherapy)",
+        "location": "New Delhi",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "CMC Vellore (Physiotherapy)",
+        "location": "Vellore, TN",
+        "fees": "₹1,20,000/year"
+      },
+      {
+        "name": "SRM Medical College",
+        "location": "Chennai, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Manipal College of Allied Health Sciences",
+        "location": "Manipal, KA",
+        "fees": "₹2,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Physiotherapist (Hospital)",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Sports Physiotherapist",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Rehabilitation Specialist",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Clinical Educator",
+        "avgSalary": "₹5 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State CET",
+      "IPU CET",
+      "AIIMS Allied Health entrance"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Biochemistry, Foundations of Physiotherapy",
+      "Year 2: Kinesiology, Exercise Therapy, Electrotherapy",
+      "Year 3: Orthopedics, Neurology, Cardiopulmonary Physiotherapy",
+      "Year 4: Sports Physiotherapy, Pediatrics, Research Methodology, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BPT a good career?",
+        "a": "Yes, physiotherapists are in high demand in hospitals, sports teams, and rehab centers. Salaries are competitive, especially abroad."
+      }
+    ]
+  },
+  {
+    "id": "bpharm",
+    "name": "B.Pharm",
+    "fullForm": "Bachelor of Pharmacy",
+    "category": "Medical",
+    "icon": "fa-solid fa-capsules",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM/PCB, minimum 50%",
+    "admissionProcess": "State-level entrance exams / Merit-based admission",
+    "avgFees": "₹30,000 – ₹2,50,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Pharmaceutical Analysis",
+      "Pharmacognosy",
+      "Medicinal Chemistry",
+      "Pharmacy Practice"
+    ],
+    "skills": [
+      "Drug Formulation",
+      "Chemical Analysis",
+      "Pharmaceutical Regulations",
+      "Inventory Management"
+    ],
+    "description": "B.Pharm is a four-year program focused on pharmaceutical sciences including drug formulation, pharmacology, medicinal chemistry, and clinical pharmacy.",
+    "highlights": [
+      "Gateway to pharmaceutical industry",
+      "Eligible for Drug Inspector exams",
+      "Can open own pharmacy store"
+    ],
+    "topColleges": [
+      {
+        "name": "JSS College of Pharmacy",
+        "location": "Ooty, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Madras Medical College (Pharmacy)",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Pharmacist",
+        "avgSalary": "₹3 – ₹5 LPA"
+      },
+      {
+        "role": "Drug Inspector",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Pharmaceutical Research Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNPCEE",
+      "GPAT (for M.Pharm)",
+      "NEET (some states)"
+    ],
+    "syllabus": [
+      "Year 1: Pharmaceutical Chemistry, Anatomy, Physiology, Biochemistry",
+      "Year 2: Physical Pharmacy, Pharmacognosy, Pathophysiology",
+      "Year 3: Pharmacology, Medicinal Chemistry, Pharmaceutical Engineering",
+      "Year 4: Clinical Pharmacy, Pharmaceutical Analysis, Hospital Pharmacy, Project"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between B.Pharm and D.Pharm?",
+        "a": "B.Pharm is a 4-year degree program, while D.Pharm is a 2-year diploma."
+      }
+    ]
+  },
+  {
+    "id": "dpharm",
+    "name": "D.Pharm",
+    "fullForm": "Diploma in Pharmacy",
+    "category": "Medical",
+    "icon": "fa-solid fa-prescription-bottle-medical",
+    "duration": "2 Years",
+    "level": "Diploma",
+    "eligibility": "10+2 with PCM/PCB, minimum 50%",
+    "admissionProcess": "State-level entrance / Merit-based",
+    "avgFees": "₹20,000 – ₹1,50,000/year",
+    "avgSalary": "₹2 – ₹4 LPA",
+    "popular": false,
+    "specializations": [
+      "Hospital Pharmacy",
+      "Clinical Pharmacy",
+      "Community Pharmacy"
+    ],
+    "skills": [
+      "Medicines Handling",
+      "Billing",
+      "Counseling",
+      "Basic First Aid"
+    ],
+    "description": "D.Pharm is a two-year diploma program that trains students in basic pharmaceutical sciences to work as licensed pharmacists in retail, hospital, or clinical settings.",
+    "highlights": [
+      "Short duration – 2 years",
+      "Eligible to register as a pharmacist",
+      "Can open a medical store"
+    ],
+    "topColleges": [
+      {
+        "name": "Govt. College of Pharmacy",
+        "location": "Chennai, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "PSG College of Pharmacy",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Registered Pharmacist",
+        "avgSalary": "₹2 – ₹4 LPA"
+      },
+      {
+        "role": "Hospital Pharmacist",
+        "avgSalary": "₹2.5 – ₹4.5 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State Pharmacy Entrance",
+      "TNPCEE"
+    ],
+    "syllabus": [
+      "Year 1: Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Biochemistry",
+      "Year 2: Pharmacology, Community Pharmacy, Drug Store Management, Hospital Pharmacy"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do B.Pharm after D.Pharm?",
+        "a": "Yes, D.Pharm holders can pursue B.Pharm through lateral entry into the 2nd year."
+      }
     ]
   },
   {
@@ -1004,85 +1209,2587 @@
     "avgFees": "₹20,000 – ₹2,00,000/year",
     "avgSalary": "₹3 – ₹6 LPA",
     "popular": false,
-    "specializations": ["Neonatal Nursing", "Surgical Nursing", "Psychiatric Nursing", "Maternal Nursing"],
-    "skills": ["Patient Observation", "Medication Admin", "First Aid", "Hopsital Management"],
-    "description": "B.Sc Nursing is a four-year program that trains students in patient care, clinical nursing, community health, and healthcare management. It is essential for a career in nursing and healthcare services.",
+    "specializations": [
+      "Neonatal Nursing",
+      "Surgical Nursing",
+      "Psychiatric Nursing",
+      "Maternal Nursing"
+    ],
+    "skills": [
+      "Patient Observation",
+      "Medication Admin",
+      "First Aid",
+      "Hospital Management"
+    ],
+    "description": "B.Sc Nursing is a four-year program that trains students in patient care, clinical nursing, community health, and healthcare management.",
     "highlights": [
       "High demand in India and abroad",
       "Opportunities in government hospitals",
-      "Can pursue M.Sc Nursing for specialization",
-      "Growing scope in home healthcare and telemedicine"
+      "International opportunities (UK, USA, Gulf)"
     ],
     "topColleges": [
-      { "name": "CMC Vellore College of Nursing", "location": "Vellore, TN", "fees": "₹80,000/year" },
-      { "name": "Madras Medical College (Nursing)", "location": "Chennai, TN", "fees": "₹15,000/year" },
-      { "name": "SRM College of Nursing", "location": "Chennai, TN", "fees": "₹1,50,000/year" },
-      { "name": "AIIMS Nursing", "location": "New Delhi", "fees": "₹5,000/year" }
+      {
+        "name": "CMC Vellore College of Nursing",
+        "location": "Vellore, TN",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "AIIMS Nursing",
+        "location": "New Delhi",
+        "fees": "₹5,000/year"
+      }
     ],
     "jobOpportunities": [
-      { "role": "Staff Nurse", "avgSalary": "₹3 – ₹6 LPA" },
-      { "role": "ICU/OT Nurse", "avgSalary": "₹4 – ₹8 LPA" },
-      { "role": "Nursing Supervisor", "avgSalary": "₹5 – ₹10 LPA" },
-      { "role": "International Nurse (UK/USA/Gulf)", "avgSalary": "₹15 – ₹40 LPA" }
+      {
+        "role": "Staff Nurse",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "ICU/OT Nurse",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "International Nurse (UK/USA/Gulf)",
+        "avgSalary": "₹15 – ₹40 LPA"
+      }
     ],
-    "entranceExams": ["NEET UG (some states)", "AIIMS Nursing Entrance", "State Nursing CET"],
+    "entranceExams": [
+      "NEET UG (some states)",
+      "AIIMS Nursing Entrance",
+      "State Nursing CET"
+    ],
     "syllabus": [
       "Year 1: Anatomy, Physiology, Nutrition, Biochemistry, Nursing Foundations",
-      "Year 2: Medical-Surgical Nursing, Pharmacology, Pathology, Community Health",
+      "Year 2: Medical-Surgical Nursing, Pharmacology, Pathology",
       "Year 3: Child Health Nursing, Mental Health, Obstetric Nursing",
       "Year 4: Nursing Research, Management, Advanced Clinical Postings"
     ],
     "faqs": [
-      { "q": "Can B.Sc Nursing graduates work abroad?", "a": "Yes, after passing exams like NCLEX (USA), OET/IELTS (UK, Australia), B.Sc Nursing graduates can work internationally with high salaries." }
+      {
+        "q": "Can B.Sc Nursing graduates work abroad?",
+        "a": "Yes, after passing NCLEX (USA) or OET/IELTS (UK, Australia), graduates can work internationally with high salaries."
+      }
     ]
   },
   {
-    "id": "btech-ai",
-    "name": "B.Tech AI & DS",
-    "fullForm": "Bachelor of Technology in Artificial Intelligence & Data Science",
-    "category": "Engineering",
-    "icon": "fa-solid fa-robot",
-    "duration": "4 Years",
+    "id": "bnys",
+    "name": "BNYS",
+    "fullForm": "Bachelor of Naturopathy and Yogic Sciences",
+    "category": "Medical",
+    "icon": "fa-solid fa-spa",
+    "duration": "5.5 Years (incl. internship)",
     "level": "Undergraduate",
-    "eligibility": "10+2 with PCM, minimum 60%",
-    "admissionProcess": "JEE Main / TNEA / Institute-level entrance exams",
-    "avgFees": "₹80,00,0 – ₹4,50,000/year",
-    "avgSalary": "₹6 – ₹18 LPA",
-    "popular": true,
-    "specializations": ["Machine Learning", "Natural Language Processing", "Big Data Engineering", "Computer Vision", "Reinforcement Learning"],
-    "skills": ["Machine Learning", "Deep Learning", "Data Engineering", "TensorFlow", "Statistics"],
-    "description": "B.Tech AI & Data Science is a cutting-edge engineering program focused on machine learning, deep learning, big data analytics, and artificial intelligence. It's one of the highest-demand programs in India with excellent placement records.",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹30,000 – ₹4,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Yoga Therapy",
+      "Hydrotherapy",
+      "Diet Therapy",
+      "Mud Therapy",
+      "Acupuncture"
+    ],
+    "skills": [
+      "Naturopathic Diagnosis",
+      "Yoga Teaching",
+      "Therapeutic Massage",
+      "Diet Planning"
+    ],
+    "description": "BNYS is a 5.5-year program in natural healing methods including yoga, diet therapy, hydrotherapy, and naturopathic diagnosis under the AYUSH ministry.",
     "highlights": [
-      "Highest-demand engineering branch in 2024-25",
-      "Average packages often exceed ₹10 LPA at top colleges",
-      "Skills directly applicable in tech industry",
-      "Growing demand across all industries",
-      "Research opportunities in cutting-edge AI"
+      "Booming wellness industry in India and globally",
+      "Can open yoga & wellness centers",
+      "AYUSH ministry support for BNYS practitioners",
+      "International demand in wellness tourism"
     ],
     "topColleges": [
-      { "name": "IIT Madras", "location": "Chennai, TN", "fees": "₹2,20,000/year" },
-      { "name": "Anna University (CEG)", "location": "Chennai, TN", "fees": "₹35,000/year" },
-      { "name": "PSG College of Technology", "location": "Coimbatore, TN", "fees": "₹80,000/year" },
-      { "name": "SSN College of Engineering", "location": "Chennai, TN", "fees": "₹1,50,000/year" },
-      { "name": "VIT Vellore", "location": "Vellore, TN", "fees": "₹2,10,000/year" }
+      {
+        "name": "SDM College of Naturopathy",
+        "location": "Ujire, KA",
+        "fees": "₹1,00,000/year"
+      },
+      {
+        "name": "JSS Naturopathy College",
+        "location": "Mysuru, KA",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Government Yoga and Naturopathy College",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      }
     ],
     "jobOpportunities": [
-      { "role": "AI/ML Engineer", "avgSalary": "₹8 – ₹25 LPA" },
-      { "role": "Data Scientist", "avgSalary": "₹10 – ₹30 LPA" },
-      { "role": "Data Engineer", "avgSalary": "₹7 – ₹18 LPA" },
-      { "role": "NLP Engineer", "avgSalary": "₹8 – ₹22 LPA" },
-      { "role": "AI Research Scientist", "avgSalary": "₹12 – ₹40 LPA" }
+      {
+        "role": "Naturopathic Doctor",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Yoga Therapist",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Wellness Center Manager",
+        "avgSalary": "₹5 – ₹12 LPA"
+      }
     ],
-    "entranceExams": ["JEE Main", "TNEA", "VITEEE", "SRMJEEE", "BITSAT"],
+    "entranceExams": [
+      "NEET UG"
+    ],
     "syllabus": [
-      "Year 1: Mathematics, Programming (Python/C), Data Structures, Discrete Mathematics",
-      "Year 2: Machine Learning, Statistics, Databases, Algorithms, Linear Algebra",
-      "Year 3: Deep Learning, NLP, Computer Vision, Big Data Analytics, Cloud Computing",
-      "Year 4: Reinforcement Learning, AI Ethics, Capstone Project, Industry Internship"
+      "Year 1: Anatomy, Physiology, Principles of Naturopathy",
+      "Year 2: Hydrotherapy, Mud Therapy, Diet Therapy, Yoga",
+      "Year 3: Naturopathic Practice, Massage Therapy, Acupuncture",
+      "Year 4: Clinical Practice, Research, Yoga Therapy",
+      "Year 5: Internship"
     ],
     "faqs": [
-      { "q": "Is AI & DS better than CSE?", "a": "AI & DS is a specialization within CSE. If you're sure about AI/ML careers, it's excellent. CSE offers broader flexibility across all IT domains." },
-      { "q": "What programming languages do I need?", "a": "Python is the primary language. You'll also learn R, SQL, Java, and tools like TensorFlow, PyTorch, and Hadoop." }
+      {
+        "q": "Is BNYS recognized by the government?",
+        "a": "Yes, BNYS is recognized by the Central Council of Indian Medicine (CCIM) and AYUSH ministry."
+      }
+    ]
+  },
+  {
+    "id": "bcom",
+    "name": "B.Com",
+    "fullForm": "Bachelor of Commerce",
+    "category": "Commerce",
+    "icon": "fa-solid fa-indian-rupee-sign",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream (Commerce preferred), minimum 50%",
+    "admissionProcess": "Merit-based / CUET for central universities",
+    "avgFees": "₹10,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "Accounting & Finance",
+      "Banking & Insurance",
+      "Taxation",
+      "Marketing",
+      "International Business"
+    ],
+    "skills": [
+      "Accounting",
+      "Financial Literacy",
+      "Taxation Principles",
+      "Auditing",
+      "Business Math"
+    ],
+    "description": "B.Com is a three-year undergraduate program covering accounting, economics, taxation, business law, and financial management.",
+    "highlights": [
+      "Foundation for CA, ICWA, CS certifications",
+      "Wide career options in banking, finance, accounting",
+      "Low fees in government colleges"
+    ],
+    "topColleges": [
+      {
+        "name": "SRCC (Shri Ram College of Commerce)",
+        "location": "New Delhi",
+        "fees": "₹28,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Arts & Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹25,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Accountant",
+        "avgSalary": "₹3 – ₹5 LPA"
+      },
+      {
+        "role": "Tax Consultant",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Financial Analyst",
+        "avgSalary": "₹5 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "IPU CET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Financial Accounting, Business Economics, Business Law, Business Communication",
+      "Year 2: Corporate Accounting, Cost Accounting, Taxation (Income Tax), Business Statistics",
+      "Year 3: Auditing, Management Accounting, Financial Management, Project / Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do CA while doing B.Com?",
+        "a": "Yes, many students pursue CA alongside B.Com. It's one of the most common combinations in India."
+      }
+    ]
+  },
+  {
+    "id": "mcom",
+    "name": "M.Com",
+    "fullForm": "Master of Commerce",
+    "category": "Commerce",
+    "icon": "fa-solid fa-chart-pie",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Com or equivalent with minimum 50%",
+    "admissionProcess": "Merit-based / University entrance exam",
+    "avgFees": "₹5,000 – ₹1,50,000/year",
+    "avgSalary": "₹4 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Investment Banking",
+      "Corporate Finance",
+      "Advanced Taxation",
+      "Banking Management"
+    ],
+    "skills": [
+      "Advanced Financial Analysis",
+      "Investment Research",
+      "Strategic Management"
+    ],
+    "description": "M.Com is a postgraduate program that deepens knowledge in commerce, accounting, taxation, and finance.",
+    "highlights": [
+      "Essential for NET/SET and teaching careers",
+      "Advanced finance and accounting knowledge",
+      "Low cost in government universities"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras University",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Delhi School of Economics",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Assistant Professor",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Financial Controller",
+        "avgSalary": "₹8 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "University-specific exams"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Accounting, Managerial Economics, Research Methodology",
+      "Year 2: Strategic Management, International Finance, Electives, Dissertation"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Com better than MBA?",
+        "a": "M.Com suits academic/accounting careers; MBA is better for managerial and corporate roles."
+      }
+    ]
+  },
+  {
+    "id": "bba",
+    "name": "BBA",
+    "fullForm": "Bachelor of Business Administration",
+    "category": "Management",
+    "icon": "fa-solid fa-briefcase",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "Merit-based / Entrance exams (IPMAT, SET, etc.)",
+    "avgFees": "₹30,000 – ₹4,00,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "Marketing Management",
+      "Human Resource Management",
+      "Operations Management",
+      "Event Management",
+      "Entrepreneurship"
+    ],
+    "skills": [
+      "Communication",
+      "Leadership",
+      "Decision Making",
+      "Strategic Planning"
+    ],
+    "description": "BBA is a management-focused undergraduate program that covers marketing, finance, HR, operations, and entrepreneurship.",
+    "highlights": [
+      "Strong foundation for MBA admission",
+      "Develops leadership and management skills",
+      "Practical learning through case studies and internships"
+    ],
+    "topColleges": [
+      {
+        "name": "Christ University",
+        "location": "Bangalore, KA",
+        "fees": "₹3,25,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹50,000/year"
+      },
+      {
+        "name": "IIM Indore (IPM)",
+        "location": "Indore, MP",
+        "fees": "₹5,50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Business Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Marketing Executive",
+        "avgSalary": "₹3 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IPMAT",
+      "SET",
+      "NPAT",
+      "CUET",
+      "DU JAT"
+    ],
+    "syllabus": [
+      "Year 1: Principles of Management, Business Communication, Financial Accounting",
+      "Year 2: Marketing Management, HR Management, Business Law, Operations Management",
+      "Year 3: Strategic Management, Entrepreneurship, International Business, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BBA necessary for MBA?",
+        "a": "No, MBA accepts graduates from any field. However, BBA gives a strong foundation."
+      }
+    ]
+  },
+  {
+    "id": "mba",
+    "name": "MBA",
+    "fullForm": "Master of Business Administration",
+    "category": "Management",
+    "icon": "fa-solid fa-chart-line",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "Bachelor's degree in any discipline, minimum 50%",
+    "admissionProcess": "CAT / MAT / XAT / GMAT score + GD/PI rounds",
+    "avgFees": "₹1,00,000 – ₹25,00,000/year",
+    "avgSalary": "₹8 – ₹30 LPA",
+    "popular": true,
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Logistics & SCM",
+      "Human Resources",
+      "Digital Marketing",
+      "Business Analytics"
+    ],
+    "skills": [
+      "Strategic Leadership",
+      "Networking",
+      "Risk Management",
+      "Negotiation",
+      "Financial Forecasting"
+    ],
+    "description": "MBA is the most sought-after postgraduate management degree globally. It covers strategy, finance, marketing, operations, and leadership.",
+    "highlights": [
+      "Highest ROI postgraduate degree",
+      "Average placements at top B-schools exceed ₹20 LPA",
+      "Global career opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "IIM Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹24,50,000/year"
+      },
+      {
+        "name": "IIM Ahmedabad",
+        "location": "Ahmedabad, GJ",
+        "fees": "₹23,00,000/year"
+      },
+      {
+        "name": "IIT Madras (DoMS)",
+        "location": "Chennai, TN",
+        "fees": "₹10,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Management Consultant",
+        "avgSalary": "₹15 – ₹35 LPA"
+      },
+      {
+        "role": "Product Manager",
+        "avgSalary": "₹12 – ₹30 LPA"
+      },
+      {
+        "role": "Investment Banker",
+        "avgSalary": "₹15 – ₹50 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CAT",
+      "XAT",
+      "MAT",
+      "CMAT",
+      "GMAT",
+      "TANCET"
+    ],
+    "syllabus": [
+      "Year 1: Organizational Behaviour, Financial Management, Marketing, Economics, Quantitative Methods",
+      "Year 2: Specialization electives, Summer internship, Capstone project"
+    ],
+    "faqs": [
+      {
+        "q": "What is the best entrance exam for MBA?",
+        "a": "CAT is the most widely accepted exam for top B-schools like IIMs."
+      }
+    ]
+  },
+  {
+    "id": "ba",
+    "name": "BA",
+    "fullForm": "Bachelor of Arts",
+    "category": "Arts",
+    "icon": "fa-solid fa-palette",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45-50%",
+    "admissionProcess": "Merit-based / CUET for central universities",
+    "avgFees": "₹5,000 – ₹1,00,000/year",
+    "avgSalary": "₹2.5 – ₹5 LPA",
+    "popular": false,
+    "specializations": [
+      "English Literature",
+      "Economics",
+      "Psychology",
+      "History",
+      "Sociology",
+      "Political Science"
+    ],
+    "skills": [
+      "Critical Thinking",
+      "Writing Skills",
+      "Social Analysis",
+      "Research",
+      "Public Speaking"
+    ],
+    "description": "BA is a versatile undergraduate degree offering specializations in English, History, Political Science, Economics, Sociology, Psychology, Tamil, and more.",
+    "highlights": [
+      "Best preparation for UPSC Civil Services",
+      "Most affordable degree program",
+      "Gateway to MA, B.Ed, Law (LLB)"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹3,000/year"
+      },
+      {
+        "name": "Madras Christian College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "St. Stephen's College",
+        "location": "New Delhi",
+        "fees": "₹20,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Civil Services (IAS/IPS)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Content Writer",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Journalist",
+        "avgSalary": "₹3 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Foundation papers in chosen major & minors, Language papers",
+      "Year 2: Core papers in specialization, Allied subjects",
+      "Year 3: Advanced core papers, Project / Dissertation, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BA useful for government jobs?",
+        "a": "Yes, BA graduates are eligible for most government exams including UPSC, SSC, Railways."
+      }
+    ]
+  },
+  {
+    "id": "ma",
+    "name": "MA",
+    "fullForm": "Master of Arts",
+    "category": "Arts",
+    "icon": "fa-solid fa-book-open",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BA in relevant discipline, minimum 50%",
+    "admissionProcess": "Merit-based / CUET PG / University entrance exams",
+    "avgFees": "₹5,000 – ₹1,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "English Literature",
+      "Applied Psychology",
+      "International Relations",
+      "Public Administration",
+      "History"
+    ],
+    "skills": [
+      "Sociological Analysis",
+      "Advanced Writing",
+      "Archival Research"
+    ],
+    "description": "MA is a postgraduate program offering advanced study in subjects like English, History, Political Science, Economics, Psychology, and Sociology.",
+    "highlights": [
+      "Essential for teaching careers (after NET/SET)",
+      "Strong preparation for UPSC/TNPSC",
+      "PhD pathway for academic careers"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras University",
+        "location": "Chennai, TN",
+        "fees": "₹6,000/year"
+      },
+      {
+        "name": "JNU Delhi",
+        "location": "New Delhi",
+        "fees": "₹5,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Assistant Professor (after NET)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Civil Services (IAS/IPS)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "JNU Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Advanced core papers, Research Methodology, Seminar presentations",
+      "Year 2: Specialization electives, Dissertation / Thesis, Viva voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is MA useful for government jobs?",
+        "a": "Yes, MA graduates are eligible for UPSC, TNPSC, and other government exams."
+      }
+    ]
+  },
+  {
+    "id": "bjmc",
+    "name": "BJMC",
+    "fullForm": "Bachelor of Journalism and Mass Communication",
+    "category": "Media & Journalism",
+    "icon": "fa-solid fa-newspaper",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "Merit-based / Entrance exams (IIMC, CUET)",
+    "avgFees": "₹20,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Print Journalism",
+      "Broadcast Journalism",
+      "Digital Media",
+      "Public Relations",
+      "Advertising"
+    ],
+    "skills": [
+      "News Writing",
+      "Video Production",
+      "Social Media Management",
+      "Interviewing",
+      "Content Creation"
+    ],
+    "description": "BJMC is a three-year degree program covering journalism, mass communication, digital media, public relations, and advertising. It prepares students for careers in print, broadcast, and digital media.",
+    "highlights": [
+      "Growing digital media industry",
+      "Career in TV, print, OTT platforms",
+      "Public relations and corporate communication roles",
+      "Freelance and content creation opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "IIMC New Delhi",
+        "location": "New Delhi",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Symbiosis Institute of Media",
+        "location": "Pune, MH",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "Loyola College (Journalism)",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "Madras Christian College",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "ACJ (Asian College of Journalism)",
+        "location": "Chennai, TN",
+        "fees": "₹3,50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Journalist / Reporter",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Content Writer / Editor",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "PR Manager",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Digital Marketing Specialist",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "TV Anchor / Producer",
+        "avgSalary": "₹4 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IIMC Entrance",
+      "CUET",
+      "IPU CET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Fundamentals of Journalism, Communication Theory, Print Journalism, Photography",
+      "Year 2: Broadcast Journalism, TV Production, Digital Media, Advertising",
+      "Year 3: Investigative Journalism, PR & Corporate Communication, Internship, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is journalism a good career in India?",
+        "a": "With digital media and OTT platforms growing, journalism offers exciting opportunities in content creation, reporting, and PR."
+      }
+    ]
+  },
+  {
+    "id": "mjmc",
+    "name": "MJMC",
+    "fullForm": "Master of Journalism and Mass Communication",
+    "category": "Media & Journalism",
+    "icon": "fa-solid fa-tv",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "Any Bachelor's degree with minimum 50%",
+    "admissionProcess": "Entrance exam / Merit-based",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Investigative Journalism",
+      "Digital Content Strategy",
+      "Broadcast Journalism",
+      "Media Management"
+    ],
+    "skills": [
+      "Advanced Reporting",
+      "Video Editing",
+      "Data Journalism",
+      "Media Ethics"
+    ],
+    "description": "MJMC is a postgraduate journalism and mass communication program offering specialized training in investigative journalism, digital media, broadcast production, and public relations.",
+    "highlights": [
+      "Advanced specializations in media",
+      "Research and academic opportunities",
+      "Senior editorial and management roles"
+    ],
+    "topColleges": [
+      {
+        "name": "IIMC New Delhi",
+        "location": "New Delhi",
+        "fees": "₹1,20,000/year"
+      },
+      {
+        "name": "ACJ Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹4,00,000/year"
+      },
+      {
+        "name": "Symbiosis Pune",
+        "location": "Pune, MH",
+        "fees": "₹3,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Senior Journalist",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Media Manager",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Content Director",
+        "avgSalary": "₹10 – ₹25 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IIMC Entrance",
+      "CUET PG",
+      "University entrance"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Journalism, Research Methodology, Media Law & Ethics, Digital Journalism",
+      "Year 2: Specialization, Dissertation, Industry Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is MJMC necessary after BJMC?",
+        "a": "Not mandatory, but MJMC offers better senior-level career opportunities and academic paths."
+      }
+    ]
+  },
+  {
+    "id": "bed",
+    "name": "B.Ed",
+    "fullForm": "Bachelor of Education",
+    "category": "Education",
+    "icon": "fa-solid fa-chalkboard-teacher",
+    "duration": "2 Years",
+    "level": "Postgraduate (Professional)",
+    "eligibility": "Any Bachelor's degree with minimum 50%",
+    "admissionProcess": "CUET / State-level entrance (TANCET B.Ed) / Merit-based",
+    "avgFees": "₹10,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": true,
+    "specializations": [
+      "Mathematics Education",
+      "Science Education",
+      "Social Studies",
+      "English Teaching",
+      "Special Education"
+    ],
+    "skills": [
+      "Lesson Planning",
+      "Classroom Management",
+      "Curriculum Development",
+      "Educational Assessment",
+      "Child Psychology"
+    ],
+    "description": "B.Ed is a professional education degree that trains graduates to become school teachers. It is mandatory for teaching in classes 6–12 in India as per NCTE regulations.",
+    "highlights": [
+      "Mandatory for government school teacher recruitment",
+      "Eligible for TET (Teacher Eligibility Test)",
+      "Job security in government school system",
+      "Strong pension and benefits",
+      "CTET / TNTET eligibility"
+    ],
+    "topColleges": [
+      {
+        "name": "Lady Irwin College (DU)",
+        "location": "New Delhi",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Alagappa University B.Ed",
+        "location": "Karaikudi, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Tamil Nadu Teachers Education University",
+        "location": "Chennai, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Madurai Kamaraj University",
+        "location": "Madurai, TN",
+        "fees": "₹6,000/year"
+      },
+      {
+        "name": "Jamia Millia Islamia",
+        "location": "New Delhi",
+        "fees": "₹12,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "School Teacher (Govt.)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "School Teacher (Private)",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Education Counselor",
+        "avgSalary": "₹4 – ₹7 LPA"
+      },
+      {
+        "role": "Curriculum Developer",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Education Technology Trainer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "TANCET B.Ed",
+      "State-level B.Ed entrance"
+    ],
+    "syllabus": [
+      "Year 1: Childhood and Growing Up, Language across Curriculum, Learning & Teaching, Pedagogy of School Subjects",
+      "Year 2: Gender School & Society, Reading & Reflecting on Texts, School Internship (Teaching Practice), Elective papers"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Ed mandatory for school teaching?",
+        "a": "Yes, B.Ed is mandatory for teaching classes 6-12 in India as per the Right to Education Act and NCTE norms."
+      },
+      {
+        "q": "Can I do B.Ed online?",
+        "a": "IGNOU and some state open universities offer B.Ed through distance/open mode. However, teaching internship must be done in person."
+      }
+    ]
+  },
+  {
+    "id": "deled",
+    "name": "D.El.Ed",
+    "fullForm": "Diploma in Elementary Education",
+    "category": "Education",
+    "icon": "fa-solid fa-pencil",
+    "duration": "2 Years",
+    "level": "Diploma",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "State-level entrance / Merit-based",
+    "avgFees": "₹5,000 – ₹50,000/year",
+    "avgSalary": "₹2.5 – ₹5 LPA",
+    "popular": false,
+    "specializations": [
+      "Primary Education",
+      "Child Development",
+      "Environmental Studies Teaching"
+    ],
+    "skills": [
+      "Activity-based Learning",
+      "Child Psychology",
+      "Creative Teaching",
+      "Classroom Management"
+    ],
+    "description": "D.El.Ed (formerly D.T.Ed) is a 2-year diploma that qualifies candidates to teach classes 1–8 (Primary and Upper Primary). It is required for TET exams for primary school teaching.",
+    "highlights": [
+      "Mandatory for primary school (Class 1-8) teaching",
+      "Lower eligibility compared to B.Ed",
+      "Government school jobs after CTET/TET",
+      "Affordable course in government institutes"
+    ],
+    "topColleges": [
+      {
+        "name": "DIET (District Institute of Education and Training)",
+        "location": "All Districts, TN",
+        "fees": "₹3,000/year"
+      },
+      {
+        "name": "SCERT (State Council of Educational Research)",
+        "location": "Chennai, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "RIE (Regional Institute of Education) NCERT",
+        "location": "Mysuru, KA",
+        "fees": "₹8,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Primary School Teacher (Govt.)",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Anganwadi Worker / Supervisor",
+        "avgSalary": "₹2.5 – ₹4 LPA"
+      },
+      {
+        "role": "Private School Teacher",
+        "avgSalary": "₹2.5 – ₹4 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State D.El.Ed Entrance",
+      "District-level selection"
+    ],
+    "syllabus": [
+      "Year 1: Child Development, Language Education, Environmental Studies, Mathematics Education, Art Education",
+      "Year 2: Social Studies Education, School Internship, Community Work, Physical Education"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between D.El.Ed and B.Ed?",
+        "a": "D.El.Ed qualifies for Classes 1-8 teaching; B.Ed qualifies for Classes 6-12 teaching. B.Ed requires a graduation degree."
+      }
+    ]
+  },
+  {
+    "id": "med",
+    "name": "M.Ed",
+    "fullForm": "Master of Education",
+    "category": "Education",
+    "icon": "fa-solid fa-graduation-cap",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Ed with minimum 50%",
+    "admissionProcess": "CUET PG / State entrance / Merit-based",
+    "avgFees": "₹10,000 – ₹1,00,000/year",
+    "avgSalary": "₹4 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "Educational Administration",
+      "Educational Psychology",
+      "Curriculum and Instruction",
+      "Special Education"
+    ],
+    "skills": [
+      "Educational Research",
+      "Curriculum Design",
+      "School Leadership",
+      "Educational Assessment"
+    ],
+    "description": "M.Ed is a postgraduate degree for education professionals who want to become education researchers, administrators, or teacher educators. It is required for lecturers in B.Ed colleges.",
+    "highlights": [
+      "Required for teaching in B.Ed colleges",
+      "Career in educational administration",
+      "Research in education sector",
+      "PhD pathway in Education"
+    ],
+    "topColleges": [
+      {
+        "name": "Alagappa University",
+        "location": "Karaikudi, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "BHU Faculty of Education",
+        "location": "Varanasi, UP",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Jamia Millia Islamia",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Lecturer (B.Ed College)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Education Officer",
+        "avgSalary": "₹5 – ₹9 LPA"
+      },
+      {
+        "role": "School Principal",
+        "avgSalary": "₹6 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "University entrance"
+    ],
+    "syllabus": [
+      "Year 1: Philosophy of Education, Educational Psychology, Research Methodology, Educational Technology",
+      "Year 2: Curriculum Studies, School Management, Dissertation, Specialization papers"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Ed required for NET in Education?",
+        "a": "Yes, UGC NET in Education requires at least 55% in M.Ed for eligibility."
+      }
+    ]
+  },
+  {
+    "id": "bhm",
+    "name": "BHM",
+    "fullForm": "Bachelor of Hotel Management",
+    "category": "Hotel Management",
+    "icon": "fa-solid fa-hotel",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "NCHM JEE / State-level entrance / Institute merit",
+    "avgFees": "₹50,000 – ₹5,00,000/year",
+    "avgSalary": "₹3 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "Food & Beverage Management",
+      "Front Office Management",
+      "Housekeeping",
+      "Event Management",
+      "Culinary Arts"
+    ],
+    "skills": [
+      "Hospitality Management",
+      "Customer Service",
+      "Food Safety",
+      "Event Planning",
+      "Revenue Management"
+    ],
+    "description": "BHM is a four-year hospitality management degree covering hotel operations, food & beverage management, front office, housekeeping, and event management.",
+    "highlights": [
+      "Booming hospitality and tourism industry",
+      "International job opportunities in luxury hotels",
+      "Opportunities in cruise ships, airlines",
+      "Growing MICE (Meetings, Incentives, Conferences) industry"
+    ],
+    "topColleges": [
+      {
+        "name": "IHM Mumbai (Institute of Hotel Management)",
+        "location": "Mumbai, MH",
+        "fees": "₹90,000/year"
+      },
+      {
+        "name": "IHM Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Welcomgroup Graduate School of Hotel Administration",
+        "location": "Manipal, KA",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "IHM Coimbatore",
+        "location": "Coimbatore, TN",
+        "fees": "₹75,000/year"
+      },
+      {
+        "name": "Amity School of Hospitality",
+        "location": "Noida, UP",
+        "fees": "₹3,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Hotel Manager",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Chef / Executive Chef",
+        "avgSalary": "₹4 – ₹20 LPA"
+      },
+      {
+        "role": "Front Office Manager",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Event Manager",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Food & Beverage Manager",
+        "avgSalary": "₹5 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NCHM JEE",
+      "State HM entrance",
+      "Institute-specific"
+    ],
+    "syllabus": [
+      "Year 1: Food Production, Front Office, Housekeeping, Food & Beverage, Communication",
+      "Year 2: Advanced Culinary Arts, Rooms Division Management, Food Safety, Accounting",
+      "Year 3: Hotel Operations, Event Management, Tourism, Revenue Management",
+      "Year 4: Strategic Hospitality Management, Electives, Industrial Training, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can hotel management graduates work internationally?",
+        "a": "Yes, BHM graduates from top IHMs get excellent opportunities in international hotel chains like Taj, Marriott, Hilton, and IHG."
+      }
+    ]
+  },
+  {
+    "id": "bsc",
+    "name": "B.Sc",
+    "fullForm": "Bachelor of Science",
+    "category": "Science",
+    "icon": "fa-solid fa-flask",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Science stream (PCM/PCB), minimum 50%",
+    "admissionProcess": "Merit-based / CUET for central universities",
+    "avgFees": "₹10,000 – ₹1,50,000/year",
+    "avgSalary": "₹2.5 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Biotechnology",
+      "Microbiology",
+      "Data Science",
+      "Computer Science"
+    ],
+    "skills": [
+      "Scientific Methodology",
+      "Laboratory Skills",
+      "Data Analysis",
+      "Mathematical Computation"
+    ],
+    "description": "B.Sc is a foundational science degree offering specializations in Physics, Chemistry, Mathematics, Computer Science, Biotechnology, Microbiology, and more.",
+    "highlights": [
+      "Foundation for M.Sc, PhD, and research careers",
+      "Specializations in emerging fields like Data Science, AI",
+      "Eligible for government science positions (ISRO, DRDO)"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹4,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "IISc Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Lab Technician",
+        "avgSalary": "₹2.5 – ₹4 LPA"
+      },
+      {
+        "role": "Data Analyst (B.Sc CS)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Research Assistant",
+        "avgSalary": "₹3 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "NEST (NISER/CBS)",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Core papers in major subject, Allied subjects, Languages",
+      "Year 2: Advanced core, Practical labs, Elective papers",
+      "Year 3: Specialization papers, Project work, Skill-based elective, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Which B.Sc has the best scope?",
+        "a": "B.Sc Computer Science, Data Science, Biotechnology, and Physics have excellent career scope."
+      }
+    ]
+  },
+  {
+    "id": "msc",
+    "name": "M.Sc",
+    "fullForm": "Master of Science",
+    "category": "Science",
+    "icon": "fa-solid fa-atom",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Sc in relevant discipline, minimum 55%",
+    "admissionProcess": "Entrance exam (JAM, CUET PG, TANCET) / Merit-based",
+    "avgFees": "₹10,000 – ₹2,00,000/year",
+    "avgSalary": "₹3.5 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Theoretical Physics",
+      "Organic Chemistry",
+      "Genetics",
+      "Cybersecurity",
+      "Applied Mathematics"
+    ],
+    "skills": [
+      "Scientific Research",
+      "Data Modeling",
+      "Experiment Design"
+    ],
+    "description": "M.Sc is an advanced science degree that deepens subject expertise in areas like Physics, Chemistry, Mathematics, Biotechnology, and Computer Science.",
+    "highlights": [
+      "Required for PhD and research careers",
+      "Eligible for NET/SET for teaching",
+      "Fellowship and stipend opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "IISc Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "Bharathiar University",
+        "location": "Coimbatore, TN",
+        "fees": "₹10,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Research Scientist",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Data Scientist (M.Sc CS/Stats)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IIT JAM",
+      "CUET PG",
+      "TANCET",
+      "BHU PET"
+    ],
+    "syllabus": [
+      "Year 1: Advanced core papers, Practical labs, Research Methodology, Seminar",
+      "Year 2: Specialization electives, Dissertation / Thesis, Viva voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is JAM mandatory for M.Sc?",
+        "a": "JAM is required for IITs and some NITs. State universities use CUET PG or their own exams."
+      }
+    ]
+  },
+  {
+    "id": "llb",
+    "name": "LLB",
+    "fullForm": "Bachelor of Laws",
+    "category": "Law",
+    "icon": "fa-solid fa-scale-balanced",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "Any Bachelor's degree with minimum 45%",
+    "admissionProcess": "Entrance exams (CLAT for 3-year LLB) / Merit-based",
+    "avgFees": "₹20,000 – ₹3,00,000/year",
+    "avgSalary": "₹3.5 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Criminal Law",
+      "Civil Law",
+      "Cyber Law",
+      "Taxation Law",
+      "Family Law"
+    ],
+    "skills": [
+      "Legal Research",
+      "Argumentation",
+      "Drafting",
+      "Critical Analysis"
+    ],
+    "description": "LLB is a three-year law degree for graduates who wish to enter the legal profession. It covers constitutional law, criminal law, civil procedures, corporate law, and more.",
+    "highlights": [
+      "Opens doors to legal practice and judiciary",
+      "Corporate law offers high salaries",
+      "Can pursue LLM for specialization"
+    ],
+    "topColleges": [
+      {
+        "name": "Dr. Ambedkar Govt. Law College",
+        "location": "Chennai, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Faculty of Law, DU",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Advocate / Lawyer",
+        "avgSalary": "₹3 – ₹10 LPA"
+      },
+      {
+        "role": "Corporate Lawyer",
+        "avgSalary": "₹8 – ₹25 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CLAT (3-year)",
+      "AILET",
+      "TNDALU Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Constitutional Law, Law of Contracts, Criminal Law, Family Law",
+      "Year 2: Property Law, Company Law, Labour Law, Environmental Law",
+      "Year 3: Civil Procedure Code, Criminal Procedure Code, Moot Court, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between 3-year LLB and 5-year BA LLB?",
+        "a": "3-year LLB requires a prior bachelor's degree. 5-year BA LLB is integrated and pursued after 12th."
+      }
+    ]
+  },
+  {
+    "id": "ballb",
+    "name": "BA LLB",
+    "fullForm": "Bachelor of Arts + Bachelor of Laws (Integrated)",
+    "category": "Law",
+    "icon": "fa-solid fa-gavel",
+    "duration": "5 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45%",
+    "admissionProcess": "CLAT / AILET / LSAT entrance exams",
+    "avgFees": "₹50,000 – ₹5,00,000/year",
+    "avgSalary": "₹5 – ₹12 LPA",
+    "popular": true,
+    "specializations": [
+      "Corporate Law",
+      "International Law",
+      "Intellectual Property Rights",
+      "Human Rights"
+    ],
+    "skills": [
+      "Academic Research",
+      "Public Speaking",
+      "Persuasion",
+      "Analytical Writing"
+    ],
+    "description": "BA LLB is a five-year integrated law program that combines humanities and legal studies. It is the most popular route to enter National Law Universities (NLUs).",
+    "highlights": [
+      "Preferred route for NLU admissions",
+      "Saves one year compared to BA + LLB separately",
+      "Top NLU graduates get ₹15-30 LPA placements"
+    ],
+    "topColleges": [
+      {
+        "name": "NLSIU Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "NALSAR Hyderabad",
+        "location": "Hyderabad, TS",
+        "fees": "₹2,30,000/year"
+      },
+      {
+        "name": "TNDALU",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Litigation Lawyer",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Corporate Lawyer",
+        "avgSalary": "₹10 – ₹30 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CLAT",
+      "AILET",
+      "LSAT India"
+    ],
+    "syllabus": [
+      "Year 1-2: Political Science, Economics, History, English, Legal Methods",
+      "Year 3: Constitutional Law, Criminal Law, Contract Law, Family Law",
+      "Year 4: Corporate Law, IP Law, International Law, Tax Law",
+      "Year 5: ADR, Drafting, Moot Court, Clinical Course, Dissertation"
+    ],
+    "faqs": [
+      {
+        "q": "Which is better – BA LLB or BBA LLB?",
+        "a": "BA LLB is suited for litigation and civil services. BBA LLB suits corporate legal roles."
+      }
+    ]
+  },
+  {
+    "id": "bca",
+    "name": "BCA",
+    "fullForm": "Bachelor of Computer Applications",
+    "category": "Computer Applications",
+    "icon": "fa-solid fa-laptop-code",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream (Maths in 12th preferred), minimum 50%",
+    "admissionProcess": "Merit-based / University entrance exams",
+    "avgFees": "₹20,000 – ₹2,50,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": [
+      "Web Development",
+      "App Development",
+      "Cloud Computing",
+      "Database Management"
+    ],
+    "skills": [
+      "Programming",
+      "Logic Building",
+      "Database Management",
+      "UI/UX Awareness"
+    ],
+    "description": "BCA is a three-year program focused on computer applications, programming, software development, and web technologies.",
+    "highlights": [
+      "IT career without engineering entrance exam",
+      "Gateway to MCA for advanced IT roles",
+      "Growing demand for web/app developers"
+    ],
+    "topColleges": [
+      {
+        "name": "Christ University",
+        "location": "Bangalore, KA",
+        "fees": "₹2,25,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "PSG College of Arts & Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹30,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "Web Developer",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Database Administrator",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "IPU CET",
+      "AIMA UGAT",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: C Programming, Mathematics, Digital Electronics, PC Software",
+      "Year 2: Data Structures, Java, DBMS (SQL), Operating Systems, Computer Networks",
+      "Year 3: Python, Software Engineering, Cloud Computing, Electives, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do MCA after BCA?",
+        "a": "Yes, BCA + MCA is a popular combination equivalent to B.Tech in IT roles."
+      }
+    ]
+  },
+  {
+    "id": "mca",
+    "name": "MCA",
+    "fullForm": "Master of Computer Applications",
+    "category": "Computer Applications",
+    "icon": "fa-solid fa-code",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BCA / B.Sc (CS/IT) / Any degree with Mathematics, minimum 50%",
+    "admissionProcess": "NIMCET / TANCET / University entrance exams",
+    "avgFees": "₹25,000 – ₹3,00,000/year",
+    "avgSalary": "₹5 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Artificial Intelligence",
+      "Cyber Security",
+      "Full Stack Development",
+      "Mobile Computing"
+    ],
+    "skills": [
+      "Advanced Programming",
+      "System Architecture",
+      "Agile Management"
+    ],
+    "description": "MCA is a two-year postgraduate program providing advanced knowledge in software development, AI/ML, cloud computing, and system design.",
+    "highlights": [
+      "Equivalent to M.Tech for IT roles",
+      "Specializations in AI, ML, Cloud, Cybersecurity"
+    ],
+    "topColleges": [
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Anna University",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Bharathiar University",
+        "location": "Coimbatore, TN",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Senior Software Developer",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Cloud Architect",
+        "avgSalary": "₹10 – ₹25 LPA"
+      },
+      {
+        "role": "AI/ML Engineer",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NIMCET",
+      "TANCET",
+      "CUET PG",
+      "MAH MCA CET"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Programming (Java/.NET), DBMS, Data Structures, AI, Computer Networks",
+      "Year 2: Cloud Computing, Machine Learning, Electives, Industry internship, Major Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is MCA still relevant in 2025?",
+        "a": "Yes, MCA is highly relevant covering modern topics like AI, Cloud, and Cybersecurity."
+      }
+    ]
+  },
+  {
+    "id": "bdes",
+    "name": "B.Des",
+    "fullForm": "Bachelor of Design",
+    "category": "Design",
+    "icon": "fa-solid fa-pen-nib",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "UCEED / NID DAT / NIFT Entrance / Portfolio review",
+    "avgFees": "₹1,00,000 – ₹6,00,000/year",
+    "avgSalary": "₹4 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "UX/UI Design",
+      "Fashion Design",
+      "Product Design",
+      "Graphic Design",
+      "Interior Design"
+    ],
+    "skills": [
+      "Creative Design",
+      "Sketching",
+      "Prototyping Tools",
+      "Visual Communication"
+    ],
+    "description": "B.Des is a four-year creative program covering UI/UX design, product design, graphic design, fashion design, and communication design.",
+    "highlights": [
+      "Booming demand for UX/UI designers",
+      "Freelancing and entrepreneurship opportunities",
+      "Top institutes have excellent placement records"
+    ],
+    "topColleges": [
+      {
+        "name": "NID Ahmedabad",
+        "location": "Ahmedabad, GJ",
+        "fees": "₹3,68,000/year"
+      },
+      {
+        "name": "NIFT Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "IIT Bombay (IDC)",
+        "location": "Mumbai, MH",
+        "fees": "₹2,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "UI/UX Designer",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Product Designer",
+        "avgSalary": "₹6 – ₹18 LPA"
+      },
+      {
+        "role": "Fashion Designer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      }
+    ],
+    "entranceExams": [
+      "UCEED",
+      "NID DAT",
+      "NIFT Entrance",
+      "CEED"
+    ],
+    "syllabus": [
+      "Year 1: Design Fundamentals, Drawing, Color Theory, Digital Tools, Design History",
+      "Year 2: Typography, Branding, User Research, Prototyping, Photography",
+      "Year 3: UI/UX Design, Product Design, Studio projects, Internship",
+      "Year 4: Advanced specialization, Portfolio development, Thesis project"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Des better than B.Tech for design careers?",
+        "a": "Yes, B.Des is specifically tailored for design careers with creative skills and portfolio building."
+      }
+    ]
+  },
+  {
+    "id": "bsc-agri",
+    "name": "B.Sc Agriculture",
+    "fullForm": "Bachelor of Science in Agriculture",
+    "category": "Agriculture",
+    "icon": "fa-solid fa-seedling",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB/PCM or Agriculture, minimum 50%",
+    "admissionProcess": "State-level entrance (TNAU) / ICAR AIEEA / Merit",
+    "avgFees": "₹10,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Crop Science",
+      "Agribusiness Management",
+      "Horticulture",
+      "Soil Science"
+    ],
+    "skills": [
+      "Plant Pathology",
+      "Farm Management",
+      "Agricultural Economics",
+      "Modern Irrigation"
+    ],
+    "description": "B.Sc Agriculture is a four-year program covering crop science, horticulture, soil science, agricultural engineering, and agribusiness.",
+    "highlights": [
+      "Essential for India's agricultural sector",
+      "Government job opportunities (NABARD, FCI, ICAR)",
+      "Scope in agritech startups"
+    ],
+    "topColleges": [
+      {
+        "name": "TNAU (Tamil Nadu Agricultural University)",
+        "location": "Coimbatore, TN",
+        "fees": "₹12,500/year"
+      },
+      {
+        "name": "IARI (Pusa)",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Agricultural Officer (Govt.)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Agronomist",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Agricultural Scientist (ICAR)",
+        "avgSalary": "₹7 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNAU Entrance",
+      "ICAR AIEEA",
+      "State CET"
+    ],
+    "syllabus": [
+      "Year 1: Fundamentals of Agriculture, Botany, Chemistry, Agronomy, Soil Science",
+      "Year 2: Crop Production, Entomology, Plant Pathology, Genetics",
+      "Year 3: Animal Husbandry, Horticulture, Agricultural Economics",
+      "Year 4: Agribusiness Management, Advanced electives, Village attachment, Project work"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Sc Agriculture a good career option?",
+        "a": "Yes, with India's focus on agricultural modernization and agritech, there are growing opportunities."
+      }
+    ]
+  },
+  {
+    "id": "bfa",
+    "name": "BFA",
+    "fullForm": "Bachelor of Fine Arts",
+    "category": "Arts",
+    "icon": "fa-solid fa-paintbrush",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45-50%; portfolio/aptitude test",
+    "admissionProcess": "Entrance exams (BHU, NSD, JNAFAU) / Portfolio / Merit",
+    "avgFees": "₹20,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": ["Painting", "Sculpture", "Applied Arts", "Art History", "Photography", "Printmaking"],
+    "skills": ["Visual Art", "Creative Expression", "Art Direction", "Digital Illustration", "Conceptual Design"],
+    "description": "BFA is a four-year undergraduate program focused on fine arts, visual arts, painting, sculpture, and applied arts. Graduates find careers in art direction, animation, game design, and education.",
+    "highlights": [
+      "Growing animation and gaming industry",
+      "Opportunities in advertising and media",
+      "Teaching career in arts colleges",
+      "Freelance and gallery art careers"
+    ],
+    "topColleges": [
+      { "name": "BHU Faculty of Visual Arts", "location": "Varanasi, UP", "fees": "₹10,000/year" },
+      { "name": "JNAFAU", "location": "Hyderabad, TS", "fees": "₹30,000/year" },
+      { "name": "College of Art Delhi", "location": "New Delhi", "fees": "₹8,000/year" },
+      { "name": "Government College of Fine Arts", "location": "Chennai, TN", "fees": "₹5,000/year" },
+      { "name": "Sir J.J. School of Art", "location": "Mumbai, MH", "fees": "₹15,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Art Director", "avgSalary": "₹5 – ₹15 LPA" },
+      { "role": "Animator", "avgSalary": "₹4 – ₹12 LPA" },
+      { "role": "Illustrator", "avgSalary": "₹3 – ₹8 LPA" },
+      { "role": "Art Teacher", "avgSalary": "₹3 – ₹6 LPA" },
+      { "role": "Game Artist", "avgSalary": "₹5 – ₹14 LPA" }
+    ],
+    "entranceExams": ["BHU UET", "JNAFAU Entrance", "State Fine Arts Entrance"],
+    "syllabus": [
+      "Year 1: Drawing, Color Theory, Art History, Design Fundamentals",
+      "Year 2: Painting / Sculpture (Specialization), Typography, Photography",
+      "Year 3: Advanced Studio Practice, Digital Art, Exhibition Design",
+      "Year 4: Thesis Exhibition, Portfolio Development, Internship"
+    ],
+    "faqs": [
+      { "q": "Can BFA graduates work in animation studios?", "a": "Yes, many animation studios like Tata Elxsi and DQ Entertainment hire BFA graduates." }
+    ]
+  },
+  {
+    "id": "mfa",
+    "name": "MFA",
+    "fullForm": "Master of Fine Arts",
+    "category": "Arts",
+    "icon": "fa-solid fa-brush",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BFA or BA (Fine Arts), minimum 50%",
+    "admissionProcess": "Portfolio review / Entrance exam",
+    "avgFees": "₹15,000 – ₹2,00,000/year",
+    "avgSalary": "₹4 – ₹10 LPA",
+    "popular": false,
+    "specializations": ["Advanced Painting", "Sculpture", "New Media Art", "Applied Arts"],
+    "skills": ["Advanced Studio Practice", "Art Criticism", "Research Methods"],
+    "description": "MFA is a postgraduate fine arts degree for artists seeking advanced studio practice, research, and academic careers.",
+    "highlights": [
+      "NET/SET eligibility for college teaching",
+      "Recognition in national and international art circles",
+      "Research and exhibition opportunities"
+    ],
+    "topColleges": [
+      { "name": "BHU Faculty of Visual Arts", "location": "Varanasi, UP", "fees": "₹12,000/year" },
+      { "name": "JNAFAU", "location": "Hyderabad, TS", "fees": "₹35,000/year" },
+      { "name": "Sir J.J. School of Art", "location": "Mumbai, MH", "fees": "₹18,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Art Professor", "avgSalary": "₹5 – ₹10 LPA" },
+      { "role": "Senior Art Director", "avgSalary": "₹8 – ₹18 LPA" }
+    ],
+    "entranceExams": ["BHU PET", "University Entrance"],
+    "syllabus": [
+      "Year 1: Advanced Studio Practice, Research Methodology, Art Theory",
+      "Year 2: Specialization, Dissertation, Solo Exhibition"
+    ],
+    "faqs": [
+      { "q": "Is MFA needed for college teaching?", "a": "Yes, MFA + NET/SET qualifies for teaching in art colleges." }
+    ]
+  },
+  {
+    "id": "bvoc",
+    "name": "B.Voc",
+    "fullForm": "Bachelor of Vocation",
+    "category": "Vocational",
+    "icon": "fa-solid fa-toolbox",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45%",
+    "admissionProcess": "Merit-based / Institution-level",
+    "avgFees": "₹15,000 – ₹1,00,000/year",
+    "avgSalary": "₹2.5 – ₹6 LPA",
+    "popular": false,
+    "specializations": ["Software Development", "Retail Management", "Healthcare", "Media Production", "Food Processing", "Automotive Technology", "Construction Technology"],
+    "skills": ["Industry-specific Technical Skills", "Workplace Competency", "Entrepreneurship"],
+    "description": "B.Voc is a skill-based degree under the National Skills Qualification Framework (NSQF) that combines vocational training with academic education. It is designed for industry-ready employment.",
+    "highlights": [
+      "Skill-focused with industry certifications",
+      "Exit options at Certificate / Diploma / Degree levels",
+      "Government initiative under Skill India Mission",
+      "High employability in trades and technical roles"
+    ],
+    "topColleges": [
+      { "name": "Jadavpur University", "location": "Kolkata, WB", "fees": "₹20,000/year" },
+      { "name": "Christ University", "location": "Bangalore, KA", "fees": "₹80,000/year" },
+      { "name": "Symbiosis Skills and Professional University", "location": "Pune, MH", "fees": "₹1,00,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Technical Supervisor", "avgSalary": "₹3 – ₹6 LPA" },
+      { "role": "Production Executive", "avgSalary": "₹2.5 – ₹5 LPA" },
+      { "role": "Retail Manager", "avgSalary": "₹3 – ₹5 LPA" }
+    ],
+    "entranceExams": ["Merit-based", "State-level"],
+    "syllabus": [
+      "Year 1: Certificate – Foundation vocational skills + general education",
+      "Year 2: Diploma – Intermediate skills + electives",
+      "Year 3: Degree – Advanced specialization + industry project"
+    ],
+    "faqs": [
+      { "q": "Is B.Voc equal to a regular degree?", "a": "Yes, B.Voc is a UGC-recognized degree equivalent to any other bachelor's degree for employment purposes." }
+    ]
+  },
+  {
+    "id": "iti",
+    "name": "ITI",
+    "fullForm": "Industrial Training Institute Certificate",
+    "category": "Vocational",
+    "icon": "fa-solid fa-screwdriver-wrench",
+    "duration": "1 – 2 Years",
+    "level": "Certificate / Diploma",
+    "eligibility": "Class 8th / 10th / 12th depending on trade",
+    "admissionProcess": "State ITI Entrance / Merit in qualifying exam",
+    "avgFees": "₹1,000 – ₹20,000/year",
+    "avgSalary": "₹1.5 – ₹5 LPA",
+    "popular": true,
+    "specializations": ["Electrician", "Fitter", "Welder", "Mechanic (Motor Vehicle)", "Plumber", "Carpenter", "COPA (Computer Operator)", "Electronics Mechanic", "Draughtsman (Civil / Mechanical)"],
+    "skills": ["Trade-specific Technical Skills", "Tool Handling", "Safety Procedures", "Maintenance"],
+    "description": "ITI is a government vocational training program that prepares students for skilled trades in engineering and non-engineering sectors. Offered under the Directorate General of Training (DGT), ITI courses are among the most affordable skill-building options.",
+    "highlights": [
+      "Job-ready in 1-2 years",
+      "Government and private sector employment",
+      "Apprenticeship under Apprenticeship Act",
+      "Railway, DRDO, PSU recruitment accept ITI"
+    ],
+    "topColleges": [
+      { "name": "Government ITI, Anna Nagar", "location": "Chennai, TN", "fees": "₹1,500/year" },
+      { "name": "Government ITI Coimbatore", "location": "Coimbatore, TN", "fees": "₹1,500/year" },
+      { "name": "Government ITI, Guindy", "location": "Chennai, TN", "fees": "₹1,500/year" },
+      { "name": "Central ITI, Jodhpur", "location": "Rajasthan", "fees": "₹2,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Electrician (TNEB / Industry)", "avgSalary": "₹2 – ₹5 LPA" },
+      { "role": "Fitter (Railways / PSU)", "avgSalary": "₹2.5 – ₹5 LPA" },
+      { "role": "Computer Operator (COPA)", "avgSalary": "₹1.5 – ₹3.5 LPA" },
+      { "role": "Motor Vehicle Mechanic", "avgSalary": "₹2 – ₹4 LPA" }
+    ],
+    "entranceExams": ["State ITI Online Counselling", "National ITI Admission Portal"],
+    "syllabus": [
+      "Year 1: Trade Theory, Trade Practice, Engineering Drawing, Workshop Calculation, Employability Skills",
+      "Year 2 (if applicable): Advanced Trade Practice, Project Work, Apprenticeship"
+    ],
+    "faqs": [
+      { "q": "Can ITI holders get government jobs?", "a": "Yes, Railways, DRDO, PSUs, TNEB, and other government bodies recruit ITI holders." },
+      { "q": "Can I do B.Voc after ITI?", "a": "Yes, many universities allow lateral entry into B.Voc after ITI." }
+    ]
+  },
+  {
+    "id": "diploma-engg",
+    "name": "Diploma (Engineering)",
+    "fullForm": "Diploma in Engineering",
+    "category": "Vocational",
+    "icon": "fa-solid fa-ruler-combined",
+    "duration": "3 Years",
+    "level": "Diploma",
+    "eligibility": "10th pass with minimum 35-50% in Science & Maths",
+    "admissionProcess": "State Polytechnic Entrance / TNEA Polytechnic",
+    "avgFees": "₹8,000 – ₹60,000/year",
+    "avgSalary": "₹2 – ₹5 LPA",
+    "popular": true,
+    "specializations": ["Civil Engineering", "Mechanical Engineering", "Electrical Engineering", "Electronics & Communication", "Computer Engineering", "Automobile Engineering", "Chemical Engineering"],
+    "skills": ["Technical Drawing", "Lab & Field Work", "Basic Machinery Operation", "Material Testing"],
+    "description": "A 3-year Diploma in Engineering offered by government and private polytechnic colleges. Diploma holders can join B.E./B.Tech in 2nd year through lateral entry, or directly work as junior engineers.",
+    "highlights": [
+      "Lateral entry to B.E./B.Tech (2nd year)",
+      "Junior Engineer eligibility in PWD, TANGEDCO, etc.",
+      "Very affordable compared to degree programs",
+      "Available in government polytechnics across all districts"
+    ],
+    "topColleges": [
+      { "name": "Central Polytechnic College", "location": "Chennai, TN", "fees": "₹8,000/year" },
+      { "name": "Government Polytechnic College, Coimbatore", "location": "Coimbatore, TN", "fees": "₹8,000/year" },
+      { "name": "PSG Polytechnic College", "location": "Coimbatore, TN", "fees": "₹45,000/year" },
+      { "name": "Government Polytechnic, Guindy", "location": "Chennai, TN", "fees": "₹8,000/year" },
+      { "name": "Government Polytechnic, Salem", "location": "Salem, TN", "fees": "₹8,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Junior Engineer (Govt./PSU)", "avgSalary": "₹2.5 – ₹5 LPA" },
+      { "role": "Site Supervisor (Civil)", "avgSalary": "₹2 – ₹4 LPA" },
+      { "role": "Service Engineer", "avgSalary": "₹2 – ₹4 LPA" }
+    ],
+    "entranceExams": ["TNEA Polytechnic Counselling", "State Polytechnic Entrance"],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Chemistry, Engineering Drawing, Workshop",
+      "Year 2: Core branch subjects, Practical Labs, Surveying / Workshop",
+      "Year 3: Advanced subjects, Industrial Training, Project"
+    ],
+    "faqs": [
+      { "q": "Can I join BE after Diploma?", "a": "Yes, Diploma holders can join B.E./B.Tech 2nd year via Lateral Entry." }
+    ]
+  },
+  {
+    "id": "ca",
+    "name": "CA",
+    "fullForm": "Chartered Accountancy",
+    "category": "Professional / Commerce",
+    "icon": "fa-solid fa-calculator",
+    "duration": "3 – 5 Years (varies)",
+    "level": "Professional Certification",
+    "eligibility": "10+2 / Graduation (Foundation route or Direct Entry)",
+    "admissionProcess": "ICAI Foundation / Direct Entry after Graduation",
+    "avgFees": "₹30,000 – ₹1,00,000 (total ICAI fees)",
+    "avgSalary": "₹7 – ₹30 LPA",
+    "popular": true,
+    "specializations": ["Audit & Assurance", "Taxation (Direct & Indirect)", "Corporate Finance", "Management Accounting", "Forensic Accounting"],
+    "skills": ["Financial Reporting", "Tax Planning", "Audit Procedures", "Company Law", "GST & Income Tax"],
+    "description": "CA (Chartered Accountancy) is India's most prestigious professional accounting qualification, awarded by the Institute of Chartered Accountants of India (ICAI). It consists of three levels: Foundation, Intermediate, and Final.",
+    "highlights": [
+      "Most respected finance qualification in India",
+      "Global recognition – ICAI is one of the world's largest accounting bodies",
+      "Average salary ₹7-15 LPA for fresh CAs; Big4 firms offer ₹15-30 LPA",
+      "Can practice independently as a Chartered Accountant",
+      "MNC, Big4, government, and PSU opportunities"
+    ],
+    "topColleges": [
+      { "name": "ICAI (Institute of Chartered Accountants of India)", "location": "Pan-India", "fees": "₹30,000 (Foundation to Final)" },
+      { "name": "ICAI Regional Office Chennai", "location": "Chennai, TN", "fees": "₹30,000" },
+      { "name": "ICAI Regional Office Coimbatore", "location": "Coimbatore, TN", "fees": "₹30,000" }
+    ],
+    "jobOpportunities": [
+      { "role": "Chartered Accountant (Big4)", "avgSalary": "₹12 – ₹30 LPA" },
+      { "role": "Finance Manager", "avgSalary": "₹8 – ₹20 LPA" },
+      { "role": "Tax Consultant", "avgSalary": "₹5 – ₹15 LPA" },
+      { "role": "Internal Auditor", "avgSalary": "₹6 – ₹18 LPA" },
+      { "role": "CFO (with experience)", "avgSalary": "₹30 – ₹1 Crore+ LPA" }
+    ],
+    "entranceExams": ["CA Foundation", "CA Intermediate", "CA Final"],
+    "syllabus": [
+      "Foundation: Principles of Accounting, Business Laws, Quantitative Aptitude, Business Economics",
+      "Intermediate: Advanced Accounting, Corporate Laws, Cost Management, Taxation (GST + Income Tax), Audit",
+      "Final: Financial Reporting (Ind AS/IFRS), Strategic Management, Advanced Audit, Direct Tax, Indirect Tax, Risk Management",
+      "Articleship: 3 years mandatory practical training under a CA firm"
+    ],
+    "faqs": [
+      { "q": "How long does it take to become a CA?", "a": "Minimum 3-4 years after 12th (Foundation to Final + Articleship)." },
+      { "q": "What is the CA pass rate?", "a": "CA Final pass rate is typically 10-20%, making it one of India's toughest exams." }
+    ]
+  },
+  {
+    "id": "cma",
+    "name": "CMA",
+    "fullForm": "Cost and Management Accountancy",
+    "category": "Professional / Commerce",
+    "icon": "fa-solid fa-coins",
+    "duration": "3 – 4 Years",
+    "level": "Professional Certification",
+    "eligibility": "10+2 / Graduation (Foundation / Direct Entry)",
+    "admissionProcess": "ICMAI Foundation / Direct Entry",
+    "avgFees": "₹20,000 – ₹50,000 (total ICMAI fees)",
+    "avgSalary": "₹5 – ₹18 LPA",
+    "popular": false,
+    "specializations": ["Cost Audit", "Management Accounting", "Financial Analysis", "Industrial Finance"],
+    "skills": ["Cost Accounting", "Budget Management", "Cost Audit", "MIS Reports"],
+    "description": "CMA (Cost and Management Accountant) is a professional qualification by ICMAI focusing on cost accounting, financial management, and management accounting for manufacturing and services industries.",
+    "highlights": [
+      "Recognized for Cost Audit under Companies Act",
+      "Strong demand in manufacturing companies",
+      "Easier than CA with good salary prospects",
+      "Government, PSU, and private sector opportunities"
+    ],
+    "topColleges": [
+      { "name": "ICMAI (Institute of Cost Accountants of India)", "location": "Pan-India", "fees": "₹20,000" }
+    ],
+    "jobOpportunities": [
+      { "role": "Cost Accountant", "avgSalary": "₹5 – ₹12 LPA" },
+      { "role": "Financial Analyst", "avgSalary": "₹6 – ₹15 LPA" },
+      { "role": "Management Consultant", "avgSalary": "₹8 – ₹20 LPA" }
+    ],
+    "entranceExams": ["CMA Foundation", "CMA Intermediate", "CMA Final"],
+    "syllabus": [
+      "Foundation: Fundamentals of Accounting, Business Laws, Economics",
+      "Intermediate: Cost Accounting, Operations Management, Company Accounts, Tax Laws",
+      "Final: Corporate Laws, Strategic Finance, Cost Audit, Management Accounting"
+    ],
+    "faqs": [
+      { "q": "Is CMA better than CA?", "a": "CA has broader scope; CMA is better for manufacturing and cost management roles." }
+    ]
+  },
+  {
+    "id": "cs",
+    "name": "CS",
+    "fullForm": "Company Secretary",
+    "category": "Professional / Commerce",
+    "icon": "fa-solid fa-file-contract",
+    "duration": "2 – 4 Years",
+    "level": "Professional Certification",
+    "eligibility": "10+2 / Graduation",
+    "admissionProcess": "ICSI Foundation / Executive route",
+    "avgFees": "₹15,000 – ₹30,000 (total ICSI fees)",
+    "avgSalary": "₹5 – ₹15 LPA",
+    "popular": false,
+    "specializations": ["Corporate Governance", "Securities Law", "Corporate Law", "SEBI Compliance"],
+    "skills": ["Corporate Law", "Compliance Management", "Board Management", "SEBI Regulations"],
+    "description": "CS (Company Secretary) is a professional qualification by ICSI for corporate governance, secretarial practice, and compliance management. CS professionals are mandatory for all listed companies.",
+    "highlights": [
+      "Mandatory in listed companies",
+      "Growing demand due to regulatory compliance",
+      "Can practice as a Company Secretary in Practice (CSP)"
+    ],
+    "topColleges": [
+      { "name": "ICSI (Institute of Company Secretaries of India)", "location": "Pan-India", "fees": "₹15,000" }
+    ],
+    "jobOpportunities": [
+      { "role": "Company Secretary", "avgSalary": "₹6 – ₹15 LPA" },
+      { "role": "Compliance Officer", "avgSalary": "₹5 – ₹12 LPA" },
+      { "role": "Legal Manager", "avgSalary": "₹8 – ₹18 LPA" }
+    ],
+    "entranceExams": ["CS Foundation", "CS Executive", "CS Professional"],
+    "syllabus": [
+      "Foundation: Business Environment, Business Management, Accounting",
+      "Executive: Company Law, SEBI Regulations, Tax Laws, Economic Laws",
+      "Professional: Advanced Company Law, Governance, Secretarial Audit, Arbitration"
+    ],
+    "faqs": [
+      { "q": "Can I do CS while pursuing graduation?", "a": "Yes, many students pursue CS alongside B.Com or BBA." }
+    ]
+  },
+  {
+    "id": "llm",
+    "name": "LLM",
+    "fullForm": "Master of Laws",
+    "category": "Law",
+    "icon": "fa-solid fa-landmark",
+    "duration": "1 – 2 Years",
+    "level": "Postgraduate",
+    "eligibility": "LLB / BA LLB with minimum 55%",
+    "admissionProcess": "CLAT PG / University entrance / Merit-based",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹8 – ₹25 LPA",
+    "popular": false,
+    "specializations": ["Constitutional Law", "International Law", "Corporate Law", "Criminal Law", "Intellectual Property Rights", "Human Rights"],
+    "skills": ["Advanced Legal Research", "Drafting & Pleading", "Specialized Legal Practice"],
+    "description": "LLM is a postgraduate law degree that provides advanced specialization in areas like corporate law, international law, constitutional law, and intellectual property rights.",
+    "highlights": [
+      "Essential for judiciary exams (HJS / AJS)",
+      "Academic career in law colleges",
+      "Corporate law firms prefer LLM candidates"
+    ],
+    "topColleges": [
+      { "name": "NLSIU Bangalore", "location": "Bangalore, KA", "fees": "₹2,50,000/year" },
+      { "name": "Faculty of Law, DU", "location": "New Delhi", "fees": "₹20,000/year" },
+      { "name": "Dr. Ambedkar Govt. Law College", "location": "Chennai, TN", "fees": "₹12,000/year" },
+      { "name": "TNDALU", "location": "Chennai, TN", "fees": "₹50,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Corporate Lawyer (Senior)", "avgSalary": "₹12 – ₹40 LPA" },
+      { "role": "Law Professor", "avgSalary": "₹6 – ₹15 LPA" },
+      { "role": "Legal Advisor (MNC)", "avgSalary": "₹10 – ₹25 LPA" }
+    ],
+    "entranceExams": ["CLAT PG", "AILET PG", "DU LLM Entrance"],
+    "syllabus": [
+      "Semester 1: Research Methods, Comparative Constitutional Law, Specialization Paper 1",
+      "Semester 2: Advanced specialization, International Law, Electives",
+      "Semester 3-4: Dissertation, Seminar Papers, Viva (for 2-year LLM)"
+    ],
+    "faqs": [
+      { "q": "Is LLM necessary for judiciary exams?", "a": "LLM is not mandatory but gives advantage in Higher Judicial Service exams." }
+    ]
+  },
+  {
+    "id": "bplan",
+    "name": "B.Plan",
+    "fullForm": "Bachelor of Planning",
+    "category": "Architecture",
+    "icon": "fa-solid fa-city",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Mathematics, minimum 50%; JEE Main Paper 2B",
+    "admissionProcess": "JEE Main Paper 2B / State entrance / NATA",
+    "avgFees": "₹50,000 – ₹3,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": ["Urban and Regional Planning", "Transport Planning", "Environmental Planning", "Rural Planning", "Housing Planning"],
+    "skills": ["GIS & Remote Sensing", "AutoCAD", "Urban Design", "Policy Analysis", "Land Use Planning"],
+    "description": "B.Plan is a four-year undergraduate program in urban and regional planning covering land use, transportation, housing, and environmental planning.",
+    "highlights": [
+      "Growing demand in Smart City projects",
+      "Government planning departments (CMDA, DTCP)",
+      "Opportunities in real estate and infrastructure consulting"
+    ],
+    "topColleges": [
+      { "name": "School of Planning and Architecture (SPA)", "location": "New Delhi", "fees": "₹50,000/year" },
+      { "name": "IIT Kharagpur", "location": "Kharagpur, WB", "fees": "₹2,00,000/year" },
+      { "name": "NIT Calicut", "location": "Kozhikode, KL", "fees": "₹1,50,000/year" },
+      { "name": "Anna University (Planning)", "location": "Chennai, TN", "fees": "₹35,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Urban Planner (Govt.)", "avgSalary": "₹5 – ₹12 LPA" },
+      { "role": "GIS Analyst", "avgSalary": "₹4 – ₹8 LPA" },
+      { "role": "Infrastructure Consultant", "avgSalary": "₹6 – ₹15 LPA" }
+    ],
+    "entranceExams": ["JEE Main Paper 2B", "NATA", "State Planning Entrance"],
+    "syllabus": [
+      "Year 1: Physical Planning, Drawing, Social Science, Planning History",
+      "Year 2: Urban Design, Transport Planning, GIS, Environmental Studies",
+      "Year 3: Housing, Regional Planning, Electives, Studio",
+      "Year 4: Thesis, Internship, Urban Policy"
+    ],
+    "faqs": [
+      { "q": "What is the difference between B.Plan and B.Arch?", "a": "B.Arch focuses on building design; B.Plan focuses on city and region-level planning." }
+    ]
+  },
+  {
+    "id": "bvsc",
+    "name": "BVSc & AH",
+    "fullForm": "Bachelor of Veterinary Science & Animal Husbandry",
+    "category": "Medical",
+    "icon": "fa-solid fa-paw",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%; NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling (State + All India Quota)",
+    "avgFees": "₹20,000 – ₹5,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": ["Animal Surgery", "Veterinary Medicine", "Animal Nutrition", "Veterinary Public Health", "Livestock Production"],
+    "skills": ["Clinical Diagnosis (Animals)", "Surgical Procedures", "Animal Health Management", "Zoonotic Disease Control"],
+    "description": "BVSc & AH is a 5.5-year professional veterinary degree that trains students to diagnose and treat animal diseases, perform surgery, and manage livestock production.",
+    "highlights": [
+      "Only path to become a licensed veterinarian",
+      "Government veterinary officer opportunities",
+      "Growing pet care industry in India",
+      "Scope in DRDO, military, zoos, and exports"
+    ],
+    "topColleges": [
+      { "name": "Madras Veterinary College (TANUVAS)", "location": "Chennai, TN", "fees": "₹25,000/year" },
+      { "name": "Veterinary College, Namakkal (TANUVAS)", "location": "Namakkal, TN", "fees": "₹25,000/year" },
+      { "name": "IVRI Bareilly", "location": "Bareilly, UP", "fees": "₹30,000/year" },
+      { "name": "GADVASU", "location": "Ludhiana, PB", "fees": "₹40,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Government Veterinary Officer", "avgSalary": "₹5 – ₹12 LPA" },
+      { "role": "Veterinarian (Private Clinic)", "avgSalary": "₹4 – ₹10 LPA" },
+      { "role": "Animal Scientist (ICAR)", "avgSalary": "₹7 – ₹15 LPA" }
+    ],
+    "entranceExams": ["NEET UG"],
+    "syllabus": [
+      "Year 1: Veterinary Anatomy, Physiology, Biochemistry",
+      "Year 2: Veterinary Microbiology, Pathology, Pharmacology",
+      "Year 3: Veterinary Medicine, Surgery, Clinical Practice",
+      "Year 4: Animal Nutrition, Livestock Production, Public Health",
+      "Year 5: Advanced Clinical, Internship"
+    ],
+    "faqs": [
+      { "q": "Is NEET mandatory for BVSc?", "a": "Yes, NEET UG is mandatory for admission to BVSc in all states." }
+    ]
+  },
+  {
+    "id": "bums",
+    "name": "BUMS",
+    "fullForm": "Bachelor of Unani Medicine and Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-star-and-crescent",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹15,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": ["Ilaj-bil-Tadbeer (Regimenal Therapy)", "Unani Surgery", "Pharmacology (Ilmul Advia)"],
+    "skills": ["Unani Diagnosis (Mizaj)", "Herbal Formulation", "Hijama Therapy", "Unani Pharmacognosy"],
+    "description": "BUMS is a 5.5-year degree in Unani system of medicine, one of the traditional medicine systems recognized by the AYUSH ministry. Graduates can practice Unani medicine independently.",
+    "highlights": [
+      "AYUSH ministry supported",
+      "Government Unani Medical Officer opportunities",
+      "Can open Unani clinic after registration",
+      "Growing global interest in traditional medicine"
+    ],
+    "topColleges": [
+      { "name": "Govt. Nizamia Tibbi College", "location": "Hyderabad, TS", "fees": "₹10,000/year" },
+      { "name": "Aligarh Muslim University (Unani)", "location": "Aligarh, UP", "fees": "₹15,000/year" },
+      { "name": "National Institute of Unani Medicine", "location": "Bangalore, KA", "fees": "₹20,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Unani Medical Officer (Govt.)", "avgSalary": "₹4 – ₹10 LPA" },
+      { "role": "Unani Physician (Private)", "avgSalary": "₹3 – ₹7 LPA" }
+    ],
+    "entranceExams": ["NEET UG"],
+    "syllabus": [
+      "Year 1: Kulliyat (Basics of Unani), Arabic, Anatomy, Physiology",
+      "Year 2: Ilmul Advia (Pharmacology), Pathology, Microbiology",
+      "Year 3: Moalijat (Medicine), Jarahat (Surgery), Ilmul Qabalat",
+      "Year 4: Clinical Postings, Community Medicine",
+      "Year 5: Internship"
+    ],
+    "faqs": [
+      { "q": "Is BUMS recognized by the government?", "a": "Yes, BUMS is regulated by the Central Council of Indian Medicine (CCIM) and AYUSH ministry." }
+    ]
+  },
+  {
+    "id": "bsc-it",
+    "name": "B.Sc IT",
+    "fullForm": "Bachelor of Science in Information Technology",
+    "category": "Science",
+    "icon": "fa-solid fa-server",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 (any stream, Maths preferred), minimum 50%",
+    "admissionProcess": "Merit-based / University entrance",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": ["Web Development", "Networking & Cybersecurity", "Cloud Computing", "Data Analytics", "Mobile App Development"],
+    "skills": ["Programming (Python/Java)", "Networking", "Database Management", "Web Development", "Cloud Services"],
+    "description": "B.Sc IT is a three-year science-based IT degree that focuses on software development, networking, databases, and cloud computing. It is a popular alternative to B.Tech CSE for students who did not write engineering entrance exams.",
+    "highlights": [
+      "No engineering entrance exam required",
+      "Strong IT industry demand",
+      "Can pursue MCA / M.Sc IT after graduation",
+      "Affordable compared to B.Tech"
+    ],
+    "topColleges": [
+      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹30,000/year" },
+      { "name": "PSG College of Arts & Science", "location": "Coimbatore, TN", "fees": "₹30,000/year" },
+      { "name": "Christ University", "location": "Bangalore, KA", "fees": "₹1,50,000/year" },
+      { "name": "Presidency College", "location": "Chennai, TN", "fees": "₹4,000/year" },
+      { "name": "Bhavan's Vivekananda College", "location": "Hyderabad, TS", "fees": "₹40,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Software Developer", "avgSalary": "₹3 – ₹7 LPA" },
+      { "role": "Network Administrator", "avgSalary": "₹3.5 – ₹7 LPA" },
+      { "role": "IT Support Engineer", "avgSalary": "₹3 – ₹5 LPA" },
+      { "role": "Cloud Engineer (Junior)", "avgSalary": "₹4 – ₹8 LPA" }
+    ],
+    "entranceExams": ["Merit-based", "CUET", "State-level"],
+    "syllabus": [
+      "Year 1: C Programming, Mathematics, PC Hardware, Operating Systems",
+      "Year 2: Java, DBMS (SQL), Networking, Data Structures, Web Technologies",
+      "Year 3: Python, Cloud Computing, Cybersecurity Basics, Mobile Development, Project"
+    ],
+    "faqs": [
+      { "q": "Is B.Sc IT same as BCA?", "a": "Both cover similar areas, but B.Sc IT has more science-based syllabus while BCA is application-oriented. Both are good for IT careers." }
+    ]
+  },
+  {
+    "id": "bsc-cs",
+    "name": "B.Sc CS",
+    "fullForm": "Bachelor of Science in Computer Science",
+    "category": "Science",
+    "icon": "fa-solid fa-terminal",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Maths, minimum 50%",
+    "admissionProcess": "Merit-based / CUET",
+    "avgFees": "₹15,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": true,
+    "specializations": ["Algorithms & Theory", "Artificial Intelligence", "Data Science", "Cybersecurity", "Software Engineering"],
+    "skills": ["Core Programming", "Algorithm Design", "Data Structures", "Machine Learning Basics", "Problem Solving"],
+    "description": "B.Sc CS is a three-year science degree in computer science that covers programming, algorithms, data structures, AI, and software development. It has a more theoretical foundation than BCA.",
+    "highlights": [
+      "Strong theoretical CS foundation",
+      "Pathway to M.Sc CS, MCA, or M.Tech",
+      "IT industry employment",
+      "Good for research and academia"
+    ],
+    "topColleges": [
+      { "name": "Presidency College", "location": "Chennai, TN", "fees": "₹4,000/year" },
+      { "name": "Madras Christian College", "location": "Chennai, TN", "fees": "₹30,000/year" },
+      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹30,000/year" },
+      { "name": "PSG College of Arts & Science", "location": "Coimbatore, TN", "fees": "₹30,000/year" },
+      { "name": "IISc (BS Research)", "location": "Bangalore, KA", "fees": "₹15,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Software Developer", "avgSalary": "₹3.5 – ₹8 LPA" },
+      { "role": "Data Analyst", "avgSalary": "₹4 – ₹8 LPA" },
+      { "role": "Research Assistant", "avgSalary": "₹3 – ₹6 LPA" }
+    ],
+    "entranceExams": ["CUET", "State-level merit"],
+    "syllabus": [
+      "Year 1: C / C++, Discrete Mathematics, Digital Electronics, Data Structures",
+      "Year 2: Java, Algorithms, DBMS, Computer Networks, Operating Systems",
+      "Year 3: Python/ML Basics, Software Engineering, Electives, Project"
+    ],
+    "faqs": [
+      { "q": "Should I choose B.Sc CS or BCA?", "a": "B.Sc CS is better for research and theory-focused roles; BCA suits application and development roles directly." }
+    ]
+  },
+  {
+    "id": "bsc-microbiology",
+    "name": "B.Sc Microbiology",
+    "fullForm": "Bachelor of Science in Microbiology",
+    "category": "Science",
+    "icon": "fa-solid fa-bacterium",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%",
+    "admissionProcess": "Merit-based / CUET",
+    "avgFees": "₹15,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": false,
+    "specializations": ["Medical Microbiology", "Industrial Microbiology", "Environmental Microbiology", "Food Microbiology"],
+    "skills": ["Microbial Culture Techniques", "Sterile Techniques", "PCR & Gel Electrophoresis", "Bioinformatics Basics"],
+    "description": "B.Sc Microbiology is a three-year program covering the study of microorganisms and their applications in medicine, food, industry, and environment.",
+    "highlights": [
+      "Growing pharmaceutical and biotech sector demand",
+      "Research opportunities in ICMR, DBT labs",
+      "Quality control roles in food and pharma industry"
+    ],
+    "topColleges": [
+      { "name": "Madras Christian College", "location": "Chennai, TN", "fees": "₹30,000/year" },
+      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹30,000/year" },
+      { "name": "Fergusson College", "location": "Pune, MH", "fees": "₹20,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Quality Control Analyst (Pharma/Food)", "avgSalary": "₹3 – ₹6 LPA" },
+      { "role": "Lab Technician", "avgSalary": "₹2.5 – ₹5 LPA" },
+      { "role": "Research Assistant (ICMR/DBT)", "avgSalary": "₹3.5 – ₹6 LPA" }
+    ],
+    "entranceExams": ["CUET", "State-level merit"],
+    "syllabus": [
+      "Year 1: General Microbiology, Biochemistry, Cell Biology",
+      "Year 2: Medical Microbiology, Immunology, Industrial Microbiology",
+      "Year 3: Environmental Microbiology, Food Microbiology, Genetic Engineering, Project"
+    ],
+    "faqs": [
+      { "q": "Is B.Sc Microbiology good for pharma jobs?", "a": "Yes, pharma and food companies actively hire Microbiology graduates for QA/QC roles." }
+    ]
+  },
+  {
+    "id": "bsc-biotech",
+    "name": "B.Sc Biotechnology",
+    "fullForm": "Bachelor of Science in Biotechnology",
+    "category": "Science",
+    "icon": "fa-solid fa-dna",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%",
+    "admissionProcess": "Merit-based / CUET / State entrance",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": ["Medical Biotechnology", "Agricultural Biotechnology", "Industrial Biotechnology", "Bioinformatics"],
+    "skills": ["Recombinant DNA Technology", "Cell Culture", "PCR", "ELISA", "Bioinformatics Tools"],
+    "description": "B.Sc Biotechnology is a three-year program combining biology and technology to develop products and solutions in healthcare, agriculture, and industry.",
+    "highlights": [
+      "India's biotech sector growing at 15%+ annually",
+      "CSIR, DBT, ICMR research opportunities",
+      "Pharma, agricultural, and food industry jobs",
+      "Gateway to M.Sc, M.Tech Biotech"
+    ],
+    "topColleges": [
+      { "name": "Loyola College", "location": "Chennai, TN", "fees": "₹35,000/year" },
+      { "name": "Madras Christian College", "location": "Chennai, TN", "fees": "₹30,000/year" },
+      { "name": "Amity University", "location": "Noida, UP", "fees": "₹1,80,000/year" },
+      { "name": "Bharathiar University", "location": "Coimbatore, TN", "fees": "₹15,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Research Assistant", "avgSalary": "₹3 – ₹6 LPA" },
+      { "role": "QA/QC Analyst (Biotech/Pharma)", "avgSalary": "₹3.5 – ₹7 LPA" },
+      { "role": "Bioinformatics Analyst", "avgSalary": "₹4 – ₹8 LPA" }
+    ],
+    "entranceExams": ["CUET", "State-level merit", "JNU BET"],
+    "syllabus": [
+      "Year 1: Cell Biology, Biochemistry, Genetics, Microbiology",
+      "Year 2: Molecular Biology, Immunology, Plant Biotech, Biostatistics",
+      "Year 3: Recombinant DNA Technology, Bioinformatics, Industrial Biotech, Project"
+    ],
+    "faqs": [
+      { "q": "Is B.Sc Biotechnology a good career?", "a": "Yes, with M.Sc or research qualifications, Biotech offers excellent opportunities in pharma, research, and biotech startups." }
+    ]
+  },
+  {
+    "id": "bsc-forestry",
+    "name": "B.Sc Forestry",
+    "fullForm": "Bachelor of Science in Forestry",
+    "category": "Agriculture",
+    "icon": "fa-solid fa-tree",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB or Agriculture, minimum 50%; ICAR / State entrance",
+    "admissionProcess": "ICAR AIEEA / State Forestry Entrance / Merit",
+    "avgFees": "₹10,000 – ₹1,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": ["Silviculture", "Forest Management", "Wildlife Management", "Agroforestry", "Forest Products"],
+    "skills": ["Forest Surveying", "Wildlife Conservation", "GIS & Remote Sensing", "Forest Policy"],
+    "description": "B.Sc Forestry is a four-year program covering forest ecology, silviculture, wildlife management, and forest policy. Graduates work in forest departments and conservation organizations.",
+    "highlights": [
+      "Gateway to Indian Forest Service (IFS) via UPSC",
+      "Range Forest Officer (RFO) eligibility",
+      "Growing conservation and eco-tourism opportunities",
+      "ICAR-recognized degree"
+    ],
+    "topColleges": [
+      { "name": "TNAU Forestry College", "location": "Mettupalayam, TN", "fees": "₹12,500/year" },
+      { "name": "Forest Research Institute (FRI)", "location": "Dehradun, UK", "fees": "₹20,000/year" },
+      { "name": "Kerala Agricultural University (Forestry)", "location": "Thrissur, KL", "fees": "₹15,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Forest Guard / Range Officer", "avgSalary": "₹3.5 – ₹8 LPA" },
+      { "role": "Wildlife Biologist", "avgSalary": "₹4 – ₹10 LPA" },
+      { "role": "Environmental Consultant", "avgSalary": "₹4 – ₹10 LPA" }
+    ],
+    "entranceExams": ["ICAR AIEEA", "State Forestry Entrance", "TNAU Entrance"],
+    "syllabus": [
+      "Year 1: Forest Botany, Ecology, Soil Science, Silviculture",
+      "Year 2: Forest Mensuration, Wildlife, Wood Technology",
+      "Year 3: Forest Policy, Agroforestry, Forest Economics",
+      "Year 4: Extension, Field Training, Internship, Project"
+    ],
+    "faqs": [
+      { "q": "Can B.Sc Forestry graduates appear for IFS?", "a": "Yes, B.Sc Forestry (or related subjects) qualifies for UPSC Indian Forest Service exam." }
+    ]
+  },
+  {
+    "id": "pgdm",
+    "name": "PGDM",
+    "fullForm": "Post Graduate Diploma in Management",
+    "category": "Management",
+    "icon": "fa-solid fa-chart-bar",
+    "duration": "2 Years",
+    "level": "Postgraduate Diploma",
+    "eligibility": "Bachelor's degree (any discipline) + Work experience (preferred), minimum 50%",
+    "admissionProcess": "CAT / XAT / GMAT / MAT score + GD/PI",
+    "avgFees": "₹5,00,000 – ₹20,00,000 (total)",
+    "avgSalary": "₹8 – ₹30 LPA",
+    "popular": true,
+    "specializations": ["Marketing", "Finance", "Operations", "HR", "Business Analytics", "Supply Chain Management", "International Business"],
+    "skills": ["Leadership", "Strategic Thinking", "Financial Analysis", "Marketing Analytics", "Team Management"],
+    "description": "PGDM is an industry-oriented postgraduate diploma equivalent to MBA, offered by autonomous B-schools approved by AICTE. It is more industry-focused and frequently updated compared to MBA.",
+    "highlights": [
+      "Equivalent to MBA for employment purposes",
+      "More industry-oriented curriculum",
+      "Offered by top B-schools like IIM Indore",
+      "Strong placement networks"
+    ],
+    "topColleges": [
+      { "name": "IIM Indore (PGDM)", "location": "Indore, MP", "fees": "₹20,00,000 (total)" },
+      { "name": "MDI Gurgaon", "location": "Gurgaon, HR", "fees": "₹22,00,000 (total)" },
+      { "name": "IMT Ghaziabad", "location": "Ghaziabad, UP", "fees": "₹16,00,000 (total)" },
+      { "name": "Great Lakes Institute of Management", "location": "Chennai, TN", "fees": "₹18,00,000 (total)" },
+      { "name": "IFMR GSB (Krea University)", "location": "Chennai, TN", "fees": "₹14,00,000 (total)" }
+    ],
+    "jobOpportunities": [
+      { "role": "Business Development Manager", "avgSalary": "₹10 – ₹25 LPA" },
+      { "role": "Marketing Manager", "avgSalary": "₹10 – ₹20 LPA" },
+      { "role": "Operations Manager", "avgSalary": "₹8 – ₹18 LPA" }
+    ],
+    "entranceExams": ["CAT", "XAT", "GMAT", "MAT", "CMAT"],
+    "syllabus": [
+      "Year 1: Organizational Behaviour, Financial Management, Marketing, Quantitative Methods, Economics, Operations",
+      "Year 2: Specialization electives, Summer internship report, Live projects, Leadership Development"
+    ],
+    "faqs": [
+      { "q": "Is PGDM better than MBA?", "a": "PGDM from autonomous schools is more industry-updated. Both are equivalent for jobs." }
+    ]
+  },
+  {
+    "id": "phd",
+    "name": "PhD",
+    "fullForm": "Doctor of Philosophy",
+    "category": "Research",
+    "icon": "fa-solid fa-microscope",
+    "duration": "3 – 6 Years",
+    "level": "Doctoral",
+    "eligibility": "Master's degree in relevant field with minimum 55% (50% for SC/ST)",
+    "admissionProcess": "UGC NET / CSIR NET / GATE / Institute entrance + Interview",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹6 – ₹20 LPA (post-PhD)",
+    "popular": false,
+    "specializations": ["Engineering & Technology", "Sciences", "Management", "Humanities & Social Sciences", "Law", "Medicine", "Agriculture"],
+    "skills": ["Research Methodology", "Academic Writing", "Data Analysis", "Grant Writing", "Teaching"],
+    "description": "PhD is the highest academic degree awarded upon completion of original research contributing to knowledge in a specific field. PhD holders pursue careers in academia, research institutions, and R&D departments.",
+    "highlights": [
+      "Highest academic qualification",
+      "UGC JRF/SRF fellowship ₹31,000-35,000/month available",
+      "Opportunities in IITs, IISc, CSIR labs",
+      "Gateway to professorship in universities",
+      "R&D roles in industry and government"
+    ],
+    "topColleges": [
+      { "name": "IISc Bangalore", "location": "Bangalore, KA", "fees": "₹25,000/year" },
+      { "name": "IIT Madras", "location": "Chennai, TN", "fees": "₹25,000/year" },
+      { "name": "IIT Bombay", "location": "Mumbai, MH", "fees": "₹25,000/year" },
+      { "name": "Anna University (PhD)", "location": "Chennai, TN", "fees": "₹15,000/year" },
+      { "name": "TIFR Mumbai", "location": "Mumbai, MH", "fees": "₹5,000/year" }
+    ],
+    "jobOpportunities": [
+      { "role": "Assistant Professor", "avgSalary": "₹8 – ₹18 LPA" },
+      { "role": "Research Scientist (ISRO/DRDO/CSIR)", "avgSalary": "₹10 – ₹20 LPA" },
+      { "role": "Senior R&D Engineer", "avgSalary": "₹12 – ₹30 LPA" },
+      { "role": "Data Scientist / ML Researcher", "avgSalary": "₹15 – ₹40 LPA" }
+    ],
+    "entranceExams": ["UGC NET / JRF", "CSIR NET", "GATE", "ICMR JRF", "Institute-specific exam"],
+    "syllabus": [
+      "Year 1: Coursework (Research Methods, Electives), Literature Review",
+      "Year 2: Research Proposal, Qualifying Exam, Experimental Work",
+      "Year 3-6: Research, Publications, Thesis Writing, Viva Voce"
+    ],
+    "faqs": [
+      { "q": "Is UGC NET mandatory for PhD?", "a": "UGC NET/JRF is required for PhD with scholarship in most universities. Without NET, direct institute entrance is possible." },
+      { "q": "Can I do PhD part-time?", "a": "Yes, many universities offer part-time PhD for working professionals." }
     ]
   }
 ]

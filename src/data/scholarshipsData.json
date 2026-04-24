@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "NSP Central Sector Scheme of Scholarships",
+    "provider": "Government of India",
+    "category": "Government",
+    "amount": "₹12,000 to ₹20,000 / year",
+    "deadline": "October 2024",
+    "eligibility": [
+      "Above 80th percentile in the relevant stream in Class 12",
+      "Family income less than ₹4.5 Lakhs per annum",
+      "Pursuing regular full-time degree course"
+    ],
+    "applyLink": "https://scholarships.gov.in",
+    "icon": "fa-building-columns",
+    "description": "A centrally sponsored scheme specifically targeted at providing financial assistance to meritorious students from low-income families to meet a part of their day-to-day expenses while pursuing higher studies."
+  },
+  {
+    "id": 2,
+    "name": "Reliance Foundation Undergraduate Scholarships",
+    "provider": "Reliance Foundation",
+    "category": "Private",
+    "amount": "Up to ₹2,00,000 over degree",
+    "deadline": "October 2024",
+    "eligibility": [
+      "Passed Class 12 with a minimum of 60% marks",
+      "Household income less than ₹15 Lakhs (preference to < ₹2.5 Lakhs)",
+      "Must pass a mandatory aptitude test"
+    ],
+    "applyLink": "https://scholarships.reliancefoundation.org",
+    "icon": "fa-hand-holding-heart",
+    "description": "One of India's most prestigious corporate scholarships, aiming to support 5,000 meritorious undergraduate students with funds to complete their college education without financial stress."
+  },
+  {
+    "id": 3,
+    "name": "HDFC Bank Parivartan’s ECSS Programme",
+    "provider": "HDFC Bank",
+    "category": "Private",
+    "amount": "Up to ₹75,000 / year",
+    "deadline": "September 2024",
+    "eligibility": [
+      "Minimum 55% marks in the previous qualifying exam",
+      "Family income less than ₹2.5 Lakhs",
+      "Facing personal/financial crisis preventing education continuation"
+    ],
+    "applyLink": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+    "icon": "fa-piggy-bank",
+    "description": "The Educational Crisis Scholarship Support (ECSS) program by HDFC Bank assists students across India who are unable to bear the cost of education due to personal/family crises."
+  },
+  {
+    "id": 4,
+    "name": "Tata Capital Pankh Scholarship",
+    "provider": "Tata Trusts",
+    "category": "Merit-Based",
+    "amount": "Up to ₹50,000 / year",
+    "deadline": "March 2024",
+    "eligibility": [
+      "Minimum 60% in previous exam",
+      "Must be enrolled in Undergrad, Diploma, or ITI",
+      "Annual household income below ₹2.5 Lakhs"
+    ],
+    "applyLink": "https://www.buddy4study.com/page/tata-capital-pankh-scholarship-programme",
+    "icon": "fa-seedling",
+    "description": "An initiative from Tata Capital Limited to primarily support the higher education of students belonging to economically weaker sections of society."
+  },
+  {
+    "id": 5,
+    "name": "AICTE Pragati Scholarship for Girls",
+    "provider": "AICTE",
+    "category": "Government",
+    "amount": "₹50,000 / year",
+    "deadline": "December 2024",
+    "eligibility": [
+      "Only for Girl students entering 1st yr of Diploma/Degree",
+      "Maximum two girl children per family",
+      "Family income less than ₹8 Lakhs per annum"
+    ],
+    "applyLink": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati",
+    "icon": "fa-venus",
+    "description": "Aiming to empower young women with technical education. A total of 5,000 scholarships are earmarked annually under this scheme."
+  },
+  {
+    "id": 6,
+    "name": "Kotak Kanya Scholarship",
+    "provider": "Kotak Education Foundation",
+    "category": "Merit-Based",
+    "amount": "Up to ₹1.5 Lakhs / year",
+    "deadline": "September 2024",
+    "eligibility": [
+      "Only for Girl Students securing admissions to 1st year UG programs",
+      "Secured > 85% in Class 12 board examinations",
+      "Family income must be below ₹3.2 Lakhs"
+    ],
+    "applyLink": "https://www.buddy4study.com/page/kotak-kanya-scholarship",
+    "icon": "fa-graduation-cap",
+    "description": "A collaborative initiative of Kotak Mahindra Group intended to support the higher education of meritorious girl students from underprivileged segments across India."
+  },
+  {
+    "id": 7,
+    "name": "PMSSS for J&K and Ladakh Students",
+    "provider": "AICTE",
+    "category": "Government",
+    "amount": "Up to ₹3,00,000 / year",
+    "deadline": "August 2024",
+    "eligibility": [
+      "Domicile of UTs of J&K and Ladakh",
+      "Passed 10+2 from J&K Board or CBSE affiliated schools in J&K",
+      "Family income less than ₹8 Lakhs per annum"
+    ],
+    "applyLink": "https://www.aicte-india.org/bureaus/jk",
+    "icon": "fa-mountain",
+    "description": "Prime Minister's Special Scholarship Scheme specifically designed to build capacities of the youth of J&K and Ladakh by funding their undergraduate studies outside the UT."
+  },
+  {
+    "id": 8,
+    "name": "ONGC Foundation Scholarship",
+    "provider": "ONGC Foundation",
+    "category": "Merit-Based",
+    "amount": "₹48,000 / year",
+    "deadline": "May 2026",
+    "eligibility": [
+      "1st year students of Engineering or MBBS",
+      "Minimum 60% marks in Class 12",
+      "Annual family income < ₹4.5L (SC/ST) or < ₹2L (Gen/OBC)"
+    ],
+    "applyLink": "https://www.ongcscholar.org/",
+    "icon": "fa-oil-well",
+    "description": "An exclusive scholarship from the Oil and Natural Gas Corporation providing financial support to meritorious students from marginalized sections of society."
+  },
+  {
+    "id": 9,
+    "name": "Keep India Smiling Foundational Scholarship",
+    "provider": "Colgate-Palmolive",
+    "category": "Private",
+    "amount": "Up to ₹30,000 / year",
+    "deadline": "Rolling Basis",
+    "eligibility": [
+      "Must have passed Class 12 board examination with minimum 60%",
+      "Enrolled in a recognized UG engineering program in India",
+      "Annual family income must be less than ₹5 Lakhs"
+    ],
+    "applyLink": "https://www.buddy4study.com/colgate-scholarship",
+    "icon": "fa-face-smile",
+    "description": "Colgate’s flagship initiative aiming to provide foundational support to individuals who are deserving and meritorious but lack resources to pursue their dreams."
+  },
+  {
+    "id": 10,
+    "name": "LIC Golden Jubilee Scholarship",
+    "provider": "Life Insurance Corporation",
+    "category": "Merit-Based",
+    "amount": "₹20,000 / year",
+    "deadline": "January 2024",
+    "eligibility": [
+      "Passed Class 12 exam with at least 60% marks",
+      "Family income not exceeding ₹2.5 Lakhs per annum",
+      "Pursuing higher studies globally/in India"
+    ],
+    "applyLink": "https://licindia.in/Bottom-Links/Golden-Jubilee-Foundation/Scholarship",
+    "icon": "fa-shield-heart",
+    "description": "Provided by LIC to support the education of students from economically weaker families and provide them with better opportunities for higher education."
+  },
+  {
+    "id": 11,
+    "name": "Swami Vivekananda Merit Cum Means",
+    "provider": "Govt of West Bengal",
+    "category": "Government",
+    "amount": "₹60,000 / year",
+    "deadline": "February 2025",
+    "eligibility": [
+      "Domicile of West Bengal studying in WB institutions",
+      "At least 60% marks in the last qualifying examination",
+      "Family income less than ₹2.5 Lakhs per annum"
+    ],
+    "applyLink": "https://svmcm.wbhed.gov.in/",
+    "icon": "fa-om",
+    "description": "A popular State-level scholarship in West Bengal aiming to assist meritorious students belonging to economically backward families to pursue higher studies."
+  },
+  {
+    "id": 12,
+    "name": "FFE Engineering Scholarship",
+    "provider": "Foundation For Excellence",
+    "category": "Private",
+    "amount": "₹40,000 / year",
+    "deadline": "December 2024",
+    "eligibility": [
+      "Students in the 1st year of BE/BTech/Integrated MTech",
+      "Must have secured a high rank in state/national entrance exams",
+      "Gross family income should be less than ₹3 Lakhs"
+    ],
+    "applyLink": "https://ffe.org/scholarships/",
+    "icon": "fa-hands-holding-child",
+    "description": "FFE primarily awards scholarships to exceptionally bright students with severe financial constraints, helping them complete their professional degrees."
+  },
+  {
+    "id": 13,
+    "name": "INSPIRE Scholarship for Higher Education (SHE)",
+    "provider": "Department of Science & Technology (DST)",
+    "category": "Government",
+    "amount": "₹80,000 / year",
+    "deadline": "November 2024",
+    "eligibility": [
+      "Top 1% of successful students in Class 12 standard board exams",
+      "Pursuing courses in Basic and Natural Sciences at BSc/BS/Int. MSc",
+      "Secured a rank in JEE (Main)/JEE (Advanced)/NEET"
+    ],
+    "applyLink": "https://online-inspire.gov.in/",
+    "icon": "fa-flask",
+    "description": "A highly prestigious initiative by the Government of India to attract young talent to the study of science at an early age."
+  },
+  {
+    "id": 14,
+    "name": "Santoor Women's Scholarship",
+    "provider": "Wipro Consumer Care & Wipro Cares",
+    "category": "Private",
+    "amount": "₹24,000 / year",
+    "deadline": "September 2024",
+    "eligibility": [
+      "Only for young women from economically disadvantaged backgrounds",
+      "Must have passed Class 10 and 12 from a government school",
+      "Enrolled in a minimum 3-year undergraduate degree program"
+    ],
+    "applyLink": "https://www.santoorscholarships.com/",
+    "icon": "fa-person-dress",
+    "description": "A trusted corporate initiative aiming to support young women who wish to pursue higher education but lack the financial means."
+  },
+  {
+    "id": 15,
+    "name": "IET India Scholarship Award",
+    "provider": "Institution of Engineering and Technology",
+    "category": "Merit-Based",
+    "amount": "Up to ₹3,00,000 (Grand Prize)",
+    "deadline": "June 2024",
+    "eligibility": [
+      "Open to students of 1st to 4th year full-time B.Tech/B.E. programs",
+      "Must clear multiple competitive rounds (Online test, Regional, National)",
+      "Open to all AICTE/UGC approved institutes in India"
+    ],
+    "applyLink": "https://india.theiet.org/scholarships/",
+    "icon": "fa-microchip",
+    "description": "India's most prestigious competitive engineering scholarship, identifying and rewarding the brightest engineering minds in India."
+  },
+  {
+    "id": 16,
+    "name": "Aditya Birla Capital Scholarship",
+    "provider": "Aditya Birla Capital Foundation",
+    "category": "Private",
+    "amount": "Up to ₹60,000 / year",
+    "deadline": "October 2024",
+    "eligibility": [
+      "Must be pursuing an undergraduate professional course (Engineering, Law, etc.)",
+      "Scored at least 60% in Class 12",
+      "Annual family income must be under ₹6 Lakhs"
+    ],
+    "applyLink": "https://www.buddy4study.com/page/aditya-birla-capital-scholarship",
+    "icon": "fa-coins",
+    "description": "A CSR initiative by Aditya Birla Capital aiming to provide financial assistance to students to ensure continuity of their education."
+  },
+  {
+    "id": 17,
+    "name": "Vidyadhan Scholarship Program",
+    "provider": "Shibulal Family Philanthropic Initiatives",
+    "category": "Private",
+    "amount": "₹10,000 to ₹60,000 / year",
+    "deadline": "Varies by State (June - August)",
+    "eligibility": [
+      "Students whose family income is less than ₹2 Lakhs per year",
+      "Requires a strong academic record in Class 10/12",
+      "Includes comprehensive mentorship programs"
+    ],
+    "applyLink": "https://www.vidyadhan.org/apply",
+    "icon": "fa-book-open-reader",
+    "description": "Providing college scholarships and intensive life skills training to meritorious students from economically challenged families."
+  },
+  {
+    "id": 18,
+    "name": "Samsung Star Scholar Program",
+    "provider": "Samsung India",
+    "category": "Merit-Based",
+    "amount": "Up to ₹2,00,000 / year",
+    "deadline": "December 2024",
+    "eligibility": [
+      "Open exclusively to previous Jawahar Navodaya Vidyalaya (JNV) students",
+      "Must have qualified JEE Advanced and be admitted to an IIT or NIT",
+      "Financial assistance covers tuition, hostel, and mess fees"
+    ],
+    "applyLink": "https://www.samsung.com/in/microsite/sapne-hue-bade/star-scholar/",
+    "icon": "fa-mobile-screen",
+    "description": "A highly trusted scholarship program helping former Jawahar Navodaya Vidyalaya (JNV) students fund their education at premier engineering institutes."
+  },
+  {
+    "id": 19,
+    "name": "G.P. Birla Educational Scholarship",
+    "provider": "G.P. Birla Educational Foundation",
+    "category": "Merit-Based",
+    "amount": "₹50,000 / year",
+    "deadline": "July 2024",
+    "eligibility": [
+      "Must have passed Class 12 with 80% marks from State Board or 85% from Central Board",
+      "Family income should be less than ₹3 Lakhs per year",
+      "Pursuing Undergrad in Arts, Science, Commerce, Engineering, or Medicine"
+    ],
+    "applyLink": "http://www.gpbirlaedufoundation.com/",
+    "icon": "fa-building",
+    "description": "Established to carry forward the legacy of Sri G.P. Birla, promoting education by granting financial aid to highly meritorious students."
+  },
+  {
+    "id": 20,
+    "name": "L'Oréal India For Young Women In Science",
+    "provider": "L'Oréal India",
+    "category": "Private",
+    "amount": "₹2,50,000 across course",
+    "deadline": "October 2024",
+    "eligibility": [
+      "Young women who have passed Class 12 in Science stream with 85% marks",
+      "Must be seeking admission to an undergraduate program in purely Science fields",
+      "Annual family income less than ₹6 Lakhs"
+    ],
+    "applyLink": "https://www.loreal.com/en/india/articles/commitments/fwis-page/",
+    "icon": "fa-microscope",
+    "description": "Empowering young women to pursue a career in science by providing comprehensive financial aid for undergraduate studies."
+  }
+]

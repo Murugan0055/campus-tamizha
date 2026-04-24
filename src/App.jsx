@@ -8,6 +8,8 @@ import Courses from "./Components/Courses";
 import CourseDetails from "./Components/CourseDetails";
 import CourseCompare from "./Components/CourseCompare";
 import Colleges from "./Components/Colleges";
+import Scholarships from "./Components/Scholarships";
+import Exams from "./Components/Exams";
 import NavHeader from "./Components/NavHeader";
 import Footer from "./Components/Footer";
 
@@ -74,6 +76,8 @@ function App() {
             <Route path="/courses" element={<Courses />} />
             <Route path="/courses/:courseId" element={<CourseDetails />} />
             <Route path="/compare" element={<CourseCompare />} />
+            <Route path="/scholarships" element={<Scholarships />} />
+            <Route path="/exams" element={<Exams />} />
           </Routes>
 
 

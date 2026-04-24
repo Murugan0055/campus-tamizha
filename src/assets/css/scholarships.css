@@ -1,0 +1,359 @@
+/* ═══════════════════════════════════════════════
+   Scholarships Page - Premium UI Styling
+   ═══════════════════════════════════════════════ */
+
+.schol__page {
+  background: var(--bodyBg);
+  min-height: 100vh;
+  padding-bottom: 80px;
+  font-family: var(--bodyFont);
+}
+
+/* ── Hero Section ── */
+.schol__hero {
+  position: relative;
+  padding: 140px 20px 80px;
+  background: linear-gradient(135deg, rgba(95, 45, 237, 0.08), rgba(242, 39, 126, 0.05));
+  border-bottom: 1px solid rgba(95, 45, 237, 0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.schol__hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(95, 45, 237, 0.08) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.schol__hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.schol__hero__badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: var(--whiteColor);
+  color: var(--primaryColor);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  box-shadow: 0 4px 20px rgba(95, 45, 237, 0.15);
+  margin-bottom: 24px;
+  border: 1px solid rgba(95, 45, 237, 0.2);
+}
+
+.schol__hero__title {
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--blackColor);
+  margin-bottom: 20px;
+  font-family: var(--headingFont);
+  line-height: 1.2;
+}
+
+.schol__hero__title span {
+  background: var(--primaryColor);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.schol__hero__desc {
+  font-size: 18px;
+  color: var(--contentColor);
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ── Filter Toolbar ── */
+.schol__toolbar {
+  max-width: 1200px;
+  margin: -35px auto 40px;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 10;
+}
+
+.schol__filter__btn {
+  padding: 10px 24px;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--contentColor);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--bodyFont);
+}
+
+.schol__filter__btn:hover {
+  color: var(--primaryColor);
+  background: var(--lightGrey10);
+}
+
+.schol__filter__btn.active {
+  background: var(--primaryColor);
+  color: var(--whiteColor);
+  box-shadow: 0 4px 16px rgba(95, 45, 237, 0.25);
+}
+
+/* ── Grid Assembly ── */
+.schol__grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 32px;
+  padding: 0 20px;
+}
+
+/* ── Card Design ── */
+.schol__card {
+  background: var(--whiteColor);
+  border-radius: 24px;
+  border: 1px solid var(--borderColor);
+  overflow: hidden;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.schol__card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(95, 45, 237, 0.15);
+  box-shadow: 0 20px 40px rgba(95, 45, 237, 0.08);
+}
+
+/* Card Ribbon */
+.schol__card__ribbon {
+  position: absolute;
+  top: 20px;
+  right: 0;
+  background: linear-gradient(90deg, var(--secondaryColor), var(--secondaryColor2));
+  color: white;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 20px 0 0 20px;
+  box-shadow: -4px 4px 12px rgba(242, 39, 126, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+}
+
+.schol__card__header {
+  background: rgba(95, 45, 237, 0.03);
+  padding: 30px 24px 20px;
+  border-bottom: 1px dashed var(--borderColor);
+  position: relative;
+}
+
+.schol__card__icon {
+  width: 60px;
+  height: 60px;
+  background: var(--whiteColor);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: var(--primaryColor);
+  box-shadow: 0 8px 24px rgba(95, 45, 237, 0.15);
+  margin-bottom: 20px;
+}
+
+.schol__card__provider {
+  font-size: 13px;
+  color: var(--primaryColor);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.schol__card__name {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--blackColor);
+  font-family: var(--headingFont);
+  line-height: 1.3;
+}
+
+.schol__card__body {
+  padding: 24px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.schol__card__desc {
+  font-size: 14px;
+  color: var(--contentColor);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+/* Eligibility Checklist */
+.schol__el__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--blackColor);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.schol__el__list {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.schol__el__list li {
+  font-size: 13px;
+  color: var(--contentColor);
+  line-height: 1.5;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.schol__el__list li i {
+  color: #10b981;
+  margin-right: 12px;
+  margin-top: 3px;
+  font-size: 14px;
+}
+
+/* Amounts and Buttons */
+.schol__card__footer {
+  border-top: 1px solid var(--borderColor);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fafafa;
+}
+
+.schol__amount {
+  display: flex;
+  flex-direction: column;
+}
+
+.schol__amount span {
+  font-size: 11px;
+  color: var(--contentColor);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.schol__amount strong {
+  font-size: 18px;
+  color: var(--blackColor);
+  font-family: var(--headingFont);
+}
+
+.schol__apply__btn {
+  padding: 10px 20px;
+  background: var(--primaryColor);
+  color: var(--whiteColor);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.schol__apply__btn:hover {
+  background: var(--secondaryColor);
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(242, 39, 126, 0.25);
+}
+
+/* Empty State */
+.schol__empty {
+  text-align: center;
+  padding: 60px 0;
+  grid-column: 1 / -1;
+}
+
+.schol__empty i {
+  font-size: 64px;
+  color: var(--lightGrey4);
+  margin-bottom: 20px;
+}
+
+.schol__empty h3 {
+  font-size: 24px;
+  color: var(--blackColor);
+  font-family: var(--headingFont);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .schol__hero {
+    padding: 120px 20px 60px;
+  }
+
+  .schol__hero__title {
+    font-size: 40px;
+  }
+
+  .schol__toolbar {
+    margin: -20px 20px 30px;
+    padding: 12px;
+    border-radius: 16px;
+  }
+
+  .schol__filter__btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .schol__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .schol__card__footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .schol__apply__btn {
+    justify-content: center;
+  }
+}

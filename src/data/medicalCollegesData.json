@@ -1,0 +1,3185 @@
+[
+  {
+    "id": 1000,
+    "name": "Madras Medical College (MMC)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 1,
+    "established": "1835",
+    "category": "Medical",
+    "website": "http://www.mmc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": 11,
+    "totalIntake": 250,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "650+"
+      },
+      "BDS": {
+        "NEETCutoff": "600+"
+      },
+      "B.Sc Nursing": {
+        "Cutoff": "90%"
+      }
+    },
+    "placements": {
+      "averagePackage": "10 LPA (Post PG)",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Apollo Hospitals",
+        "Fortis",
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Hospital Attachment",
+      "Library",
+      "Research Center",
+      "Hostels",
+      "Auditorium"
+    ],
+    "notes": "One of the oldest and foremost medical colleges in India."
+  },
+  {
+    "id": 1001,
+    "name": "Christian Medical College (CMC)",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 2,
+    "established": "1900",
+    "category": "Medical",
+    "website": "https://www.cmch-vellore.edu/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 3,
+    "totalIntake": 100,
+    "campus": "200 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "670+"
+      },
+      "B.Sc Nursing": {
+        "Cutoff": "95%"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "CMC Hospital",
+        "Christian Mission Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹52,830/year",
+      "hostelFees": "₹45,000/year"
+    },
+    "facilities": [
+      "Multispecialty Hospital",
+      "Global Research Setup",
+      "Libraries",
+      "WiFi Campus"
+    ],
+    "notes": "Top-tier private medical institution with immense clinical exposure."
+  },
+  {
+    "id": 1002,
+    "name": "Stanley Medical College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 3,
+    "established": "1938",
+    "category": "Medical",
+    "website": "http://www.stanleymedicalcollege.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 250,
+    "campus": "25 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "630+"
+      }
+    },
+    "placements": {
+      "averagePackage": "9 LPA (Post PG)",
+      "highestPackage": "22 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Govt Setup",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Surgical Center",
+      "Library",
+      "Hostels",
+      "Gym"
+    ],
+    "notes": "Highly esteemed state hospital with a heavy daily footfall."
+  },
+  {
+    "id": 1003,
+    "name": "Kilpauk Medical College (KMC)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 4,
+    "established": "1960",
+    "category": "Medical",
+    "website": "https://www.kmc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "20 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "620+"
+      }
+    },
+    "placements": {
+      "averagePackage": "9 LPA (Post PG)",
+      "highestPackage": "20 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Apollo Hospitals",
+        "Fortis",
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Government Hospital",
+      "Library",
+      "Hostels",
+      "Labs"
+    ],
+    "notes": "Known for psychiatry and mental health studies."
+  },
+  {
+    "id": 1004,
+    "name": "Coimbatore Medical College (CMCH)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 5,
+    "established": "1965",
+    "category": "Medical",
+    "website": "http://www.cmcvellore.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "18 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "610+"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA (Post PG)",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "Apollo",
+        "Fortis"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Attached Hospital",
+      "Library",
+      "Hostel",
+      "Research Lab"
+    ],
+    "notes": "One of the premier government medical colleges in the western region of Tamil Nadu."
+  },
+  {
+    "id": 1005,
+    "name": "Madurai Medical College (MMC Madurai)",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 6,
+    "established": "1954",
+    "category": "Medical",
+    "website": "http://www.mmc.tn.gov.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "22 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "615+"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA (Post PG)",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Govt Rajaji Hospital",
+      "Library",
+      "Hostels",
+      "Auditorium"
+    ],
+    "notes": "Associated with the famous Govt Rajaji Hospital – Southern TN's largest tertiary care center."
+  },
+  {
+    "id": 1006,
+    "name": "Tirunelveli Medical College (TNMC)",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 7,
+    "established": "1968",
+    "category": "Medical",
+    "website": "http://www.tirunelvelimedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "20 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "600+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA (Post PG)",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "Apollo Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "TVMC Hospital",
+      "Library",
+      "Hostels",
+      "Simulation Lab"
+    ],
+    "notes": "Key medical institution for South Tamil Nadu and bordering Kerala students."
+  },
+  {
+    "id": 1007,
+    "name": "Thanjavur Medical College (TMC)",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 8,
+    "established": "1959",
+    "category": "Medical",
+    "website": "http://www.thanjavurmedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "19 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "605+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA (Post PG)",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "JSS Hospital"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Attached Govt Hospital",
+      "Library",
+      "Hostels",
+      "ICU Lab"
+    ],
+    "notes": "Cauvery Delta region's premier medical institution."
+  },
+  {
+    "id": 1008,
+    "name": "Government Mohan Kumaramangalam Medical College",
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 9,
+    "established": "1966",
+    "category": "Medical",
+    "website": "http://www.gmkmc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 200,
+    "campus": "17 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "595+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7 LPA (Post PG)",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Govt Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Named after former Chief Minister Mohan Kumaramangalam; serves Salem and surrounding districts."
+  },
+  {
+    "id": 1009,
+    "name": "Government Medical College, Dharmapuri",
+    "district": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 10,
+    "established": "2012",
+    "category": "Medical",
+    "website": "http://www.gmcdharmapuri.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "570+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Attached Hospital",
+      "Hostel",
+      "Library"
+    ],
+    "notes": "Established to cater to the medical needs of the tribal and rural population of Dharmapuri."
+  },
+  {
+    "id": 1010,
+    "name": "Government Medical College, Villupuram",
+    "district": "Villupuram",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 11,
+    "established": "2013",
+    "category": "Medical",
+    "website": "http://www.gmcvillupuram.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "16 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "568+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital Attachment",
+      "Hostel",
+      "Library"
+    ],
+    "notes": "Serves the medically underserved residents of Villupuram district."
+  },
+  {
+    "id": 1011,
+    "name": "Government Medical College, Theni",
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 12,
+    "established": "2013",
+    "category": "Medical",
+    "website": "http://www.gmctheni.ac.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "14 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "565+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Attached Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Provides medical education and healthcare to the hill districts of western Tamil Nadu."
+  },
+  {
+    "id": 1012,
+    "name": "Government Omandurar Medical College, Chennai",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 13,
+    "established": "2014",
+    "category": "Medical",
+    "website": "http://www.omandurarmedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "12 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "580+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7 LPA (Post PG)",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Multi Specialty Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Located in Chennai; named after former Chief Minister C. N. Annadurai (Periarignar Anna)."
+  },
+  {
+    "id": 1013,
+    "name": "Government Medical College, Krishnagiri",
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 14,
+    "established": "2012",
+    "category": "Medical",
+    "website": "http://www.gmckrishnagiri.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "565+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Serves the border districts of Tamil Nadu and Karnataka."
+  },
+  {
+    "id": 1014,
+    "name": "Government Medical College, Pudukkottai",
+    "district": "Pudukkottai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 15,
+    "established": "2014",
+    "category": "Medical",
+    "website": "http://www.gmcpudukkottai.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "14 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "560+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Attached Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Established to bring medical education to the underserved Pudukkottai district."
+  },
+  {
+    "id": 1015,
+    "name": "Sri Ramachandra Institute of Higher Education",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Autonomous (Deemed University)",
+    "tneaCode": "N/A",
+    "rank": 16,
+    "established": "1985",
+    "category": "Medical",
+    "website": "https://www.sriramachandra.edu.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 6,
+    "totalIntake": 150,
+    "campus": "175 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "640+"
+      },
+      "BDS": {
+        "NEETCutoff": "590+"
+      },
+      "B.Sc Nursing": {
+        "Cutoff": "92%"
+      }
+    },
+    "placements": {
+      "averagePackage": "9 LPA",
+      "highestPackage": "22 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Apollo",
+        "SRMC Hospital",
+        "Fortis",
+        "Max Healthcare"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹21,25,000/year",
+      "hostelFees": "₹1,10,000/year"
+    },
+    "facilities": [
+      "1600-bed Hospital",
+      "Simulation Lab",
+      "Research Center",
+      "Hostels",
+      "Cafeteria"
+    ],
+    "notes": "Among India's top private medical universities with world-class infrastructure."
+  },
+  {
+    "id": 1016,
+    "name": "PSG Institute of Medical Sciences & Research",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 17,
+    "established": "1986",
+    "category": "Medical",
+    "website": "https://www.psgimsr.ac.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "50 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "620+"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "PSG Hospital",
+        "Apollo",
+        "Fortis"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹12,50,000/year",
+      "hostelFees": "₹90,000/year"
+    },
+    "facilities": [
+      "800-bed Hospital",
+      "Library",
+      "Research Center",
+      "Hostels"
+    ],
+    "notes": "Part of the prestigious PSG group; known for its research-driven approach."
+  },
+  {
+    "id": 1017,
+    "name": "Chettinad Hospital and Research Institute",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Chettinad Academy of Research and Education",
+    "tneaCode": "N/A",
+    "rank": 18,
+    "established": "1999",
+    "category": "Medical",
+    "website": "https://www.chettinadhealthsciences.edu.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "100 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "610+"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA",
+      "highestPackage": "17 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Chettinad Hospital",
+        "Apollo",
+        "Vijaya Hospital"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹14,00,000/year",
+      "hostelFees": "₹1,00,000/year"
+    },
+    "facilities": [
+      "750-bed Hospital",
+      "Simulation Center",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Well-known private deemed university with extensive hospital attachment."
+  },
+  {
+    "id": 1018,
+    "name": "SRM Medical College Hospital and Research Centre",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "SRM Institute of Science and Technology",
+    "tneaCode": "N/A",
+    "rank": 19,
+    "established": "2001",
+    "category": "Medical",
+    "website": "https://www.srmist.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "250 Acres (Entire Campus)",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "615+"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "SRM Hospital",
+        "Fortis",
+        "Apollo"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹18,00,000/year",
+      "hostelFees": "₹1,20,000/year"
+    },
+    "facilities": [
+      "1500-bed Hospital",
+      "Simulation Lab",
+      "Library",
+      "Hostels",
+      "Sports Complex"
+    ],
+    "notes": "Part of the prestigious SRM group with world-class infrastructure."
+  },
+  {
+    "id": 1019,
+    "name": "Saveetha Medical College and Hospital",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Saveetha Institute of Medical and Technical Sciences",
+    "tneaCode": "N/A",
+    "rank": 20,
+    "established": "2009",
+    "category": "Medical",
+    "website": "https://www.saveethauniversity.edu.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "100 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "605+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Saveetha Hospital",
+        "Apollo",
+        "Fortis"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹15,00,000/year",
+      "hostelFees": "₹95,000/year"
+    },
+    "facilities": [
+      "900-bed Hospital",
+      "Simulation Lab",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Part of SIMATS Group; known for dentistry and medical research."
+  },
+  {
+    "id": 1020,
+    "name": "Meenakshi Medical College Hospital and Research Institute",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 21,
+    "established": "2006",
+    "category": "Medical",
+    "website": "https://www.meenakshimedicalcollege.tn.edu.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "60 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "570+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Meenakshi Hospital",
+        "Corporate Multi-Specialty Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹12,00,000/year",
+      "hostelFees": "₹85,000/year"
+    },
+    "facilities": [
+      "600-bed Hospital",
+      "Library",
+      "Hostel",
+      "Labs"
+    ],
+    "notes": "Mid-tier private college serving students from rural and semi-urban backgrounds."
+  },
+  {
+    "id": 1021,
+    "name": "Vinayaka Missions Kirupananda Variyar Medical College",
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Vinayaka Missions Research Foundation",
+    "tneaCode": "N/A",
+    "rank": 22,
+    "established": "2002",
+    "category": "Medical",
+    "website": "https://www.vmkvmch.edu.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "40 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "560+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "VMKVMCH Hospital",
+        "Government",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹11,00,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels",
+      "Research Center"
+    ],
+    "notes": "Part of Vinayaka Missions group in Salem; admissions through NEET and management quota."
+  },
+  {
+    "id": 1022,
+    "name": "Sree Balaji Medical College and Hospital",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Bharath Institute of Higher Education and Research",
+    "tneaCode": "N/A",
+    "rank": 23,
+    "established": "1997",
+    "category": "Medical",
+    "website": "https://www.sbmch.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "30 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "555+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "SBMCH Hospital",
+        "Apollo",
+        "Fortis"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,50,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "600-bed Hospital",
+      "Simulation Center",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Part of Bharath University; urban Chennai location with good hospital exposure."
+  },
+  {
+    "id": 1023,
+    "name": "Karpaga Vinayaga Institute of Medical Sciences and Research Centre",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 24,
+    "established": "2010",
+    "category": "Medical",
+    "website": "https://www.kvmedicalcollege.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "77 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "545+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "KIMS Hospital",
+        "Corporate Hospitals",
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹11,50,000/year",
+      "hostelFees": "₹85,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels",
+      "Labs"
+    ],
+    "notes": "Recent entrant with growing infrastructure near Chennai."
+  },
+  {
+    "id": 1024,
+    "name": "ACS Medical College and Hospital",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 25,
+    "established": "2004",
+    "category": "Medical",
+    "website": "https://www.acsmedicalcollege.com/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "25 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "540+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "ACS Hospital",
+        "Government",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,00,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "600-bed Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Centrally located in Chennai with affiliated government hospital."
+  },
+  {
+    "id": 1025,
+    "name": "Tagore Medical College and Hospital",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 26,
+    "established": "2003",
+    "category": "Medical",
+    "website": "https://www.tagoremedicalcollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "22 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "535+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Tagore Hospital",
+        "Apollo",
+        "Multi-Specialty Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,50,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Known for NRI and management quota MBBS admissions."
+  },
+  {
+    "id": 1026,
+    "name": "Sri Muthukumaran Medical College Hospital & Research Institute",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 27,
+    "established": "2005",
+    "category": "Medical",
+    "website": "https://www.smmchi.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "20 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "525+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Sri Muthukumaran Hospital",
+        "Private Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,00,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels",
+      "Labs"
+    ],
+    "notes": "An affordable private medical institution in North Chennai."
+  },
+  {
+    "id": 1027,
+    "name": "J.K.K. Nattraja Medical College",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 28,
+    "established": "2007",
+    "category": "Medical",
+    "website": "https://www.jkkn.ac.in/medical-college",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "45 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "520+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "JKKN Hospital",
+        "Government Hospitals",
+        "Private Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,50,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels",
+      "Simulation Lab"
+    ],
+    "notes": "Growing institution in Namakkal district serving rural students."
+  },
+  {
+    "id": 1028,
+    "name": "Dhanalakshmi Srinivasan Medical College",
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 29,
+    "established": "2010",
+    "category": "Medical",
+    "website": "https://www.dsmch.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "60 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "510+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "DSMCH Hospital",
+        "Government",
+        "Multi-Specialty Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,00,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Library",
+      "Hostels",
+      "Labs"
+    ],
+    "notes": "Serves the central region of Tamil Nadu; affordable fees."
+  },
+  {
+    "id": 1029,
+    "name": "Government Medical College, Nagapattinam",
+    "district": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 30,
+    "established": "2021",
+    "category": "Medical",
+    "website": "http://www.gmcnagapattinam.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "555+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Newly established govt medical college to address coastal district healthcare needs."
+  },
+  {
+    "id": 1030,
+    "name": "Annamalai University Faculty of Medicine",
+    "district": "Chidambaram",
+    "state": "Tamil Nadu",
+    "type": "Government University",
+    "affiliation": "Annamalai University",
+    "tneaCode": "N/A",
+    "rank": 31,
+    "established": "1931",
+    "category": "Medical",
+    "website": "https://www.annamalaiuniversity.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "920 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "590+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7 LPA (Post PG)",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Rajah Muthiah Hospital",
+        "Government",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹8,50,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Rajah Muthiah Medical College Hospital",
+      "Research Labs",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Part of the historic Annamalai University in Chidambaram; one of the oldest medical faculties in TN."
+  },
+  {
+    "id": 1031,
+    "name": "Mahatma Gandhi Medical College & Research Institute",
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "type": "Deemed University",
+    "affiliation": "Sri Balaji Vidyapeeth",
+    "tneaCode": "N/A",
+    "rank": 32,
+    "established": "1964",
+    "category": "Medical",
+    "website": "https://www.mgmcri.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 27,
+    "totalIntake": 150,
+    "campus": "130 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "625+"
+      }
+    },
+    "placements": {
+      "averagePackage": "8.5 LPA",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "MGMCRI Hospital",
+        "JIPMER",
+        "Apollo"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹13,00,000/year",
+      "hostelFees": "₹85,000/year"
+    },
+    "facilities": [
+      "750-bed Hospital",
+      "Simulation Lab",
+      "Research Center",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Puducherry-based deemed university bordering Tamil Nadu; accepted by TN students."
+  },
+  {
+    "id": 1032,
+    "name": "Velammal Medical College Hospital & Research Institute",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 33,
+    "established": "2012",
+    "category": "Medical",
+    "website": "https://www.velammal.edu.in/medical/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "95 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "530+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Velammal Hospital",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,50,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Labs",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Part of the Velammal Group; expanding rapidly in Madurai."
+  },
+  {
+    "id": 1033,
+    "name": "Trichy SRM Medical College Hospital & Research Centre",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 34,
+    "established": "2011",
+    "category": "Medical",
+    "website": "https://trichysrm.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "90 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "515+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "SRM Hospital",
+        "Government",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,50,000/year",
+      "hostelFees": "₹72,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "SRM group campus in Trichy; focusing on central TN student intake."
+  },
+  {
+    "id": 1034,
+    "name": "Rajah Muthiah Medical College",
+    "district": "Chidambaram",
+    "state": "Tamil Nadu",
+    "type": "Government University",
+    "affiliation": "Annamalai University",
+    "tneaCode": "N/A",
+    "rank": 35,
+    "established": "1987",
+    "category": "Medical",
+    "website": "https://www.annamalaiuniversity.ac.in/rmmc/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "Part of Annamalai",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "585+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7 LPA (Post PG)",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Rajah Muthiah Hospital",
+        "Apollo",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹50,000/year",
+      "managementQuota": "₹8,00,000/year",
+      "hostelFees": "₹38,000/year"
+    },
+    "facilities": [
+      "RMMCH Hospital",
+      "Library",
+      "Research Labs",
+      "Hostels"
+    ],
+    "notes": "Constituent college of Annamalai University."
+  },
+  {
+    "id": 1035,
+    "name": "Government Medical College, Erode",
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 36,
+    "established": "2019",
+    "category": "Medical",
+    "website": "http://www.gmcerode.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "16 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "565+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Recently established government institution serving the textile/industrial belt of Erode."
+  },
+  {
+    "id": 1036,
+    "name": "Government Medical College, Thoothukudi",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 37,
+    "established": "2015",
+    "category": "Medical",
+    "website": "http://www.gmcthoothukudi.ac.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "560+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Attached Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Serves the port-industrial district of Thoothukudi in Southern TN."
+  },
+  {
+    "id": 1037,
+    "name": "Government Medical College, Vellore",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 38,
+    "established": "2020",
+    "category": "Medical",
+    "website": "http://www.gmcvellore.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "14 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "558+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Government medical college in the historic Vellore district."
+  },
+  {
+    "id": 1038,
+    "name": "Government Medical College, Ramanathapuram",
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 39,
+    "established": "2018",
+    "category": "Medical",
+    "website": "http://www.gmcramanathapuram.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "555+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Attached Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Coastal southern district medical college improving healthcare access."
+  },
+  {
+    "id": 1039,
+    "name": "Government Medical College, Sivaganga",
+    "district": "Sivaganga",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 40,
+    "established": "2019",
+    "category": "Medical",
+    "website": "http://www.gmcsivaganga.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "14 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "552+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Serves Sivaganga's rural population in the central-southern region."
+  },
+  {
+    "id": 1040,
+    "name": "Shri Sathya Sai Medical College & Research Institute",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Sri Balaji Vidyapeeth",
+    "tneaCode": "N/A",
+    "rank": 41,
+    "established": "2008",
+    "category": "Medical",
+    "website": "https://www.sssmcri.ac.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "45 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "520+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Sathya Sai Hospital",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,00,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Research Center",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Situated near Chennai; part of Sri Balaji Vidyapeeth Pondicherry group."
+  },
+  {
+    "id": 1041,
+    "name": "Indira Gandhi Medical College & Research Institute",
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "type": "Government",
+    "affiliation": "Puducherry Government",
+    "tneaCode": "N/A",
+    "rank": 42,
+    "established": "1964",
+    "category": "Medical",
+    "website": "https://www.igmcri.edu.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "20 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "575+"
+      }
+    },
+    "placements": {
+      "averagePackage": "7 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Puducherry Govt Hospitals",
+        "Corporate"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Attached Teaching Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Puducherry government college often chosen by TN students through centralized quota."
+  },
+  {
+    "id": 1042,
+    "name": "Vels Medical College & Hospital",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Vels Institute of Science Technology & Advanced Studies",
+    "tneaCode": "N/A",
+    "rank": 43,
+    "established": "2015",
+    "category": "Medical",
+    "website": "https://www.vels.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "60 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "512+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Vels Hospital",
+        "Corporate Multi-Specialty"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,50,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Affiliated with VISTAS group; new and growing medical institution in Chennai."
+  },
+  {
+    "id": 1043,
+    "name": "Sri Venkateshwaraa Medical College Hospital & Research Centre",
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 44,
+    "established": "2010",
+    "category": "Medical",
+    "website": "https://www.svmcri.edu.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "50 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "518+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "SVMCRI Hospital",
+        "Pondicherry Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,00,000/year",
+      "hostelFees": "₹78,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels",
+      "Labs"
+    ],
+    "notes": "Border-region college on the Tamil Nadu–Puducherry border attracting students from both states."
+  },
+  {
+    "id": 1044,
+    "name": "Sri Lakshmi Narayana Institute of Medical Sciences",
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "type": "Deemed University",
+    "affiliation": "Bharath Institute of Higher Education and Research",
+    "tneaCode": "N/A",
+    "rank": 45,
+    "established": "2008",
+    "category": "Medical",
+    "website": "https://www.slims.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "35 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "510+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "SLIMS Hospital",
+        "Private Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,00,000/year",
+      "hostelFees": "₹72,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Puducherry-based college within commuting range of TN students."
+  },
+  {
+    "id": 1045,
+    "name": "Melmaruvathur Adiparasakthi Institute of Medical Sciences",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 46,
+    "established": "2007",
+    "category": "Medical",
+    "website": "https://www.aims.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 150,
+    "campus": "120 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "522+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "86%",
+      "topRecruiters": [
+        "AIMS Hospital",
+        "Corporate TN Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹10,50,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "500-bed Hospital",
+      "Library",
+      "Hostels",
+      "Nature Campus"
+    ],
+    "notes": "Affiliated with the Adiparasakthi Charitable Trust; uniquely set in a forested campus."
+  },
+  {
+    "id": 1046,
+    "name": "Tamilnadu Government Multi Super Specialty Hospital, Chennai",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 47,
+    "established": "2014",
+    "category": "Medical",
+    "website": "http://www.omandurarmedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "10 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "578+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Multi-Super Specialty Hospital",
+      "Library",
+      "Research Wing"
+    ],
+    "notes": "High-end super specialty government hospital for PG training in Chennai."
+  },
+  {
+    "id": 1047,
+    "name": "Tirunelveli Medical College – New Wing",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 48,
+    "established": "2018",
+    "category": "Medical",
+    "website": "http://www.tirunelvelimedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "22 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "555+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA (Post PG)",
+      "highestPackage": "13 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Expanded TVMC Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Extended campus of Tirunelveli Medical College with added student intake capacity."
+  },
+  {
+    "id": 1048,
+    "name": "Government Medical College, Virudhunagar",
+    "district": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 49,
+    "established": "2019",
+    "category": "Medical",
+    "website": "http://www.gmcvirudhunagar.ac.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "14 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "550+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Serves the industrially active Virudhunagar district."
+  },
+  {
+    "id": 1049,
+    "name": "Government Medical College, Tiruppur",
+    "district": "Tiruppur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 50,
+    "established": "2020",
+    "category": "Medical",
+    "website": "http://www.gmctiruppur.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "552+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "New government college catering to the textile hub of Tiruppur."
+  },
+  {
+    "id": 1050,
+    "name": "Government Medical College, Dindigul",
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 51,
+    "established": "2021",
+    "category": "Medical",
+    "website": "http://www.gmcdindigul.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "13 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "548+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Newly operational GMC for the Dindigul region."
+  },
+  {
+    "id": 1051,
+    "name": "Government Medical College, Namakkal",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 52,
+    "established": "2021",
+    "category": "Medical",
+    "website": "http://www.gmcnamakkal.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "13 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "547+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Serves Namakkal district's growing population."
+  },
+  {
+    "id": 1052,
+    "name": "AV Padmavathibai Medical College (Tirunelveli Medical Faculty)",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 53,
+    "established": "2014",
+    "category": "Medical",
+    "website": "https://www.avpmedicalcollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "60 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "508+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "9.5 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "DSP Hospitals",
+        "Private Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,00,000/year",
+      "hostelFees": "₹68,000/year"
+    },
+    "facilities": [
+      "300-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Affordable institution in Southern TN serving rural aspirants."
+  },
+  {
+    "id": 1053,
+    "name": "Thoothukudi Government Medical College",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 54,
+    "established": "2016",
+    "category": "Medical",
+    "website": "http://www.gmcthoothukudi.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "14 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "553+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Coastal TN government college benefitting port city students."
+  },
+  {
+    "id": 1054,
+    "name": "Arunachala Medical College & Research Institute",
+    "district": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 55,
+    "established": "2013",
+    "category": "Medical",
+    "website": "https://www.amcri.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "70 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "505+"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "AMCRI Hospital",
+        "Private Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹8,50,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "350-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Affordable and accessible private MBBS institution near the Tiruvannamalai temple town."
+  },
+  {
+    "id": 1055,
+    "name": "Sri Manakula Vinayagar Medical College & Hospital",
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "type": "Private",
+    "affiliation": "Pondicherry University",
+    "tneaCode": "N/A",
+    "rank": 56,
+    "established": "2000",
+    "category": "Medical",
+    "website": "https://www.smvmch.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "35 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "515+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "SMVMCH Hospital",
+        "Puducherry Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,50,000/year",
+      "hostelFees": "₹72,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Library",
+      "Hostels",
+      "Labs"
+    ],
+    "notes": "Puducherry-based college serving TN and Andhra Pradesh border students."
+  },
+  {
+    "id": 1056,
+    "name": "Aarupadai Veedu Medical College & Hospital",
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "type": "Deemed University",
+    "affiliation": "Vinayaka Missions Research Foundation",
+    "tneaCode": "N/A",
+    "rank": 57,
+    "established": "2000",
+    "category": "Medical",
+    "website": "https://vmrf.edu.in/avmc/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "30 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "512+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "84%",
+      "topRecruiters": [
+        "AVMC Hospital",
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,00,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "300-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Part of Vinayaka Missions group; located in Puducherry near TN border."
+  },
+  {
+    "id": 1057,
+    "name": "Government Medical College, Ariyalur",
+    "district": "Ariyalur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 58,
+    "established": "2022",
+    "category": "Medical",
+    "website": "http://www.gmcariyalur.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "12 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "544+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA (Post PG)",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Newly established GMC serving the limestone belt and rural regions of Ariyalur."
+  },
+  {
+    "id": 1058,
+    "name": "Government Medical College, Perambalur",
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 59,
+    "established": "2022",
+    "category": "Medical",
+    "website": "http://www.gmcperambalur.ac.in/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "12 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "542+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA (Post PG)",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "New GMC expanding healthcare coverage in central TN."
+  },
+  {
+    "id": 1059,
+    "name": "Government Medical College, Kallakurichi",
+    "district": "Kallakurichi",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 60,
+    "established": "2022",
+    "category": "Medical",
+    "website": "http://www.gmckallakurichi.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "13 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "543+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA (Post PG)",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Newly formed district's first government medical college."
+  },
+  {
+    "id": 1060,
+    "name": "Government Medical College, Tirupattur",
+    "district": "Tirupattur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 61,
+    "established": "2022",
+    "category": "Medical",
+    "website": "http://www.gmctirupattur.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "12 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "541+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA (Post PG)",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Newly created district GMC serving the border region with Karnataka."
+  },
+  {
+    "id": 1061,
+    "name": "Government Medical College, Ranipet",
+    "district": "Ranipet",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 62,
+    "established": "2022",
+    "category": "Medical",
+    "website": "http://www.gmcranipet.ac.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "13 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "542+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA (Post PG)",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Serves the industrial leather district of Ranipet."
+  },
+  {
+    "id": 1062,
+    "name": "Government Medical College, Chengalpattu",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 63,
+    "established": "2020",
+    "category": "Medical",
+    "website": "http://www.gmcchengalpattu.ac.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "15 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "560+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Government college serving the rapidly developing Chengalpattu district near Chennai."
+  },
+  {
+    "id": 1063,
+    "name": "Vinayaka Missions Medical College, Karaikal",
+    "district": "Karaikal",
+    "state": "Puducherry",
+    "type": "Deemed University",
+    "affiliation": "Vinayaka Missions Research Foundation",
+    "tneaCode": "N/A",
+    "rank": 64,
+    "established": "2004",
+    "category": "Medical",
+    "website": "https://vmrf.edu.in/vmmc/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "28 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "510+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "83%",
+      "topRecruiters": [
+        "VMMC Hospital",
+        "Private Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,50,000/year",
+      "hostelFees": "₹72,000/year"
+    },
+    "facilities": [
+      "350-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Located in Karaikal enclave, part of Puducherry; many TN students apply here."
+  },
+  {
+    "id": 1064,
+    "name": "Sri Balaji Medical College & Hospital",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 65,
+    "established": "2008",
+    "category": "Medical",
+    "website": "https://www.sbmch.org/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "25 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "507+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Sri Balaji Hospital",
+        "Private Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹8,50,000/year",
+      "hostelFees": "₹68,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Affordable Chennai-based private institution for MBBS graduates."
+  },
+  {
+    "id": 1065,
+    "name": "Periyar Maniammai Institute of Science & Technology – Medical",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Periyar Maniammai Institute",
+    "tneaCode": "N/A",
+    "rank": 66,
+    "established": "2012",
+    "category": "Medical",
+    "website": "https://www.pmu.edu/",
+    "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "200 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "505+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "9.5 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Periyar Hospital",
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,00,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "400-bed Hospital",
+      "Labs",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Located in the rice belt of Thanjavur; part of the Periyar university ecosystem."
+  },
+  {
+    "id": 1066,
+    "name": "Sree Mookambika Institute of Medical Sciences",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 67,
+    "established": "2010",
+    "category": "Medical",
+    "website": "https://www.smims.edu.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "55 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "503+"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "8.5 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "SMIMS Hospital",
+        "Private Clinics"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹8,00,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "300-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Budget-friendly private option in Coimbatore for MBBS aspirants."
+  },
+  {
+    "id": 1067,
+    "name": "Sridevkumari Medical College",
+    "district": "Tiruppur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 68,
+    "established": "2015",
+    "category": "Medical",
+    "website": "https://www.sdkmedicalcollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "50 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "500+"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "SDK Hospital",
+        "Private Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹8,00,000/year",
+      "hostelFees": "₹62,000/year"
+    },
+    "facilities": [
+      "300-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Growing private institution in Tiruppur textile district."
+  },
+  {
+    "id": 1068,
+    "name": "Karpagam Faculty of Medical Sciences & Research",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Deemed University",
+    "affiliation": "Karpagam Academy of Higher Education",
+    "tneaCode": "N/A",
+    "rank": 69,
+    "established": "2011",
+    "category": "Medical",
+    "website": "https://kahedu.edu.in/kfmsr/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "120 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "503+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Karpagam Hospital",
+        "PSG Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹9,00,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "350-bed Hospital",
+      "Research Lab",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Part of the Karpagam group in Coimbatore; affordable management quota MBBS."
+  },
+  {
+    "id": 1069,
+    "name": "RVS Medical College and Hospital",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 70,
+    "established": "2012",
+    "category": "Medical",
+    "website": "https://www.rvsmedicalcollege.in/",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "45 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "500+"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "8.5 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "RVS Hospital",
+        "Corporate Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹8,50,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "350-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "RVS group institution in Coimbatore; affordable with decent clinical exposure."
+  },
+  {
+    "id": 1070,
+    "name": "Cumbum Medical College",
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 71,
+    "established": "2016",
+    "category": "Medical",
+    "website": "https://www.cumbummedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "65 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "500+"
+      }
+    },
+    "placements": {
+      "averagePackage": "4 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Cumbum Hospital",
+        "Private Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹8,00,000/year",
+      "hostelFees": "₹60,000/year"
+    },
+    "facilities": [
+      "250-bed Hospital",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Serves the grape-growing hill town of Cumbum in Theni district."
+  },
+  {
+    "id": 1071,
+    "name": "Tirunelveli Medical College Unit II",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 72,
+    "established": "2023",
+    "category": "Medical",
+    "website": "http://www.tirunelvelimedicalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "18 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "545+"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA (Post PG)",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "TVMC Hospital Unit II",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Second unit of TVMC further expanding intake for South Tamil Nadu students."
+  },
+  {
+    "id": 1072,
+    "name": "Government Medical College, Mayiladuthurai",
+    "district": "Mayiladuthurai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. M.G.R. Medical University",
+    "tneaCode": "N/A",
+    "rank": 73,
+    "established": "2023",
+    "category": "Medical",
+    "website": "http://www.gmcmayiladuthurai.ac.in/",
+    "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "13 Acres",
+    "fields": {
+      "MBBS": {
+        "NEETCutoff": "540+"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA (Post PG)",
+      "highestPackage": "11 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Government Hospitals"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹13,610/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "District Hospital",
+      "Library",
+      "Hostel"
+    ],
+    "notes": "Latest government medical college for the newly formed Mayiladuthurai district on TN's Cauvery coast."
+  }
+]

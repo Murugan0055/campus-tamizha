@@ -22,8 +22,8 @@ const NavHeader = () => {
     { name: 'Home', path: '/' },
     { name: 'Courses', path: '/courses' },
     { name: 'Colleges', path: '/colleges' },
-    { name: 'Entrance Exams', path: '/#faq' },
-    { name: 'Scholarship', path: '/#faq' },
+    { name: 'Entrance Exams', path: '/exams' },
+    { name: 'Scholarships', path: '/scholarships' },
   ];
 
   const isActive = (path) => {
@@ -31,9 +31,12 @@ const NavHeader = () => {
     return location.pathname === path;
   };
 
+  // Pages that should have a solid header background by default (no hero section)
+  const isSolidPage = location.pathname === '/apply';
+
   return (
     <>
-      <header className={`headerarea ${isScrolled ? 'sticky' : ''}`}>
+      <header className={`headerarea ${isScrolled || isSolidPage ? 'sticky' : ''}`}>
         {/* Desktop Menu */}
         <div className="container desktop__menu__wrapper">
           <div className="row align-items-center">

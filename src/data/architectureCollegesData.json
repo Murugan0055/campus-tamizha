@@ -1,0 +1,1016 @@
+[
+  {
+    "id": 6000,
+    "name": "School of Architecture and Planning (SAP), Anna University",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Anna University (Constituent)",
+    "tneaCode": "N/A",
+    "rank": 1,
+    "established": "1957",
+    "category": "Architecture",
+    "website": "https://www.annauniv.edu/sap/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 15,
+    "totalIntake": 120,
+    "campus": "Part of CEG",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based High Merit"
+      },
+      "B.Plan": {
+        "Cutoff": "Merit Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "6 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "L&T",
+        "TCS",
+        "Arch Firms",
+        "Urban Planners"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "CAD Labs",
+      "Library",
+      "Model Workshops"
+    ],
+    "notes": "Top architecture school in Tamil Nadu under Anna University. Constituent college of Anna University, Guindy Campus."
+  },
+  {
+    "id": 6001,
+    "name": "MEASI Academy of Architecture",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "1509",
+    "rank": 2,
+    "established": "1999",
+    "category": "Architecture",
+    "website": "https://www.measiarch.in/",
+    "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "12 Acres",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Score minimum 100"
+      },
+      "M.Arch": {
+        "Cutoff": "GATE/TANCET"
+      }
+    },
+    "placements": {
+      "averagePackage": "4 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Sobha Developers",
+        "C&R",
+        "International Consultancies"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹2,50,000/year",
+      "hostelFees": "₹90,000/year"
+    },
+    "facilities": [
+      "Exhibition Halls",
+      "Art Studios",
+      "Library",
+      "Workshops"
+    ],
+    "notes": "Central Chennai location. Minority institution focusing on Muslim minority and general quota architecture students."
+  },
+  {
+    "id": 6002,
+    "name": "NIT Tiruchirappalli - Department of Architecture",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government (Central)",
+    "affiliation": "Autonomous (NIT)",
+    "tneaCode": "N/A",
+    "rank": 3,
+    "established": "1964",
+    "category": "Architecture",
+    "website": "https://www.nitt.edu/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 21,
+    "totalIntake": 40,
+    "campus": "800 Acres",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "JEE Main + NATA"
+      },
+      "M.Arch": {
+        "Cutoff": "GATE"
+      }
+    },
+    "placements": {
+      "averagePackage": "8 LPA",
+      "highestPackage": "20 LPA",
+      "placementPercentage": "92%",
+      "topRecruiters": [
+        "L&T",
+        "Tata Projects",
+        "HCC",
+        "Urban Design Firms"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹62,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Digital Fabrication Lab",
+      "Library",
+      "Sports",
+      "Hostels"
+    ],
+    "notes": "Only NIT in Tamil Nadu offering Architecture. 4-year B.Arch program. Admission through JEE Main."
+  },
+  {
+    "id": 6003,
+    "name": "Saveetha College of Architecture and Design",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Saveetha Institute of Medical and Technical Sciences",
+    "tneaCode": "N/A",
+    "rank": 4,
+    "established": "2010",
+    "category": "Architecture",
+    "website": "https://www.saveetha.com/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Thandalam, Chennai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      },
+      "M.Arch": {
+        "Cutoff": "GATE/TANCET"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Design Studios",
+        "Real Estate Firms",
+        "Construction Companies"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹2,00,000/year",
+      "hostelFees": "₹1,00,000/year"
+    },
+    "facilities": [
+      "Architecture Studios",
+      "Computer Labs",
+      "Library",
+      "Hostel",
+      "Sports"
+    ],
+    "notes": "Part of Saveetha Deemed University. Located in Thandalam, Chennai."
+  },
+  {
+    "id": 6004,
+    "name": "Thiagarajar College of Engineering - Department of Architecture",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided/Autonomous)",
+    "affiliation": "Anna University",
+    "tneaCode": "5008",
+    "rank": 5,
+    "established": "1957",
+    "category": "Architecture",
+    "website": "https://www.tce.edu/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Tiruparankundram, Madurai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "198 to 195.5"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "87%",
+      "topRecruiters": [
+        "L&T",
+        "Arch Design Firms",
+        "Government PWD"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹83,400/year",
+      "managementQuota": "₹92,900/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "Workshops",
+      "Sports",
+      "Hostels"
+    ],
+    "notes": "One of the premier colleges in Madurai. Highest TNEA cutoff among B.Arch colleges."
+  },
+  {
+    "id": 6005,
+    "name": "PMIST (Periyar Maniammai Institute of Science and Technology) - Architecture",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 6,
+    "established": "1988",
+    "category": "Architecture",
+    "website": "https://www.pmu.edu/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 60,
+    "campus": "Vallam, Thanjavur",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      },
+      "M.Arch": {
+        "Cutoff": "GATE/TANCET"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Urban Planning Departments",
+        "Real Estate"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,50,000/year",
+      "hostelFees": "₹85,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "CAD Labs",
+      "Library",
+      "Research Centre"
+    ],
+    "notes": "Deemed university in Thanjavur offering B.Arch and M.Arch programs."
+  },
+  {
+    "id": 6006,
+    "name": "SRM Institute of Science and Technology - School of Architecture",
+    "district": "Kancheepuram",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "SRM Deemed University",
+    "tneaCode": "N/A",
+    "rank": 7,
+    "established": "1985",
+    "category": "Architecture",
+    "website": "https://www.srmist.edu.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Kattankulathur",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA/SAEEE Based"
+      },
+      "M.Arch": {
+        "Cutoff": "GATE"
+      }
+    },
+    "placements": {
+      "averagePackage": "5 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "89%",
+      "topRecruiters": [
+        "Larsen & Toubro",
+        "Shapoorji Pallonji",
+        "Design Firms"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹3,15,000/year",
+      "hostelFees": "₹1,20,000/year"
+    },
+    "facilities": [
+      "Architecture Studios",
+      "Digital Fabrication",
+      "Library",
+      "Sports",
+      "Hostels"
+    ],
+    "notes": "Part of SRM deemed university. Offers B.Arch, M.Arch, and Ph.D programs."
+  },
+  {
+    "id": 6007,
+    "name": "Sathyabama Institute of Science and Technology - Architecture",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Sathyabama Deemed University",
+    "tneaCode": "N/A",
+    "rank": 8,
+    "established": "1987",
+    "category": "Architecture",
+    "website": "https://www.sathyabama.ac.in/",
+    "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 60,
+    "campus": "Jeppiaar Nagar, Chennai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "4 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "83%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Real Estate",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹2,50,000/year",
+      "hostelFees": "₹1,00,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "CAD Labs",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Deemed university in Chennai offering B.Arch on the East Coast Road campus."
+  },
+  {
+    "id": 6008,
+    "name": "Rathinam School of Architecture",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "2716",
+    "rank": 9,
+    "established": "2008",
+    "category": "Architecture",
+    "website": "https://www.rathinam.in/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Coimbatore",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "4 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Design Studios",
+        "Construction Companies"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,30,000/year",
+      "managementQuota": "₹1,60,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "CAD Labs",
+      "Workshops"
+    ],
+    "notes": "Affiliated to Anna University. Approved by Council of Architecture, New Delhi."
+  },
+  {
+    "id": 6009,
+    "name": "Sasi Creative School of Architecture (CSA)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "2730",
+    "rank": 10,
+    "established": "2010",
+    "category": "Architecture",
+    "website": "https://scsa.ac.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Coimbatore",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "4 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Urban Design",
+        "Construction"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,30,000/year",
+      "managementQuota": "₹1,50,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "CAD Labs",
+      "Seminar Halls"
+    ],
+    "notes": "Ranked 23rd in India by Outlook India (2019). MOU with Birmingham City University, UK. Top 4 institute in Tamil Nadu."
+  },
+  {
+    "id": 6010,
+    "name": "RVS School of Architecture",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "2733",
+    "rank": 11,
+    "established": "2009",
+    "category": "Architecture",
+    "website": "https://www.rvs.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Coimbatore",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Design Firms",
+        "Construction Companies",
+        "PWD"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,20,000/year",
+      "managementQuota": "₹1,40,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Architecture Studios",
+      "Library",
+      "Workshops",
+      "Computer Labs"
+    ],
+    "notes": "Part of RVS Group of Institutions. Five-year B.Arch program."
+  },
+  {
+    "id": 6011,
+    "name": "Tamil Nadu School of Architecture (TNSA)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "2728",
+    "rank": 12,
+    "established": "2008",
+    "category": "Architecture",
+    "website": "https://www.tnsa.ac.in/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Karumathampatti, Coimbatore",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Government Depts",
+        "Real Estate"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,10,000/year",
+      "managementQuota": "₹1,30,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "Workshops",
+      "CAD Labs"
+    ],
+    "notes": "Approved by Council of Architecture, New Delhi. Affiliated to Anna University, Chennai."
+  },
+  {
+    "id": 6012,
+    "name": "SVS School of Architecture",
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "3519",
+    "rank": 13,
+    "established": "2010",
+    "category": "Architecture",
+    "website": "https://www.svs.ac.in/",
+    "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "Perundurai, Erode",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Urban Design",
+        "Construction"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,00,000/year",
+      "managementQuota": "₹2,50,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "CAD Labs",
+      "Model Making Workshops"
+    ],
+    "notes": "First self-financed college of Architecture in South India. Located in Perundurai, Erode."
+  },
+  {
+    "id": 6013,
+    "name": "Papni School of Architecture (PISA)",
+    "district": "Kancheepuram",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "1530",
+    "rank": 14,
+    "established": "2012",
+    "category": "Architecture",
+    "website": "https://papniarch.ac.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Sriperumbudhur, Kancheepuram",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "76%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Design Studios",
+        "Real Estate"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,00,000/year",
+      "managementQuota": "₹1,20,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "Workshops",
+      "Green Campus"
+    ],
+    "notes": "Standalone architecture-only college. Located on Chennai–Bangalore highway near Sriperumbudur. Green campus environment."
+  },
+  {
+    "id": 6014,
+    "name": "Rajalakshmi School of Architecture",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "1540",
+    "rank": 15,
+    "established": "2017",
+    "category": "Architecture",
+    "website": "https://www.rajalakshmi.org/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Thandalam, Chennai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Real Estate",
+        "Design Studios"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,30,000/year",
+      "managementQuota": "₹1,50,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "CAD Labs",
+      "Model Workshops"
+    ],
+    "notes": "Approved by Council of Architecture. Established in 2017."
+  },
+  {
+    "id": 6015,
+    "name": "Adhiyamaan College of Engineering - Department of Architecture",
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "2601",
+    "rank": 16,
+    "established": "1994",
+    "category": "Architecture",
+    "website": "https://www.adhiyamaan.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Hosur, Krishnagiri",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "181.25 to 155.25"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "77%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Government PWD",
+        "Real Estate"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹59,800/year",
+      "managementQuota": "₹64,800/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "Labs",
+      "Hostels"
+    ],
+    "notes": "Located in Hosur. TNEA cutoff range 181.25 to 155.25."
+  },
+  {
+    "id": 6016,
+    "name": "St. Peter's College of Engineering and Technology - Architecture",
+    "district": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "1127",
+    "rank": 17,
+    "established": "2000",
+    "category": "Architecture",
+    "website": "https://www.stpetersengg.ac.in/",
+    "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Avadi, Thiruvallur",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "166.5 to 131.25"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Construction Companies",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹90,800/year",
+      "managementQuota": "₹1,00,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "Labs",
+      "Hostels"
+    ],
+    "notes": "Part of St. Peter's Group. Located in Avadi, near Chennai."
+  },
+  {
+    "id": 6017,
+    "name": "Mohamed Sathak Engineering College - Architecture",
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "5907",
+    "rank": 18,
+    "established": "1994",
+    "category": "Architecture",
+    "website": "https://www.msec.ac.in/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Kilakarai, Ramanathapuram",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "187.5 to 88.25"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Real Estate",
+        "PWD"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹90,300/year",
+      "managementQuota": "₹1,00,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "Labs",
+      "Hostels"
+    ],
+    "notes": "Minority institution located in Kilakarai on the East Coast Road."
+  },
+  {
+    "id": 6018,
+    "name": "Coimbatore Institute of Engineering and Technology - Architecture",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "2704",
+    "rank": 19,
+    "established": "1993",
+    "category": "Architecture",
+    "website": "https://www.ciet.ac.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Narasipuram, Coimbatore",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "177 to 157.75"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "73%",
+      "topRecruiters": [
+        "Design Firms",
+        "Construction Companies",
+        "PWD"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹88,800/year",
+      "managementQuota": "₹95,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "Labs",
+      "Workshops"
+    ],
+    "notes": "Located at Vellimalaipattinam, Thondamuthur Via, Narasipuram, Coimbatore."
+  },
+  {
+    "id": 6019,
+    "name": "Arulmigu Meenakshi Amman College of Engineering - Architecture",
+    "district": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "4109",
+    "rank": 20,
+    "established": "2002",
+    "category": "Architecture",
+    "website": "https://www.amacet.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": null,
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Vadamavandal, Tiruvannamalai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Real Estate",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹80,000/year",
+      "managementQuota": "₹90,000/year",
+      "hostelFees": "₹60,000/year"
+    },
+    "facilities": [
+      "Design Studios",
+      "Library",
+      "Computer Labs",
+      "Hostels"
+    ],
+    "notes": "Located in Vadamavandal, Namandi Post, Tiruvannamalai District."
+  },
+  {
+    "id": 6020,
+    "name": "Meenakshi College of Engineering - Architecture",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "1509",
+    "rank": 21,
+    "established": "1994",
+    "category": "Architecture",
+    "website": "https://www.mce.edu.in/",
+    "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "K.K. Nagar, Chennai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "182.5 to 168"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "76%",
+      "topRecruiters": [
+        "Architecture Firms",
+        "Design Studios",
+        "Real Estate"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,00,600/year",
+      "managementQuota": "₹1,10,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "CAD Labs",
+      "Workshops"
+    ],
+    "notes": "Located at K.K. Nagar, Chennai. TNEA cutoff range 182.5 to 168."
+  },
+  {
+    "id": 6021,
+    "name": "Dr. MGR Engineering College - Architecture",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Anna University",
+    "tneaCode": "1104",
+    "rank": 22,
+    "established": "1992",
+    "category": "Architecture",
+    "website": "https://www.drmgrec.ac.in/",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "totalIntake": 40,
+    "campus": "Maduravoyal, Chennai",
+    "fields": {
+      "B.Arch": {
+        "Cutoff": "NATA Based"
+      }
+    },
+    "placements": {
+      "averagePackage": "3 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "Arch Firms",
+        "Real Estate",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹85,000/year",
+      "managementQuota": "₹95,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Studios",
+      "Library",
+      "Labs",
+      "Hostels"
+    ],
+    "notes": "Located on EVR Periyar Salai (NH4 Highway), Maduravoyal, Chennai."
+  }
+]

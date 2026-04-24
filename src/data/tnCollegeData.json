@@ -1,10 +1,11 @@
 [
   {
-    "id": 1,
+    "id": 100,
     "name": "College of Engineering, Guindy (CEG)",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Government",
-    "affiliation": "University",
+    "affiliation": "Anna University (Constituent)",
     "tneaCode": "1",
     "rank": 1,
     "established": "1794",
@@ -57,14 +58,41 @@
         "SC": 183,
         "ST": 168
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Transport",
+      "Library",
+      "Sports Complex",
+      "Gym",
+      "Girls Hostel"
+    ],
+    "notes": "Oldest engineering college in Asia (est. 1794). Anna University main campus."
   },
   {
-    "id": 2,
+    "id": 101,
     "name": "Madras Institute of Technology (MIT)",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Government",
-    "affiliation": "University",
+    "affiliation": "Anna University (Constituent)",
     "tneaCode": "2",
     "rank": 2,
     "established": "1949",
@@ -103,12 +131,38 @@
         "SC": 173,
         "ST": 158
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Girls Hostel",
+      "Cafeteria",
+      "Transport",
+      "Boys Hostel"
+    ],
+    "notes": "Anna University constituent college, Chrompet, Chennai."
   },
   {
-    "id": 3,
+    "id": 102,
     "name": "PSG College of Technology",
     "district": "Coimbatore",
+    "state": "Tamil Nadu",
     "type": "Private (Aided)",
     "affiliation": "Autonomous",
     "tneaCode": "114",
@@ -163,12 +217,40 @@
         "SC": 163,
         "ST": 148
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Auditorium",
+      "Girls Hostel",
+      "Gym",
+      "Boys Hostel",
+      "Cafeteria",
+      "WiFi Campus"
+    ],
+    "notes": "One of the most reputed autonomous aided colleges in TN under Anna University affiliation."
   },
   {
-    "id": 4,
+    "id": 103,
     "name": "Thiagarajar College of Engineering",
     "district": "Madurai",
+    "state": "Tamil Nadu",
     "type": "Private (Aided)",
     "affiliation": "Autonomous",
     "tneaCode": "240",
@@ -223,12 +305,41 @@
         "SC": 173,
         "ST": 158
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Medical Center",
+      "WiFi Campus",
+      "Gym",
+      "Girls Hostel",
+      "Transport",
+      "Cafeteria",
+      "Auditorium",
+      "Library"
+    ],
+    "notes": "Top autonomous aided college in Madurai; established by Thiagarajar Charity Trust."
   },
   {
-    "id": 5,
+    "id": 104,
     "name": "Government College of Technology",
     "district": "Coimbatore",
+    "state": "Tamil Nadu",
     "type": "Government",
     "affiliation": "Autonomous",
     "tneaCode": "115",
@@ -283,12 +394,41 @@
         "SC": 175,
         "ST": 160
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Medical Center",
+      "WiFi Campus",
+      "Gym",
+      "Library",
+      "Girls Hostel",
+      "Auditorium",
+      "Boys Hostel",
+      "Cafeteria"
+    ],
+    "notes": "One of the oldest government engineering colleges in TN; located in Coimbatore."
   },
   {
-    "id": 6,
+    "id": 105,
     "name": "Kongu Engineering College",
     "district": "Erode",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "157",
@@ -350,12 +490,41 @@
         "SC": 156,
         "ST": 141
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Medical Center",
+      "Cafeteria",
+      "WiFi Campus",
+      "Transport",
+      "Boys Hostel",
+      "Gym",
+      "Library",
+      "Sports Complex"
+    ],
+    "notes": "Located at Perundurai, Erode. Known for strong alumni network and industry connect."
   },
   {
-    "id": 7,
+    "id": 106,
     "name": "Coimbatore Institute of Technology",
     "district": "Coimbatore",
+    "state": "Tamil Nadu",
     "type": "Government (Aided)",
     "affiliation": "Autonomous",
     "tneaCode": "113",
@@ -403,12 +572,39 @@
         "SC": 172,
         "ST": 157
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Girls Hostel",
+      "Transport",
+      "Medical Center",
+      "Cafeteria",
+      "WiFi Campus",
+      "Boys Hostel"
+    ],
+    "notes": "Government aided autonomous institution under Anna University."
   },
   {
-    "id": 8,
+    "id": 107,
     "name": "Mepco Schlenk Engineering College",
     "district": "Sivakasi",
+    "state": "Tamil Nadu",
     "type": "Private (Aided)",
     "affiliation": "Autonomous",
     "tneaCode": "523",
@@ -463,12 +659,38 @@
         "SC": 166,
         "ST": 151
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Cafeteria",
+      "Girls Hostel",
+      "Transport",
+      "Medical Center",
+      "Sports Complex"
+    ],
+    "notes": "Located in Virudhunagar district. Named after its founders Mepco and Schlenk."
   },
   {
-    "id": 9,
+    "id": 108,
     "name": "Velammal Engineering College",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1218",
@@ -523,12 +745,40 @@
         "SC": 162,
         "ST": 147
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Auditorium",
+      "Cafeteria",
+      "Transport",
+      "Sports Complex",
+      "Medical Center",
+      "Gym"
+    ],
+    "notes": "Part of Velammal Group of Institutions. Located at Ambattur, Chennai."
   },
   {
-    "id": 10,
-    "name": "Sri Sivasubramaniya Nadar College of Engineering",
+    "id": 109,
+    "name": "Sri Sivasubramaniya Nadar College of Engineering (SSN)",
     "district": "Kalavakkam",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1399",
@@ -590,12 +840,40 @@
         "SC": 163,
         "ST": 148
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Girls Hostel",
+      "Boys Hostel",
+      "WiFi Campus",
+      "Auditorium",
+      "Medical Center",
+      "Sports Complex"
+    ],
+    "notes": "Founded by industrialist Shiv Nadar. One of the top private colleges in TN."
   },
   {
-    "id": 11,
-    "name": "Kumaraguru College of Technology",
+    "id": 110,
+    "name": "Kumaraguru College of Technology (KCT)",
     "district": "Coimbatore",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "154",
@@ -643,12 +921,38 @@
         "SC": 167,
         "ST": 152
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "45 LPA",
+      "placementPercentage": "95%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "Zoho",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Sports Complex",
+      "Auditorium",
+      "Transport",
+      "Gym",
+      "WiFi Campus"
+    ],
+    "notes": "Located in Chinnavedampatti, Coimbatore. Strong focus on entrepreneurship."
   },
   {
-    "id": 12,
-    "name": "Sri Venkateswara College of Engineering",
+    "id": 111,
+    "name": "Sri Venkateswara College of Engineering (SVCE)",
     "district": "Sriperumbudur",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1215",
@@ -689,12 +993,37 @@
         "SC": 165,
         "ST": 150
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Sports Complex",
+      "WiFi Campus",
+      "Girls Hostel",
+      "Medical Center",
+      "Gym"
+    ],
+    "notes": "Located near Sriperumbudur, Kancheepuram district."
   },
   {
-    "id": 13,
+    "id": 112,
     "name": "Rajalakshmi Engineering College",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1225",
@@ -749,12 +1078,40 @@
         "SC": 160,
         "ST": 145
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Library",
+      "Auditorium",
+      "Cafeteria",
+      "Gym",
+      "Sports Complex"
+    ],
+    "notes": "Located at Thandalam, Kancheepuram district. Part of Rajalakshmi Group."
   },
   {
-    "id": 14,
+    "id": 113,
     "name": "Saveetha Engineering College",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1401",
@@ -802,12 +1159,40 @@
         "SC": 158,
         "ST": 143
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Gym",
+      "Sports Complex",
+      "Auditorium",
+      "Cafeteria",
+      "Medical Center",
+      "Girls Hostel",
+      "Library",
+      "Boys Hostel"
+    ],
+    "notes": "Part of Saveetha Institutions, Thandalam, Chennai."
   },
   {
-    "id": 15,
+    "id": 114,
     "name": "SRM Valliammai Engineering College",
     "district": "Kattankulathur",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Affiliated",
     "tneaCode": "1226",
@@ -848,12 +1233,38 @@
         "SC": 155,
         "ST": 140
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Gym",
+      "Girls Hostel",
+      "Library",
+      "Sports Complex",
+      "Medical Center",
+      "Cafeteria"
+    ],
+    "notes": "Part of SRM Group. Located in Kattankulathur, Chengalpattu district."
   },
   {
-    "id": 16,
+    "id": 115,
     "name": "Sethu Institute of Technology",
     "district": "Virudhunagar",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "524",
@@ -901,12 +1312,39 @@
         "SC": 147,
         "ST": 132
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Sports Complex",
+      "Library",
+      "WiFi Campus",
+      "Transport",
+      "Gym",
+      "Girls Hostel",
+      "Cafeteria"
+    ],
+    "notes": "Located at Pulloor, Kariapatti, Virudhunagar district."
   },
   {
-    "id": 17,
-    "name": "Bannari Amman Institute of Technology",
+    "id": 116,
+    "name": "Bannari Amman Institute of Technology (BIT)",
     "district": "Erode",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "160",
@@ -954,12 +1392,39 @@
         "SC": 162,
         "ST": 147
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Girls Hostel",
+      "Medical Center",
+      "Gym",
+      "Transport",
+      "Auditorium",
+      "WiFi Campus",
+      "Library"
+    ],
+    "notes": "Located at Sathyamangalam, Erode. 200-acre lush green campus."
   },
   {
-    "id": 18,
-    "name": "Sri Krishna College of Engineering and Technology",
+    "id": 117,
+    "name": "Sri Krishna College of Engineering and Technology (SKCET)",
     "district": "Coimbatore",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "156",
@@ -1000,12 +1465,38 @@
         "SC": 160,
         "ST": 145
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Medical Center",
+      "Boys Hostel",
+      "Cafeteria",
+      "Gym",
+      "Girls Hostel",
+      "Sports Complex"
+    ],
+    "notes": "Part of Sri Krishna Institutions, Coimbatore."
   },
   {
-    "id": 19,
-    "name": "Alagappa Chettiar Government College of Engineering",
+    "id": 118,
+    "name": "Alagappa Chettiar Government College of Engineering and Technology (ACGCET)",
     "district": "Karaikudi",
+    "state": "Tamil Nadu",
     "type": "Government",
     "affiliation": "Autonomous",
     "tneaCode": "402",
@@ -1053,12 +1544,39 @@
         "SC": 161,
         "ST": 146
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Auditorium",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Medical Center",
+      "WiFi Campus",
+      "Gym",
+      "Transport"
+    ],
+    "notes": "Government engineering college in Sivagangai district; affiliated to Anna University."
   },
   {
-    "id": 20,
+    "id": 119,
     "name": "Government College of Engineering, Salem",
     "district": "Salem",
+    "state": "Tamil Nadu",
     "type": "Government",
     "affiliation": "Autonomous",
     "tneaCode": "301",
@@ -1113,12 +1631,37 @@
         "SC": 168,
         "ST": 153
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Gym",
+      "Cafeteria",
+      "WiFi Campus",
+      "Sports Complex",
+      "Auditorium"
+    ],
+    "notes": "Government autonomous college under Anna University in Salem district."
   },
   {
-    "id": 21,
+    "id": 120,
     "name": "Government College of Engineering, Tirunelveli",
     "district": "Tirunelveli",
+    "state": "Tamil Nadu",
     "type": "Government",
     "affiliation": "Autonomous",
     "tneaCode": "502",
@@ -1166,12 +1709,39 @@
         "SC": 162,
         "ST": 147
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Sports Complex",
+      "Cafeteria",
+      "Library",
+      "Boys Hostel",
+      "Gym",
+      "Girls Hostel",
+      "Medical Center"
+    ],
+    "notes": "Government autonomous college in Tirunelveli. Strong in core engineering branches."
   },
   {
-    "id": 22,
+    "id": 121,
     "name": "St. Joseph's College of Engineering",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1210",
@@ -1219,12 +1789,38 @@
         "SC": 158,
         "ST": 143
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Cafeteria",
+      "Sports Complex",
+      "Auditorium",
+      "Girls Hostel",
+      "Gym",
+      "Boys Hostel"
+    ],
+    "notes": "Located at Sholinganallur, Chennai. Part of St. Joseph's Group of Institutions."
   },
   {
-    "id": 23,
+    "id": 122,
     "name": "Sona College of Technology",
     "district": "Salem",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "303",
@@ -1265,12 +1861,39 @@
         "SC": 157,
         "ST": 142
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Cafeteria",
+      "Sports Complex",
+      "Medical Center",
+      "Auditorium",
+      "Girls Hostel",
+      "Gym",
+      "Transport"
+    ],
+    "notes": "Located in Salem. NAAC A+ accredited autonomous college."
   },
   {
-    "id": 24,
+    "id": 123,
     "name": "R.M.K. Engineering College",
     "district": "Kavaraipettai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1213",
@@ -1311,12 +1934,38 @@
         "SC": 156,
         "ST": 141
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Transport",
+      "Cafeteria",
+      "Girls Hostel",
+      "Gym",
+      "Sports Complex",
+      "Boys Hostel"
+    ],
+    "notes": "Located in Tiruvallur district. Part of RMK Group of Institutions."
   },
   {
-    "id": 25,
+    "id": 124,
     "name": "Panimalar Engineering College",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1230",
@@ -1364,12 +2013,37 @@
         "SC": 154,
         "ST": 139
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Cafeteria",
+      "Sports Complex",
+      "Boys Hostel",
+      "Transport",
+      "WiFi Campus"
+    ],
+    "notes": "One of the largest intake private colleges in Chennai. Part of Panimalar Group."
   },
   {
-    "id": 26,
-    "name": "Sri Ramakrishna Engineering College",
+    "id": 125,
+    "name": "Sri Ramakrishna Engineering College (SREC)",
     "district": "Coimbatore",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "155",
@@ -1410,12 +2084,38 @@
         "SC": 159,
         "ST": 144
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Gym",
+      "WiFi Campus",
+      "Library",
+      "Transport",
+      "Auditorium",
+      "Girls Hostel"
+    ],
+    "notes": "Part of Sri Ramakrishna Mission. Located at Vattamalaipalayam, Coimbatore."
   },
   {
-    "id": 27,
+    "id": 126,
     "name": "National Engineering College",
     "district": "Kovilpatti",
+    "state": "Tamil Nadu",
     "type": "Private (Aided)",
     "affiliation": "Autonomous",
     "tneaCode": "521",
@@ -1456,12 +2156,37 @@
         "SC": 153,
         "ST": 138
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Medical Center",
+      "Transport",
+      "Cafeteria",
+      "WiFi Campus"
+    ],
+    "notes": "Located in Kovilpatti, Thoothukudi district. Aided autonomous college."
   },
   {
-    "id": 28,
+    "id": 127,
     "name": "Easwari Engineering College",
     "district": "Chennai",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "1227",
@@ -1509,12 +2234,38 @@
         "SC": 151,
         "ST": 136
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Gym",
+      "Medical Center",
+      "WiFi Campus"
+    ],
+    "notes": "Located at Ramapuram, Chennai. Part of SFR Group of Institutions."
   },
   {
-    "id": 29,
+    "id": 128,
     "name": "Adhiyamaan College of Engineering",
     "district": "Hosur",
+    "state": "Tamil Nadu",
     "type": "Private",
     "affiliation": "Autonomous",
     "tneaCode": "161",
@@ -1555,12 +2306,40 @@
         "SC": 149,
         "ST": 134
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "WiFi Campus",
+      "Cafeteria",
+      "Boys Hostel",
+      "Medical Center",
+      "Transport",
+      "Gym",
+      "Sports Complex"
+    ],
+    "notes": "Located in Hosur, Krishnagiri district. Near Bangalore tech corridor."
   },
   {
-    "id": 30,
-    "name": "Annamalai University Faculty of Engineering",
+    "id": 129,
+    "name": "Annamalai University Faculty of Engineering and Technology",
     "district": "Chidambaram",
+    "state": "Tamil Nadu",
     "type": "Government (Deemed)",
     "affiliation": "Deemed University",
     "tneaCode": "350",
@@ -1608,6 +2387,2172 @@
         "SC": 156,
         "ST": 141
       }
-    }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "24 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Zoho",
+        "TCS Digital",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Boys Hostel",
+      "Sports Complex",
+      "Auditorium",
+      "Cafeteria",
+      "Girls Hostel",
+      "WiFi Campus"
+    ],
+    "notes": "950-acre sprawling campus at Annamalainagar. State-aided deemed university."
+  },
+  {
+    "id": 130,
+    "name": "Indian Institute of Technology Madras (IIT Madras)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government (Central)",
+    "affiliation": "Autonomous (Institute of National Importance)",
+    "tneaCode": "N/A",
+    "rank": 1,
+    "established": "1959",
+    "website": "https://www.iitm.ac.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 1,
+    "totalIntake": 1500,
+    "campus": "617 Acres",
+    "admissionProcess": "JEE Advanced via JoSAA Counselling",
+    "fields": {
+      "Computer Science and Engineering": {
+        "JEEAdvancedClosingRank_OC": 67
+      },
+      "Electrical Engineering": {
+        "JEEAdvancedClosingRank_OC": 210
+      },
+      "Mechanical Engineering": {
+        "JEEAdvancedClosingRank_OC": 480
+      },
+      "Civil Engineering": {
+        "JEEAdvancedClosingRank_OC": 1200
+      },
+      "Aerospace Engineering": {
+        "JEEAdvancedClosingRank_OC": 550
+      },
+      "Engineering Physics": {
+        "JEEAdvancedClosingRank_OC": 1500
+      }
+    },
+    "placements": {
+      "averagePackage": "21.4 LPA",
+      "highestPackage": "1.98 CPA",
+      "placementPercentage": "98%",
+      "topRecruiters": [
+        "Google",
+        "Microsoft",
+        "Goldman Sachs",
+        "McKinsey",
+        "Jane Street"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹2,10,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Library",
+      "Supercomputer Facility",
+      "Research Labs",
+      "Sports Complex",
+      "Hostels"
+    ],
+    "notes": "Ranked #1 in India overall and in Engineering by NIRF 2024. Admission via JEE Advanced only."
+  },
+  {
+    "id": 131,
+    "name": "National Institute of Technology Tiruchirappalli (NIT Trichy)",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government (Central)",
+    "affiliation": "Autonomous (Institute of National Importance)",
+    "tneaCode": "N/A",
+    "rank": 2,
+    "established": "1964",
+    "website": "https://www.nitt.edu/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 9,
+    "totalIntake": 1200,
+    "campus": "800 Acres",
+    "admissionProcess": "JEE Main via JoSAA Counselling",
+    "fields": {
+      "Computer Science and Engineering": {
+        "JEEMainClosingRank_OC": 2800
+      },
+      "Electronics and Communication Engineering": {
+        "JEEMainClosingRank_OC": 5200
+      },
+      "Mechanical Engineering": {
+        "JEEMainClosingRank_OC": 9500
+      },
+      "Civil Engineering": {
+        "JEEMainClosingRank_OC": 15000
+      },
+      "Electrical and Electronics Engineering": {
+        "JEEMainClosingRank_OC": 7800
+      },
+      "Production Engineering": {
+        "JEEMainClosingRank_OC": 18000
+      },
+      "Chemical Engineering": {
+        "JEEMainClosingRank_OC": 16000
+      },
+      "Instrumentation and Control Engineering": {
+        "JEEMainClosingRank_OC": 12000
+      }
+    },
+    "placements": {
+      "averagePackage": "14.35 LPA",
+      "highestPackage": "52.89 LPA",
+      "placementPercentage": "77%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "L&T",
+        "Accenture",
+        "IBM",
+        "Microsoft",
+        "Amazon"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,75,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹60,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Library",
+      "Research Labs",
+      "Sports Complex",
+      "Health Centre",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Gym"
+    ],
+    "notes": "Ranked #9 in Engineering by NIRF 2024. Premier NIT in South India. 800-acre campus."
+  },
+  {
+    "id": 132,
+    "name": "Vellore Institute of Technology (VIT Vellore)",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 3,
+    "established": "1984",
+    "website": "https://vit.ac.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 12,
+    "totalIntake": 7000,
+    "campus": "360 Acres",
+    "admissionProcess": "VITEEE (VIT Engineering Entrance Exam)",
+    "fields": {
+      "Computer Science and Engineering": {
+        "VITEEEApproxRank": "1-5000"
+      },
+      "Electronics and Communication Engineering": {
+        "VITEEEApproxRank": "5000-15000"
+      },
+      "Mechanical Engineering": {
+        "VITEEEApproxRank": "15000-30000"
+      },
+      "Civil Engineering": {
+        "VITEEEApproxRank": "30000-50000"
+      },
+      "Electrical and Electronics Engineering": {
+        "VITEEEApproxRank": "10000-25000"
+      },
+      "Information Technology": {
+        "VITEEEApproxRank": "2000-8000"
+      },
+      "Artificial Intelligence and Machine Learning": {
+        "VITEEEApproxRank": "1000-6000"
+      },
+      "Biotechnology": {
+        "VITEEEApproxRank": "40000-60000"
+      }
+    },
+    "placements": {
+      "averagePackage": "8.99 LPA",
+      "highestPackage": "1 CPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Microsoft",
+        "Amazon",
+        "Oracle",
+        "Dell",
+        "PayPal",
+        "Cisco",
+        "Bank of America",
+        "TCS"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,98,000 - ₹4,98,000/year",
+      "hostelFees": "₹1,10,000/year"
+    },
+    "facilities": [
+      "Air-conditioned Hostels",
+      "WiFi Campus",
+      "Library",
+      "Sports Complex",
+      "Gym",
+      "Swimming Pool",
+      "Medical Center",
+      "Food Court"
+    ],
+    "notes": "Ranked #12 in India overall by NIRF 2024. One of the largest private universities in TN. 14,000+ placement offers in 2025."
+  },
+  {
+    "id": 133,
+    "name": "SRM Institute of Science and Technology (SRM IST)",
+    "district": "Kattankulathur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 4,
+    "established": "1985",
+    "website": "https://www.srmist.edu.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 18,
+    "totalIntake": 5000,
+    "campus": "250 Acres",
+    "admissionProcess": "SRMJEEE (SRM Joint Engineering Entrance Exam) / JEE Main",
+    "fields": {
+      "Computer Science and Engineering": {
+        "SRMJEEEApproxRank": "1-3000"
+      },
+      "Electronics and Communication Engineering": {
+        "SRMJEEEApproxRank": "3000-8000"
+      },
+      "Mechanical Engineering": {
+        "SRMJEEEApproxRank": "10000-20000"
+      },
+      "Aerospace Engineering": {
+        "SRMJEEEApproxRank": "8000-15000"
+      },
+      "Artificial Intelligence and Data Science": {
+        "SRMJEEEApproxRank": "1000-4000"
+      },
+      "Biomedical Engineering": {
+        "SRMJEEEApproxRank": "15000-25000"
+      }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "52 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "TCS",
+        "Cognizant",
+        "Wipro",
+        "Amazon",
+        "Google",
+        "Accenture"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹2,50,000 - ₹3,50,000/year",
+      "hostelFees": "₹1,10,000/year"
+    },
+    "facilities": [
+      "Air-conditioned Hostels",
+      "Gym",
+      "Sports Complex",
+      "WiFi Campus",
+      "Library",
+      "Medical Center",
+      "Food Court"
+    ],
+    "notes": "NAAC A++ accredited. NIRF Rank #18 (2024). Main campus at Kattankulathur, Chengalpattu district."
+  },
+  {
+    "id": 134,
+    "name": "Amrita Vishwa Vidyapeetham (Amrita School of Engineering, Coimbatore)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 5,
+    "established": "1994",
+    "website": "https://www.amrita.edu/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 7,
+    "totalIntake": 2500,
+    "campus": "400 Acres",
+    "admissionProcess": "AEEE (Amrita Engineering Entrance Exam) / JEE Main",
+    "fields": {
+      "Computer Science and Engineering": {
+        "AEEEApproxPercentile": "Above 195"
+      },
+      "Electronics and Communication Engineering": {
+        "AEEEApproxPercentile": "185-195"
+      },
+      "Mechanical Engineering": {
+        "AEEEApproxPercentile": "175-185"
+      },
+      "Civil Engineering": {
+        "AEEEApproxPercentile": "165-175"
+      },
+      "Electrical and Electronics Engineering": {
+        "AEEEApproxPercentile": "178-188"
+      },
+      "Artificial Intelligence and Data Science": {
+        "AEEEApproxPercentile": "190-198"
+      },
+      "Cybersecurity": {
+        "AEEEApproxPercentile": "188-195"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.5 LPA",
+      "highestPackage": "80.4 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Deloitte",
+        "HDFC Bank",
+        "Amazon",
+        "Microsoft",
+        "Infosys",
+        "IBM",
+        "Wipro",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹3,50,000 - ₹4,00,000/year",
+      "hostelFees": "₹46,000 - ₹56,000/year"
+    },
+    "facilities": [
+      "400-acre Green Campus",
+      "WiFi Campus",
+      "Library",
+      "Sports Complex",
+      "Swimming Pool",
+      "Gym",
+      "Research Labs",
+      "Boys Hostel",
+      "Girls Hostel"
+    ],
+    "notes": "NIRF Rank #7 Universities (2024). NAAC A++. Institute of Eminence. 9 campuses across India. HQ in Coimbatore."
+  },
+  {
+    "id": 135,
+    "name": "Indian Institute of Information Technology Design and Manufacturing (IIITDM)",
+    "district": "Kancheepuram",
+    "state": "Tamil Nadu",
+    "type": "Government (Central)",
+    "affiliation": "Autonomous (Institute of National Importance)",
+    "tneaCode": "N/A",
+    "rank": 6,
+    "established": "2007",
+    "website": "https://www.iiitdm.ac.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "Not Accredited",
+    "nirf": 76,
+    "totalIntake": 420,
+    "campus": "172 Acres",
+    "admissionProcess": "JEE Main via JoSAA Counselling",
+    "fields": {
+      "Computer Science and Engineering": {
+        "JEEMainClosingRank_OC": 8000
+      },
+      "Electronics and Communication Engineering": {
+        "JEEMainClosingRank_OC": 14000
+      },
+      "Mechanical Engineering": {
+        "JEEMainClosingRank_OC": 25000
+      },
+      "Smart Manufacturing": {
+        "JEEMainClosingRank_OC": 28000
+      }
+    },
+    "placements": {
+      "averagePackage": "12 LPA",
+      "highestPackage": "40 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Amazon",
+        "Zoho",
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "ISRO"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,50,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Library",
+      "Research Labs",
+      "Sports Complex",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Medical Center"
+    ],
+    "notes": "Premier IIIT in Chennai. Focus on design and manufacturing. Admission via JEE Main only."
+  },
+  {
+    "id": 136,
+    "name": "Karpagam College of Engineering",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "158",
+    "rank": 31,
+    "established": "2000",
+    "website": "https://www.kce.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "55 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 172,
+        "BC": 170,
+        "MBC": 167,
+        "SC": 149,
+        "ST": 134
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Mechanical Engineering": {
+        "OC": 159,
+        "BC": 157,
+        "MBC": 154,
+        "SC": 136,
+        "ST": 121
+      },
+      "Civil Engineering": {
+        "OC": 154,
+        "BC": 152,
+        "MBC": 149,
+        "SC": 131,
+        "ST": 116
+      },
+      "Information Technology": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 147,
+        "ST": 132
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "HCL"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "WiFi Campus",
+      "Girls Hostel",
+      "Boys Hostel",
+      "Transport"
+    ],
+    "notes": "Part of Karpagam Group of Institutions. Located at Othakalmandapam, Coimbatore."
+  },
+  {
+    "id": 137,
+    "name": "Government College of Engineering, Bargur",
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Affiliated",
+    "tneaCode": "162",
+    "rank": 32,
+    "established": "2009",
+    "website": "https://gcebargur.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 480,
+    "campus": "105 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Mechanical Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Civil Engineering": {
+        "OC": 163,
+        "BC": 161,
+        "MBC": 158,
+        "SC": 140,
+        "ST": 125
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 172,
+        "BC": 170,
+        "MBC": 167,
+        "SC": 149,
+        "ST": 134
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T",
+        "BEML"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Cafeteria"
+    ],
+    "notes": "Government engineering college under Anna University in Krishnagiri district."
+  },
+  {
+    "id": 138,
+    "name": "Government College of Engineering, Dharmapuri",
+    "district": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Affiliated",
+    "tneaCode": "163",
+    "rank": 33,
+    "established": "2009",
+    "website": "https://gcedpi.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 420,
+    "campus": "95 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 156,
+        "ST": 141
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 174,
+        "BC": 172,
+        "MBC": 169,
+        "SC": 151,
+        "ST": 136
+      },
+      "Mechanical Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Civil Engineering": {
+        "OC": 162,
+        "BC": 160,
+        "MBC": 157,
+        "SC": 139,
+        "ST": 124
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport"
+    ],
+    "notes": "New government engineering college in Dharmapuri district under Anna University."
+  },
+  {
+    "id": 139,
+    "name": "Government College of Engineering, Erode",
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Affiliated",
+    "tneaCode": "169",
+    "rank": 34,
+    "established": "2009",
+    "website": "https://gceerode.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 420,
+    "campus": "100 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Mechanical Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Civil Engineering": {
+        "OC": 163,
+        "BC": 161,
+        "MBC": 158,
+        "SC": 140,
+        "ST": 125
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport",
+      "Cafeteria"
+    ],
+    "notes": "Government engineering college in Erode district under Anna University."
+  },
+  {
+    "id": 140,
+    "name": "Government College of Engineering, Thanjavur",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Autonomous",
+    "tneaCode": "405",
+    "rank": 35,
+    "established": "1984",
+    "website": "https://gcethanjavur.ac.in/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 600,
+    "campus": "90 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 185,
+        "BC": 183,
+        "MBC": 180,
+        "SC": 162,
+        "ST": 147
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 181,
+        "BC": 179,
+        "MBC": 176,
+        "SC": 158,
+        "ST": 143
+      },
+      "Mechanical Engineering": {
+        "OC": 174,
+        "BC": 172,
+        "MBC": 169,
+        "SC": 151,
+        "ST": 136
+      },
+      "Civil Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "20 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Cafeteria",
+      "Sports Complex"
+    ],
+    "notes": "Government autonomous college in Thanjavur; affiliated to Anna University."
+  },
+  {
+    "id": 141,
+    "name": "K.S.R. College of Engineering",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "302",
+    "rank": 36,
+    "established": "1984",
+    "website": "https://www.ksrce.ac.in/",
+    "image": "https://images.unsplash.com/photo-1622397333309-3056849bc70b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 960,
+    "campus": "88 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Mechanical Engineering": {
+        "OC": 162,
+        "BC": 160,
+        "MBC": 157,
+        "SC": 139,
+        "ST": 124
+      },
+      "Civil Engineering": {
+        "OC": 157,
+        "BC": 155,
+        "MBC": 152,
+        "SC": 134,
+        "ST": 119
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "HCL",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport"
+    ],
+    "notes": "Located at Tiruchengode, Namakkal. One of the oldest private engineering colleges in Salem region."
+  },
+  {
+    "id": 142,
+    "name": "Jeppiaar Engineering College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "1306",
+    "rank": 37,
+    "established": "2001",
+    "website": "https://www.jeppiaar.ac.in/",
+    "image": "https://images.unsplash.com/photo-1592284323281-9c8fdcc818c4?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1350,
+    "campus": "33 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 165,
+        "BC": 163,
+        "MBC": 160,
+        "SC": 142,
+        "ST": 127
+      },
+      "Mechanical Engineering": {
+        "OC": 157,
+        "BC": 155,
+        "MBC": 152,
+        "SC": 134,
+        "ST": 119
+      },
+      "Information Technology": {
+        "OC": 169,
+        "BC": 167,
+        "MBC": 164,
+        "SC": 146,
+        "ST": 131
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "HCL"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport"
+    ],
+    "notes": "Located at Sholinganallur, Chennai. Part of Jeppiaar Educational Trust."
+  },
+  {
+    "id": 143,
+    "name": "Hindusthan College of Engineering and Technology",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "159",
+    "rank": 38,
+    "established": "1998",
+    "website": "https://www.hicet.ac.in/",
+    "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1020,
+    "campus": "65 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 163,
+        "BC": 161,
+        "MBC": 158,
+        "SC": 140,
+        "ST": 125
+      },
+      "Mechanical Engineering": {
+        "OC": 155,
+        "BC": 153,
+        "MBC": 150,
+        "SC": 132,
+        "ST": 117
+      },
+      "Civil Engineering": {
+        "OC": 150,
+        "BC": 148,
+        "MBC": 145,
+        "SC": 127,
+        "ST": 112
+      },
+      "Information Technology": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 143,
+        "ST": 128
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "HCL",
+        "Tech Mahindra"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Transport",
+      "Sports Complex"
+    ],
+    "notes": "Located at Othakalmandapam, Coimbatore. Part of Hindusthan Educational Institutions."
+  },
+  {
+    "id": 144,
+    "name": "SNS College of Engineering",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "145",
+    "rank": 39,
+    "established": "2000",
+    "website": "https://www.snsce.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "50 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 166,
+        "BC": 164,
+        "MBC": 161,
+        "SC": 143,
+        "ST": 128
+      },
+      "Mechanical Engineering": {
+        "OC": 158,
+        "BC": 156,
+        "MBC": 153,
+        "SC": 135,
+        "ST": 120
+      },
+      "Information Technology": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 169,
+        "BC": 167,
+        "MBC": 164,
+        "SC": 146,
+        "ST": 131
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "Zoho"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Sports Complex",
+      "Gym"
+    ],
+    "notes": "Part of SNS Institutions, Coimbatore. NAAC A+ accredited."
+  },
+  {
+    "id": 145,
+    "name": "Sri Eshwar College of Engineering",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "152",
+    "rank": 40,
+    "established": "2004",
+    "website": "https://sece.ac.in/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 1080,
+    "campus": "55 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 150,
+        "ST": 135
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Mechanical Engineering": {
+        "OC": 160,
+        "BC": 158,
+        "MBC": 155,
+        "SC": 137,
+        "ST": 122
+      },
+      "Information Technology": {
+        "OC": 172,
+        "BC": 170,
+        "MBC": 167,
+        "SC": 149,
+        "ST": 134
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "20 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "Zoho",
+        "HCL"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport",
+      "Sports Complex"
+    ],
+    "notes": "Located at Kondampatti, Coimbatore. Known for placement-focused training programs."
+  },
+  {
+    "id": 146,
+    "name": "M. Kumarasamy College of Engineering",
+    "district": "Karur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "458",
+    "rank": 41,
+    "established": "2009",
+    "website": "https://www.mkce.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 720,
+    "campus": "85 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 165,
+        "BC": 163,
+        "MBC": 160,
+        "SC": 142,
+        "ST": 127
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 160,
+        "BC": 158,
+        "MBC": 155,
+        "SC": 137,
+        "ST": 122
+      },
+      "Mechanical Engineering": {
+        "OC": 152,
+        "BC": 150,
+        "MBC": 147,
+        "SC": 129,
+        "ST": 114
+      },
+      "Civil Engineering": {
+        "OC": 147,
+        "BC": 145,
+        "MBC": 142,
+        "SC": 124,
+        "ST": 109
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "HCL",
+        "Tech Mahindra"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport"
+    ],
+    "notes": "Located in Karur district. Anna University affiliated autonomous college."
+  },
+  {
+    "id": 147,
+    "name": "Noorul Islam Centre for Higher Education",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 42,
+    "established": "1989",
+    "website": "https://www.niuniv.com/",
+    "image": "https://images.unsplash.com/photo-1622397333309-3056849bc70b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 1200,
+    "campus": "350 Acres",
+    "admissionProcess": "NIUCET / JEE Main / Merit",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 162,
+        "BC": 160,
+        "MBC": 157,
+        "SC": 139,
+        "ST": 124
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 157,
+        "BC": 155,
+        "MBC": 152,
+        "SC": 134,
+        "ST": 119
+      },
+      "Mechanical Engineering": {
+        "OC": 149,
+        "BC": 147,
+        "MBC": 144,
+        "SC": 126,
+        "ST": 111
+      },
+      "Civil Engineering": {
+        "OC": 144,
+        "BC": 142,
+        "MBC": 139,
+        "SC": 121,
+        "ST": 106
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 154,
+        "BC": 152,
+        "MBC": 149,
+        "SC": 131,
+        "ST": 116
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T",
+        "HCL"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,00,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Sports Complex",
+      "Transport"
+    ],
+    "notes": "Located at Kumaracoil, Kanyakumari district. Deemed University since 2008."
+  },
+  {
+    "id": 148,
+    "name": "Karunya Institute of Technology and Sciences",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 43,
+    "established": "1986",
+    "website": "https://karunya.edu/",
+    "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 1800,
+    "campus": "320 Acres",
+    "admissionProcess": "KUEE (Karunya University Entrance Exam) / JEE Main / Merit",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 165,
+        "BC": 163,
+        "MBC": 160,
+        "SC": 142,
+        "ST": 127
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 160,
+        "BC": 158,
+        "MBC": 155,
+        "SC": 137,
+        "ST": 122
+      },
+      "Mechanical Engineering": {
+        "OC": 152,
+        "BC": 150,
+        "MBC": 147,
+        "SC": 129,
+        "ST": 114
+      },
+      "Civil Engineering": {
+        "OC": 147,
+        "BC": 145,
+        "MBC": 142,
+        "SC": 124,
+        "ST": 109
+      },
+      "Biomedical Engineering": {
+        "OC": 155,
+        "BC": 153,
+        "MBC": 150,
+        "SC": 132,
+        "ST": 117
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "18 LPA",
+      "placementPercentage": "76%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T",
+        "HCL",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,20,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Cafeteria",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Sports Complex",
+      "Chapel",
+      "Gym"
+    ],
+    "notes": "Christian institution; 320-acre campus at Karunya Nagar, Coimbatore. Deemed University since 2004."
+  },
+  {
+    "id": 149,
+    "name": "Government College of Engineering, Srirangam",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Affiliated",
+    "tneaCode": "406",
+    "rank": 44,
+    "established": "2009",
+    "website": "https://gcesrirangam.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 420,
+    "campus": "90 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 150,
+        "ST": 135
+      },
+      "Mechanical Engineering": {
+        "OC": 165,
+        "BC": 163,
+        "MBC": 160,
+        "SC": 142,
+        "ST": 127
+      },
+      "Civil Engineering": {
+        "OC": 160,
+        "BC": 158,
+        "MBC": 155,
+        "SC": 137,
+        "ST": 122
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Cafeteria",
+      "Transport"
+    ],
+    "notes": "Government college under Anna University in Tiruchirappalli district."
+  },
+  {
+    "id": 150,
+    "name": "Anna University - BIT Campus, Tiruchirappalli",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Anna University (Constituent)",
+    "tneaCode": "403",
+    "rank": 45,
+    "established": "1984",
+    "website": "https://www.annauniv.edu/bitcampus/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 600,
+    "campus": "120 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 184,
+        "BC": 182,
+        "MBC": 179,
+        "SC": 161,
+        "ST": 146
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 180,
+        "BC": 178,
+        "MBC": 175,
+        "SC": 157,
+        "ST": 142
+      },
+      "Mechanical Engineering": {
+        "OC": 173,
+        "BC": 171,
+        "MBC": 168,
+        "SC": 150,
+        "ST": 135
+      },
+      "Civil Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 177,
+        "BC": 175,
+        "MBC": 172,
+        "SC": 154,
+        "ST": 139
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "22 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Cafeteria",
+      "Sports Complex",
+      "Transport"
+    ],
+    "notes": "Anna University constituent campus in Tiruchirappalli. Strong in core engineering branches."
+  },
+  {
+    "id": 151,
+    "name": "Government College of Engineering, Tiruppur",
+    "district": "Tiruppur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Affiliated",
+    "tneaCode": "170",
+    "rank": 46,
+    "established": "2009",
+    "website": "https://gcetup.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 420,
+    "campus": "95 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 179,
+        "BC": 177,
+        "MBC": 174,
+        "SC": 156,
+        "ST": 141
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 174,
+        "BC": 172,
+        "MBC": 169,
+        "SC": 151,
+        "ST": 136
+      },
+      "Mechanical Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Civil Engineering": {
+        "OC": 162,
+        "BC": 160,
+        "MBC": 157,
+        "SC": 139,
+        "ST": 124
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "L&T"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Transport",
+      "Cafeteria"
+    ],
+    "notes": "Government engineering college in Tiruppur district under Anna University."
+  },
+  {
+    "id": 152,
+    "name": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 47,
+    "established": "1997",
+    "website": "https://www.veltech.edu.in/",
+    "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 68,
+    "totalIntake": 2400,
+    "campus": "55 Acres",
+    "admissionProcess": "VEE (Vel Tech Entrance Exam) / JEE Main / Merit",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 176,
+        "BC": 174,
+        "MBC": 171,
+        "SC": 153,
+        "ST": 138
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      },
+      "Mechanical Engineering": {
+        "OC": 163,
+        "BC": 161,
+        "MBC": 158,
+        "SC": 140,
+        "ST": 125
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      },
+      "Information Technology": {
+        "OC": 175,
+        "BC": 173,
+        "MBC": 170,
+        "SC": 152,
+        "ST": 137
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "28 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "HCL",
+        "Zoho"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,20,000/year",
+      "hostelFees": "₹85,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Sports Complex",
+      "Gym",
+      "Cafeteria"
+    ],
+    "notes": "Deemed University located at Avadi, Chennai. NIRF Rank #68 (Universities, 2024)."
+  },
+  {
+    "id": 153,
+    "name": "Hindustan Institute of Technology and Science (HITS)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 48,
+    "established": "1985",
+    "website": "https://www.hindustanuniv.ac.in/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 2000,
+    "campus": "180 Acres",
+    "admissionProcess": "HIEET / JEE Main / Merit",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 168,
+        "BC": 166,
+        "MBC": 163,
+        "SC": 145,
+        "ST": 130
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 163,
+        "BC": 161,
+        "MBC": 158,
+        "SC": 140,
+        "ST": 125
+      },
+      "Mechanical Engineering": {
+        "OC": 155,
+        "BC": 153,
+        "MBC": 150,
+        "SC": 132,
+        "ST": 117
+      },
+      "Aerospace Engineering": {
+        "OC": 160,
+        "BC": 158,
+        "MBC": 155,
+        "SC": 137,
+        "ST": 122
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "20 LPA",
+      "placementPercentage": "76%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "L&T"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,30,000/year",
+      "hostelFees": "₹90,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Sports Complex",
+      "Gym",
+      "Medical Center",
+      "Cafeteria"
+    ],
+    "notes": "Located at Padur, OMR, Chennai. One of the few institutions offering Aerospace Engineering in TN."
+  },
+  {
+    "id": 154,
+    "name": "Sathyabama Institute of Science and Technology",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 49,
+    "established": "1987",
+    "website": "https://www.sathyabama.ac.in/",
+    "image": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 56,
+    "totalIntake": 3000,
+    "campus": "165 Acres",
+    "admissionProcess": "STEEE / JEE Main / Merit",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 172,
+        "BC": 170,
+        "MBC": 167,
+        "SC": 149,
+        "ST": 134
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 167,
+        "BC": 165,
+        "MBC": 162,
+        "SC": 144,
+        "ST": 129
+      },
+      "Mechanical Engineering": {
+        "OC": 159,
+        "BC": 157,
+        "MBC": 154,
+        "SC": 136,
+        "ST": 121
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      },
+      "Aerospace Engineering": {
+        "OC": 162,
+        "BC": 160,
+        "MBC": 157,
+        "SC": 139,
+        "ST": 124
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "32 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Cognizant",
+        "Accenture",
+        "ISRO",
+        "DRDO"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹1,45,000/year",
+      "hostelFees": "₹90,000/year"
+    },
+    "facilities": [
+      "WiFi Campus",
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "Sports Complex",
+      "Gym",
+      "Medical Center",
+      "Research Labs"
+    ],
+    "notes": "NIRF Rank #56 (Universities, 2024). Known for space tech research. Collaborates with ISRO and DRDO."
+  },
+  {
+    "id": 155,
+    "name": "Francis Xavier Engineering College",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Autonomous",
+    "tneaCode": "501",
+    "rank": 50,
+    "established": "1994",
+    "website": "https://www.francisxavier.ac.in/",
+    "image": "https://images.unsplash.com/photo-1592284323281-9c8fdcc818c4?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "totalIntake": 720,
+    "campus": "70 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 182,
+        "BC": 180,
+        "MBC": 177,
+        "SC": 159,
+        "ST": 144
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 178,
+        "BC": 176,
+        "MBC": 173,
+        "SC": 155,
+        "ST": 140
+      },
+      "Mechanical Engineering": {
+        "OC": 171,
+        "BC": 169,
+        "MBC": 166,
+        "SC": 148,
+        "ST": 133
+      },
+      "Civil Engineering": {
+        "OC": 166,
+        "BC": 164,
+        "MBC": 161,
+        "SC": 143,
+        "ST": 128
+      },
+      "Electrical and Electronics Engineering": {
+        "OC": 174,
+        "BC": 172,
+        "MBC": 169,
+        "SC": 151,
+        "ST": 136
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "20 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "L&T"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Cafeteria",
+      "Sports Complex",
+      "Medical Center"
+    ],
+    "notes": "Located at Vannarpettai, Tirunelveli. Minority aided autonomous institution."
+  },
+  {
+    "id": 156,
+    "name": "Kalasalingam Academy of Research and Education",
+    "district": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Deemed University",
+    "tneaCode": "N/A",
+    "rank": 51,
+    "established": "1984",
+    "website": "https://www.kalasalingam.ac.in/",
+    "image": "https://images.unsplash.com/photo-1622397333309-3056849bc70b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 70,
+    "totalIntake": 1500,
+    "campus": "460 Acres",
+    "admissionProcess": "KUEE / JEE Main / Merit",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 170,
+        "BC": 168,
+        "MBC": 165,
+        "SC": 147,
+        "ST": 132
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 165,
+        "BC": 163,
+        "MBC": 160,
+        "SC": 142,
+        "ST": 127
+      },
+      "Mechanical Engineering": {
+        "OC": 157,
+        "BC": 155,
+        "MBC": 152,
+        "SC": 134,
+        "ST": 119
+      },
+      "Civil Engineering": {
+        "OC": 152,
+        "BC": 150,
+        "MBC": 147,
+        "SC": 129,
+        "ST": 114
+      },
+      "Artificial Intelligence and Data Science": {
+        "OC": 169,
+        "BC": 167,
+        "MBC": 164,
+        "SC": 146,
+        "ST": 131
+      }
+    },
+    "placements": {
+      "averagePackage": "4.8 LPA",
+      "highestPackage": "22 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "Cognizant",
+        "HCL"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹95,000/year",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Sports Complex",
+      "Gym",
+      "Medical Center",
+      "Research Labs"
+    ],
+    "notes": "460-acre campus at Krishnankoil, Virudhunagar. NIRF Rank #70 (Universities, 2024)."
+  },
+  {
+    "id": 157,
+    "name": "Park College of Engineering and Technology",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "148",
+    "rank": 52,
+    "established": "2001",
+    "website": "https://www.parkcollegeofengg.ac.in/",
+    "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "totalIntake": 840,
+    "campus": "30 Acres",
+    "fields": {
+      "Computer Science and Engineering": {
+        "OC": 163,
+        "BC": 161,
+        "MBC": 158,
+        "SC": 140,
+        "ST": 125
+      },
+      "Electronics and Communication Engineering": {
+        "OC": 158,
+        "BC": 156,
+        "MBC": 153,
+        "SC": 135,
+        "ST": 120
+      },
+      "Mechanical Engineering": {
+        "OC": 150,
+        "BC": 148,
+        "MBC": 145,
+        "SC": 127,
+        "ST": 112
+      },
+      "Information Technology": {
+        "OC": 162,
+        "BC": 160,
+        "MBC": 157,
+        "SC": 139,
+        "ST": 124
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Infosys",
+        "HCL",
+        "Tech Mahindra"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹1,25,000/year",
+      "hostelFees": "₹72,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys Hostel",
+      "Girls Hostel",
+      "WiFi Campus",
+      "Cafeteria",
+      "Transport"
+    ],
+    "notes": "Located at Kaniyur, Coimbatore. Part of Park Group of Institutions."
   }
 ]

@@ -1,0 +1,1417 @@
+[
+  {
+    "id": 4000,
+    "name": "Tamil Nadu National Law University (TNNLU)",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government (National Law University)",
+    "affiliation": "Autonomous — Bar Council of India Approved",
+    "tneaCode": "N/A",
+    "rank": 1,
+    "established": "2012",
+    "category": "Law",
+    "website": "https://tnnlu.ac.in/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 120,
+    "campus": "25 Acres",
+    "admissionProcess": "CLAT",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "CLAT Rank ~1370 (General)"
+      },
+      "B.Com. LL.B (Hons.)": {
+        "Cutoff": "CLAT Based"
+      },
+      "LL.M.": {
+        "Cutoff": "CLAT PG Based"
+      },
+      "Ph.D. in Law": {
+        "Cutoff": "Entrance + Interview"
+      }
+    },
+    "placements": {
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "16 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "Swamy Associates",
+        "M2K Advisors",
+        "Metalegal Advocates",
+        "DLS Law Offices",
+        "Top Corporate Legal Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,13,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹70,000/year"
+    },
+    "facilities": [
+      "Legal History Museum",
+      "Moot Court Halls",
+      "Law Library",
+      "AC Hostels (Boys & Girls)",
+      "Auditorium",
+      "Training Centre",
+      "Wi-Fi Campus"
+    ],
+    "notes": "Only National Law University in Tamil Nadu. Established by TN Government Act No. 9 of 2012. Admissions strictly via CLAT. About 600 students, 30 faculty. Residential campus 12 km from Trichy city."
+  },
+  {
+    "id": 4001,
+    "name": "Tamil Nadu Dr. Ambedkar Law University — School of Excellence in Law (SOEL)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government (State Law University)",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 2,
+    "established": "2002",
+    "category": "Law",
+    "website": "https://tndalu.ac.in/",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 600,
+    "campus": "15 Acres",
+    "admissionProcess": "Merit (Class 12 marks)",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "92–96% in Class 12 (Category-wise)"
+      },
+      "B.B.A. LL.B": {
+        "Cutoff": "90% in Class 12"
+      },
+      "B.Com. LL.B": {
+        "Cutoff": "90% in Class 12"
+      },
+      "BCA LL.B": {
+        "Cutoff": "88% in Class 12"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Law Firms",
+        "Trial Courts",
+        "Legal Analysts",
+        "Banks",
+        "Corporate Legal Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹87,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "Extensive Law Library",
+      "Moot Court Halls",
+      "Auditorium",
+      "Hostel",
+      "Wi-Fi Campus",
+      "Seminar Halls"
+    ],
+    "notes": "Premier flagship school of TNDALU (est. 1997), which governs all law colleges in Tamil Nadu. No entrance exam — admission purely merit-based on Class 12 marks. 9 LL.M. specialisations offered."
+  },
+  {
+    "id": 4002,
+    "name": "Saveetha School of Law (SIMATS)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Saveetha Institute of Medical and Technical Sciences (SIMATS)",
+    "tneaCode": "N/A",
+    "rank": 3,
+    "established": "2009",
+    "category": "Law",
+    "website": "https://saveetha.com/school-of-law/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": 13,
+    "nirfRank2024": 13,
+    "nirfRank2025": 19,
+    "genderType": "Co-Education",
+    "totalIntake": 300,
+    "campus": "150+ Acres (SIMATS Campus)",
+    "admissionProcess": "SLAT (Saveetha Law Admission Test) + GD + Interview",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit-based"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit-based"
+      },
+      "B.Com. LL.B (Hons.)": {
+        "Cutoff": "Merit-based"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit-based"
+      },
+      "Ph.D. in Law": {
+        "Cutoff": "Entrance + Interview"
+      }
+    },
+    "placements": {
+      "averagePackage": "6.15 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "75-80%",
+      "topRecruiters": [
+        "PayPal",
+        "L&T",
+        "IBM",
+        "HSBC",
+        "Red Bus",
+        "Optum",
+        "Corporate Law Firms"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,25,000/year",
+      "managementQuota": "₹2,28,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Law Library (24/7)",
+      "Courtroom Simulation Labs",
+      "Wi-Fi Campus",
+      "Hostel",
+      "Sports Complex",
+      "Research Centres"
+    ],
+    "notes": "Ranked #13 (NIRF Law 2024) and #19 (NIRF 2025). NAAC A++ accredited. Top private law college in Tamil Nadu. Known for courtroom simulation training, research culture, and strong internship network."
+  },
+  {
+    "id": 4003,
+    "name": "School of Law, SASTRA University",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "SASTRA Deemed University",
+    "tneaCode": "N/A",
+    "rank": 4,
+    "established": "2010",
+    "category": "Law",
+    "website": "https://www.sastra.edu/law/",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 14,
+    "nirfRank2024": 14,
+    "nirfRank2025": 15,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "250 Acres (SASTRA Campus)",
+    "admissionProcess": "CLAT / Merit-based",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "CLAT / 12th Merit"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "CLAT / 12th Merit"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.60 LPA",
+      "highestPackage": "14 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "Lakshmikumaran & Sridharan",
+        "Corporate Legal Depts",
+        "Law Firms",
+        "Judiciary",
+        "PSUs"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,00,000/year",
+      "managementQuota": "₹1,50,000/year",
+      "hostelFees": "₹75,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Law Library",
+      "Wi-Fi Campus",
+      "Boys & Girls Hostels",
+      "Sports Complex",
+      "Research Centres",
+      "Legal Aid Clinic"
+    ],
+    "notes": "Ranked #14 (NIRF Law 2024) and #15 (NIRF 2025). Best private law college in Tamil Nadu as per NIRF 2025. NAAC A+ accredited. Located on SASTRA's sprawling 250-acre campus in Thanjavur."
+  },
+  {
+    "id": 4004,
+    "name": "SRM School of Law",
+    "district": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "SRM Institute of Science and Technology (SRMIST)",
+    "tneaCode": "N/A",
+    "rank": 5,
+    "established": "2014",
+    "category": "Law",
+    "website": "https://law.srmist.edu.in/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": 25,
+    "genderType": "Co-Education",
+    "totalIntake": 240,
+    "campus": "250 Acres (SRMIST Campus, Kattankulathur)",
+    "admissionProcess": "SRMJEE Law / CLAT",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "SRMJEE / Merit"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "SRMJEE / Merit"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.0 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Wipro",
+        "Cognizant",
+        "HDFC Bank",
+        "PayPal",
+        "HSBC",
+        "Law Firms",
+        "Corporate Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,50,000/year",
+      "managementQuota": "₹2,00,000/year",
+      "hostelFees": "₹85,000/year"
+    },
+    "facilities": [
+      "Moot Court Rooms",
+      "Law Library",
+      "Wi-Fi Campus",
+      "Hostel",
+      "Sports Complex",
+      "Legal Aid Cell",
+      "Placement Cell"
+    ],
+    "notes": "Ranked #25 (NIRF Law 2025). NAAC A++ (SRMIST). Highest ROI among private law colleges in Chennai — 71.3% with median ₹7.13 LPA and ₹10L fees. BCI approved."
+  },
+  {
+    "id": 4005,
+    "name": "Dr. Ambedkar Government Law College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 6,
+    "established": "1891",
+    "category": "Law",
+    "website": "https://www.draglc.edu.in/",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 480,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "OC: 96%, BC: 92%, MBC: 92%, SC: 91.75%"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "40%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Legal Depts",
+        "Banks",
+        "PSUs"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,870/year (LLB) | ₹7,020/year (BA LLB)",
+      "managementQuota": "N/A",
+      "hostelFees": "N/A"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Computer Lab",
+      "Canteen"
+    ],
+    "notes": "One of the oldest law colleges in Tamil Nadu (est. 1891). Most affordable government law college in Chennai — ₹4,870 for full LLB. IIRF ranked #12 in Law 2025. BCI approved."
+  },
+  {
+    "id": 4006,
+    "name": "VIT School of Law",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "VIT University",
+    "tneaCode": "N/A",
+    "rank": 7,
+    "established": "2018",
+    "category": "Law",
+    "website": "https://chennai.vit.ac.in/law-college-chennai/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "VIT Chennai Campus",
+    "admissionProcess": "VSLAT (VIT School of Law Admission Test) / Merit",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "VSLAT / Merit"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "VSLAT / Merit"
+      },
+      "LL.M. Corporate Law": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Corporate Legal Depts",
+        "Law Firms",
+        "Banks",
+        "MNCs",
+        "PSUs"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,40,000/year",
+      "managementQuota": "₹1,80,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Digital Law Library",
+      "Wi-Fi Campus",
+      "Hostel",
+      "Sports Complex",
+      "Legal Aid Cell"
+    ],
+    "notes": "Part of NAAC A++ accredited VIT Group. BCI approved. Strong focus on corporate law, international arbitration, and IP law. Modern infrastructure with industry mentorship programmes."
+  },
+  {
+    "id": 4007,
+    "name": "Government Law College, Madurai",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 8,
+    "established": "1969",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 360,
+    "campus": "10 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "88–93% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "45%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,300/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Sports Ground",
+      "Hostel"
+    ],
+    "notes": "Affordable government law college in Madurai (₹5,300/year). TNDALU affiliated. BCI approved. Primarily serves students from central Tamil Nadu. Strong focus on civil and criminal litigation."
+  },
+  {
+    "id": 4008,
+    "name": "Government Law College, Coimbatore",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 9,
+    "established": "1967",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 300,
+    "campus": "8 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "87–92% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.2 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "40%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,300/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Sports Ground"
+    ],
+    "notes": "Government law college serving western Tamil Nadu. ₹5,300 total annual fee. TNDALU affiliated. BCI approved. Most affordable legal education option in Coimbatore district."
+  },
+  {
+    "id": 4009,
+    "name": "Government Law College, Tirunelveli",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 10,
+    "established": "1970",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 300,
+    "campus": "8 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "85–90% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.0 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "38%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,330/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Sports Ground",
+      "Hostel"
+    ],
+    "notes": "Government law college serving southern Tamil Nadu region. Very affordable fees ₹4,330/year. TNDALU affiliated and BCI approved. Also offers LL.M. in 2 specialisations."
+  },
+  {
+    "id": 4010,
+    "name": "Government Law College, Salem",
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 11,
+    "established": "1974",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 240,
+    "campus": "6 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "85–90% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.0 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "35%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Computer Lab"
+    ],
+    "notes": "Government law college serving northern Tamil Nadu (Salem district). TNDALU affiliated and BCI approved. Offers BA LLB, LLB, and LLM. Highly affordable fees for students from rural regions."
+  },
+  {
+    "id": 4011,
+    "name": "Government Law College, Tiruchirappalli",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 12,
+    "established": "1968",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 240,
+    "campus": "6 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "86–91% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.0 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "38%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall"
+    ],
+    "notes": "Government law college in Tiruchirappalli, 12 km from TNNLU campus. TNDALU affiliated. BCI approved. Primarily caters to students from the Cauvery delta region of Tamil Nadu."
+  },
+  {
+    "id": 4012,
+    "name": "Government Law College, Vellore",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 13,
+    "established": "1972",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 240,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "85–90% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.0 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "35%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,730/year (LLM) | ₹4,500/year (BA LLB)",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Sports Ground"
+    ],
+    "notes": "Government law college in Vellore. Extremely affordable LLM at just ₹1,730/year. TNDALU affiliated. BCI approved. Serves students from northern Tamil Nadu and bordering AP/Karnataka."
+  },
+  {
+    "id": 4013,
+    "name": "Government Law College, Theni",
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 14,
+    "established": "2005",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "83–88% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "4 LPA",
+      "placementPercentage": "30%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,310/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹15,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall"
+    ],
+    "notes": "Government law college in Theni serving the high-range districts of Tamil Nadu. ₹4,310/year fees. TNDALU affiliated and BCI approved. Provides legal education access in rural highland areas."
+  },
+  {
+    "id": 4014,
+    "name": "Government Law College, Dharmapuri",
+    "district": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 15,
+    "established": "2005",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "82–87% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "4 LPA",
+      "placementPercentage": "30%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹10,350/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹15,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Sports Ground"
+    ],
+    "notes": "Government law college in Dharmapuri district. TNDALU affiliated. BCI approved. Provides access to legal education in economically weaker northern districts of Tamil Nadu."
+  },
+  {
+    "id": 4015,
+    "name": "Government Law College, Namakkal",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 16,
+    "established": "2010",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "82–87% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "4 LPA",
+      "placementPercentage": "30%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹42,170/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall"
+    ],
+    "notes": "Government law college in Namakkal. TNDALU affiliated. BCI approved. Serves students from Salem, Namakkal, and Erode districts of Tamil Nadu."
+  },
+  {
+    "id": 4016,
+    "name": "Government Law College, Villupuram",
+    "district": "Villupuram",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 17,
+    "established": "2008",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "82–87% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "4 LPA",
+      "placementPercentage": "30%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹42,270/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹15,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall"
+    ],
+    "notes": "Government law college in Villupuram. TNDALU affiliated. BCI approved. Serves students from Villupuram, Cuddalore, and Kallakurichi districts."
+  },
+  {
+    "id": 4017,
+    "name": "Government Law College, Chengalpattu",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 18,
+    "established": "2008",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "83–88% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "4 LPA",
+      "placementPercentage": "30%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall"
+    ],
+    "notes": "Government law college in Chengalpattu. TNDALU affiliated. BCI approved. Caters to students from Chengalpattu, Kanchipuram districts near Chennai."
+  },
+  {
+    "id": 4018,
+    "name": "Government Law College, Ramanathapuram",
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 19,
+    "established": "2010",
+    "category": "Law",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "82–87% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "4 LPA",
+      "placementPercentage": "28%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹15,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall"
+    ],
+    "notes": "Government law college in coastal Ramanathapuram district. TNDALU affiliated. BCI approved. Provides legal education access to the island and coastal communities of South Tamil Nadu."
+  },
+  {
+    "id": 4019,
+    "name": "VELS School of Law (VISTAS)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "VELS Institute of Science, Technology and Advanced Studies (VISTAS)",
+    "tneaCode": "N/A",
+    "rank": 20,
+    "established": "2016",
+    "category": "Law",
+    "website": "https://www.velsuniv.ac.in/school-of-law/",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 180,
+    "campus": "VISTAS Campus, Pallavaram",
+    "admissionProcess": "Merit (Class 12 marks) / CLAT",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Law Firms",
+        "Corporate Legal Depts",
+        "Banks",
+        "PSUs"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹80,000/year",
+      "managementQuota": "₹1,20,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Law Library",
+      "Wi-Fi Campus",
+      "Hostel",
+      "Sports Facilities",
+      "Legal Aid Cell"
+    ],
+    "notes": "Part of NAAC 'A' accredited VISTAS. BCI approved. Located in Pallavaram, South Chennai. Offers interdisciplinary law education with strong focus on ADR, IP law, and human rights."
+  },
+  {
+    "id": 4020,
+    "name": "Sriram Law College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 21,
+    "established": "1993",
+    "category": "Law",
+    "website": "https://sriramlaw.com/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 240,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "88–93% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "55%",
+      "topRecruiters": [
+        "Courts",
+        "Law Firms",
+        "Banks",
+        "Corporate Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,000/year",
+      "managementQuota": "₹55,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Seminar Hall",
+      "Computer Lab",
+      "Hostel"
+    ],
+    "notes": "One of the well-known private law colleges in Chennai. TNDALU affiliated and BCI approved. Known for producing practicing advocates and judicial service candidates."
+  },
+  {
+    "id": 4021,
+    "name": "Vel Tech School of Law",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology",
+    "tneaCode": "N/A",
+    "rank": 22,
+    "established": "2015",
+    "category": "Law",
+    "website": "https://veltech.edu.in/school-of-law/",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 120,
+    "campus": "Vel Tech Campus, Avadi, Chennai",
+    "admissionProcess": "Merit (Class 12 marks) / CLAT",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Law Firms",
+        "Corporate Depts",
+        "Banks",
+        "PSUs"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹75,000/year",
+      "managementQuota": "₹1,10,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Law Library",
+      "Wi-Fi Campus",
+      "Hostel",
+      "Sports Facilities"
+    ],
+    "notes": "Part of NAAC A+ accredited Vel Tech University. BCI approved. Located in Avadi, Chennai. Strong focus on technology law, cyber law, and intellectual property rights."
+  },
+  {
+    "id": 4022,
+    "name": "Dr. M.G.R. Educational and Research Institute — School of Law",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Dr. M.G.R. Educational and Research Institute",
+    "tneaCode": "N/A",
+    "rank": 23,
+    "established": "2011",
+    "category": "Law",
+    "website": "https://www.drmgrdu.ac.in/law/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 120,
+    "campus": "MGR Campus, Maduravoyal, Chennai",
+    "admissionProcess": "Merit (Class 12 marks) / CLAT",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "60%",
+      "topRecruiters": [
+        "Law Firms",
+        "Courts",
+        "Corporate Depts",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹55,000/year",
+      "managementQuota": "₹90,000/year",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Law Library",
+      "Seminar Hall",
+      "Wi-Fi Campus",
+      "Hostel"
+    ],
+    "notes": "Part of NAAC A+ accredited Dr. MGR University. BCI approved. Cheapest private law option in Chennai. Offers internship tie-ups with courts and legal aid societies in Chennai."
+  },
+  {
+    "id": 4023,
+    "name": "School of Law, Bharath Institute of Higher Education and Research",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Deemed University)",
+    "affiliation": "Bharath Institute of Higher Education and Research (BIHER)",
+    "tneaCode": "N/A",
+    "rank": 24,
+    "established": "2013",
+    "category": "Law",
+    "website": "https://bharathuniv.ac.in/",
+    "image": "https://images.unsplash.com/photo-1505664177941-c6717a6a4393?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Co-Education",
+    "totalIntake": 120,
+    "campus": "Bharath University Campus, Selaiyur, Chennai",
+    "admissionProcess": "Merit (Class 12 marks) / CLAT",
+    "fields": {
+      "B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "B.B.A. LL.B (Hons.)": {
+        "Cutoff": "Merit / CLAT"
+      },
+      "LL.M.": {
+        "Cutoff": "Merit in Law graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "58%",
+      "topRecruiters": [
+        "Law Firms",
+        "Courts",
+        "Corporate Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹65,000/year",
+      "managementQuota": "₹95,000/year",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "Moot Court",
+      "Law Library",
+      "Seminar Hall",
+      "Wi-Fi Campus",
+      "Hostel",
+      "Sports Facilities"
+    ],
+    "notes": "Part of NAAC 'A' accredited Bharath University. BCI approved. Located in Selaiyur, South Chennai. Known for international law collaborations and student exchange programmes."
+  },
+  {
+    "id": 4024,
+    "name": "AMS College of Law for Women",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Self-Financed)",
+    "affiliation": "Tamil Nadu Dr. Ambedkar Law University (TNDALU)",
+    "tneaCode": "N/A",
+    "rank": 25,
+    "established": "2006",
+    "category": "Law",
+    "website": "https://www.amscollegeoflaw.edu.in/",
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "nirf": null,
+    "nirfRank2024": null,
+    "nirfRank2025": null,
+    "genderType": "Women",
+    "totalIntake": 120,
+    "campus": "5 Acres",
+    "admissionProcess": "Merit (Class 12 / Graduation marks via TNDALU counselling)",
+    "fields": {
+      "B.A. LL.B": {
+        "Cutoff": "87–92% (Category-wise)"
+      },
+      "LL.B (3-year)": {
+        "Cutoff": "Merit in Graduation"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "55%",
+      "topRecruiters": [
+        "Family Courts",
+        "Women's Rights NGOs",
+        "Law Firms",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹30,000/year",
+      "managementQuota": "₹55,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Law Library",
+      "Moot Court",
+      "Women's Hostel",
+      "Seminar Hall",
+      "Legal Aid Cell"
+    ],
+    "notes": "Only dedicated women's law college in Tamil Nadu. TNDALU affiliated. BCI approved. Special focus on family law, human rights, and women's legal rights. Founded to empower women in legal education."
+  }
+]

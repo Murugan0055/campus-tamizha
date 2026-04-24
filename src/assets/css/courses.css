@@ -117,7 +117,7 @@
 }
 
 .courses__gradient__text {
-  background: linear-gradient(135deg, var(--primaryColor), #7c4dff, #f2278e);
+  background: var(--primaryColor);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

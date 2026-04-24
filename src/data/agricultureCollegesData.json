@@ -1,0 +1,2129 @@
+[
+  {
+    "id": 5000,
+    "name": "Tamil Nadu Agricultural University (TNAU)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "State University",
+    "tneaCode": "N/A",
+    "rank": 9,
+    "established": "1971",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "nirf": 72,
+    "totalIntake": 1600,
+    "campus": "1000+ Acres",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "190/200"
+      },
+      "B.Sc Horticulture": {
+        "Cutoff": "185/200"
+      },
+      "B.Tech Agricultural Engineering": {
+        "Cutoff": "180/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "FMCG Companies",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Agri Tech Labs",
+      "Greenhouses",
+      "Libraries",
+      "Hostels"
+    ],
+    "notes": "India's premier Agricultural University focusing on agritech research."
+  },
+  {
+    "id": 5001,
+    "name": "Agricultural College and Research Institute, Coimbatore",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1906",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 240,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "188/200"
+      },
+      "B.Sc Agriculture (Tamil Medium)": {
+        "Cutoff": "182/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "One of the oldest and most prestigious agricultural colleges in Tamil Nadu, TNAU constituent."
+  },
+  {
+    "id": 5002,
+    "name": "Agricultural College and Research Institute, Madurai",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1965",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 160,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "185/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.8 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college in Madurai, offering B.Sc Agriculture."
+  },
+  {
+    "id": 5003,
+    "name": "V.O.Chidambaranar Agricultural College and Research Institute, Killikulam",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1975",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 160,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "184/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.8 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college in Thoothukudi district."
+  },
+  {
+    "id": 5004,
+    "name": "Anbil Dharmalingam Agricultural College and Research Institute, Tiruchirappalli",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1989",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 160,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "185/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.8 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college at Navalur Kuttappattu, Tiruchirappalli."
+  },
+  {
+    "id": 5005,
+    "name": "Agricultural College and Research Institute, Vazhavachanur",
+    "district": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2003",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "182/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college in Tiruvannamalai district."
+  },
+  {
+    "id": 5006,
+    "name": "Agricultural College and Research Institute, Kudumiyanmalai",
+    "district": "Pudukkottai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2005",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "182/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college in Pudukkottai district."
+  },
+  {
+    "id": 5007,
+    "name": "Dr. M.S. Swaminathan Agricultural College and Research Institute, Eachangkottai",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2010",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "183/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Named after the father of the Green Revolution in India, located in Thanjavur."
+  },
+  {
+    "id": 5008,
+    "name": "Horticultural College and Research Institute, Coimbatore",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1990",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Horticulture": {
+        "Cutoff": "186/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "Horticulture Firms",
+        "FMCG",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Greenhouses",
+      "Research Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Specialized horticulture college under TNAU."
+  },
+  {
+    "id": 5009,
+    "name": "Horticultural College and Research Institute, Periyakulam",
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1995",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 120,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Horticulture": {
+        "Cutoff": "184/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.8 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Horticulture Firms",
+        "FMCG",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Greenhouses",
+      "Research Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Located in Theni district, specialising in horticulture sciences."
+  },
+  {
+    "id": 5010,
+    "name": "Horticultural College and Research Institute for Women, Tiruchirappalli",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2005",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Horticulture": {
+        "Cutoff": "183/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Horticulture Firms",
+        "FMCG",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Greenhouses",
+      "Research Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Women's horticultural college under TNAU at Navalur Kuttappattu."
+  },
+  {
+    "id": 5011,
+    "name": "Agricultural Engineering College and Research Institute, Coimbatore",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1990",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "N/A",
+    "fields": {
+      "B.Tech Agricultural Engineering": {
+        "Cutoff": "178/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "Agri-Tech Companies",
+        "Government",
+        "Manufacturing"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹60,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Engineering Labs",
+      "Agri Machinery",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Specialized in agricultural engineering under TNAU, Coimbatore."
+  },
+  {
+    "id": 5012,
+    "name": "Agricultural Engineering College and Research Institute, Kumulur",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2005",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "N/A",
+    "fields": {
+      "B.Tech Agricultural Engineering": {
+        "Cutoff": "175/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "Agri-Tech Companies",
+        "Government",
+        "Manufacturing"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹60,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Engineering Labs",
+      "Agri Machinery",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Agricultural engineering constituent college at Kumulur, Tiruchirappalli."
+  },
+  {
+    "id": 5013,
+    "name": "Forest College and Research Institute, Mettupalayam",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1989",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Forestry": {
+        "Cutoff": "180/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "Forest Department",
+        "NGOs",
+        "Government",
+        "Research Institutes"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Forest Research Plots",
+      "Labs",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Premier forestry education college under TNAU, at the foothills of Nilgiris."
+  },
+  {
+    "id": 5014,
+    "name": "Community Science College and Research Institute, Madurai",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2000",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Food, Nutrition and Dietetics": {
+        "Cutoff": "175/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Food Industry",
+        "Hospitals",
+        "Government",
+        "NGOs"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Nutrition Labs",
+      "Research Facilities",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Focuses on food, nutrition and dietetics under TNAU."
+  },
+  {
+    "id": 5015,
+    "name": "Horticultural College and Research Institute, Paiyur",
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2010",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 80,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Horticulture": {
+        "Cutoff": "182/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Horticulture Firms",
+        "FMCG",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Greenhouses",
+      "Research Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU horticulture college in Krishnagiri district."
+  },
+  {
+    "id": 5016,
+    "name": "Agricultural College and Research Institute, Chettinad",
+    "district": "Sivagangai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2015",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "181/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "73%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Newly established TNAU constituent college in Sivagangai, inaugurated by the Chief Minister."
+  },
+  {
+    "id": 5017,
+    "name": "Agricultural College and Research Institute, Keezhvelur",
+    "district": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2015",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "180/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "73%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college in Nagapattinam district."
+  },
+  {
+    "id": 5018,
+    "name": "Agricultural College and Research Institute, Karur",
+    "district": "Karur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "TNAU Constituent College",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2018",
+    "category": "Agriculture",
+    "website": "https://tnau.ac.in/constituent-colleges/",
+    "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 100,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "180/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Government",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹45,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Research Labs",
+      "Farms",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU constituent college located in Karur."
+  },
+  {
+    "id": 5019,
+    "name": "College of Agricultural Technology, Theni",
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2000",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 122,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "178/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated private college in Theni."
+  },
+  {
+    "id": 5020,
+    "name": "Vanavarayar Institute of Agriculture, Pollachi",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1998",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 130,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "179/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹80,000/year",
+      "hostelFees": "₹28,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Well-known TNAU affiliated private college in Pollachi."
+  },
+  {
+    "id": 5021,
+    "name": "Adhiparasakthi Agricultural College (APAC), Kalavai",
+    "district": "Ranipet",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1995",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 117,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "177/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "First self-financing agricultural college in Tamil Nadu."
+  },
+  {
+    "id": 5022,
+    "name": "Adhiparasakthi Horticultural College, Kalavai",
+    "district": "Ranipet",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2005",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 103,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Horticulture": {
+        "Cutoff": "176/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Horticulture Firms",
+        "FMCG",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Greenhouses",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated horticulture college in Kalavai, Ranipet."
+  },
+  {
+    "id": 5023,
+    "name": "Kumaraguru Institute of Agriculture, Erode",
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2008",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 117,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "175/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated private college in Erode."
+  },
+  {
+    "id": 5024,
+    "name": "PGP College of Agricultural Sciences, Namakkal",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2013",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "174/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "Established in 2013, TNAU affiliated college in Namakkal."
+  },
+  {
+    "id": 5025,
+    "name": "Don Bosco College of Agriculture, Takkolam",
+    "district": "Ranipet",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2010",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 103,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "174/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Takkolam, Ranipet."
+  },
+  {
+    "id": 5026,
+    "name": "Adhiyamaan College of Agriculture & Research, Hosur",
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2009",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "174/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated private college in Hosur, Krishnagiri."
+  },
+  {
+    "id": 5027,
+    "name": "Dhanalakshmi Srinivasan Agriculture College, Perambalur",
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2012",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 112,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "173/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Perambalur."
+  },
+  {
+    "id": 5028,
+    "name": "Pushkaram College of Agriculture Sciences, Pudukkottai",
+    "district": "Pudukkottai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2013",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 112,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "173/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Pudukkottai district."
+  },
+  {
+    "id": 5029,
+    "name": "Thanthai Roever Institute of Agriculture & Rural Development, Perambalur",
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "1994",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 112,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "173/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6.5 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Perambalur."
+  },
+  {
+    "id": 5030,
+    "name": "MIT College of Agriculture and Technology, Musiri",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2011",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "173/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "67%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated private college in Musiri, Tiruchirappalli."
+  },
+  {
+    "id": 5031,
+    "name": "J.K.K. Munirajah College of Agricultural Sciences, Gobichettipalayam",
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2007",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 117,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "175/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Gobichettipalayam, Erode district."
+  },
+  {
+    "id": 5032,
+    "name": "RVS Agricultural College, Thanjavur",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2014",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 90,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "172/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated private college in Thanjavur."
+  },
+  {
+    "id": 5033,
+    "name": "RVS Padmavathy College of Horticulture, Sempatti",
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2015",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 33,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Horticulture": {
+        "Cutoff": "170/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Horticulture Firms",
+        "FMCG",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Greenhouses",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated horticulture college in Dindigul."
+  },
+  {
+    "id": 5034,
+    "name": "S. Thangapazham Agricultural College, Vasudevanallur",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2012",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "172/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Tirunelveli district."
+  },
+  {
+    "id": 5035,
+    "name": "JSA College of Agricultural and Technology, Tittakudi",
+    "district": "Cuddalore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2013",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 114,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "172/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Cuddalore district."
+  },
+  {
+    "id": 5036,
+    "name": "Mother Teresa College of Agriculture, Pudukkottai",
+    "district": "Pudukkottai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2013",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "172/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Pudukkottai district."
+  },
+  {
+    "id": 5037,
+    "name": "Imayam Institute of Agriculture & Technology, Thuraiyur",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2010",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "172/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Thuraiyur, Tiruchirappalli."
+  },
+  {
+    "id": 5038,
+    "name": "Palar Agricultural College, Vellore",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2012",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "172/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Vellore district."
+  },
+  {
+    "id": 5039,
+    "name": "Aravindhar Agricultural Institute of Technology, Tiruvannamalai",
+    "district": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2013",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 108,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "171/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Tiruvannamalai."
+  },
+  {
+    "id": 5040,
+    "name": "Krishna College of Agriculture and Technology, Usilampatti",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2014",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 94,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "171/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Usilampatti, Madurai district."
+  },
+  {
+    "id": 5041,
+    "name": "The Indian Agriculture College, Radhapuram",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2015",
+    "category": "Agriculture",
+    "website": "https://tiac.rajas.edu/",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 82,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "170/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "ICAR Accredited Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "ICAR accredited TNAU affiliated college in Tirunelveli district."
+  },
+  {
+    "id": 5042,
+    "name": "Nammazhvar College of Agriculture & Technology, Peraiyur",
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2016",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 57,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "169/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "62%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Ramanathapuram district."
+  },
+  {
+    "id": 5043,
+    "name": "SRS Institute of Agriculture & Technology, Vedasandur",
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2014",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 98,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "171/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Dindigul district."
+  },
+  {
+    "id": 5044,
+    "name": "Sethu Bhaskara Agricultural College and Research Foundation, Sivagangai",
+    "district": "Sivagangai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2015",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 98,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "170/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Sivagangai."
+  },
+  {
+    "id": 5045,
+    "name": "Jaya Agricultural College, Kilpakkam Village, Vellore",
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2016",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 69,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "169/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "62%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Vellore district."
+  },
+  {
+    "id": 5046,
+    "name": "Nalanda College of Agriculture, Trichy",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "TNAU Affiliated",
+    "tneaCode": "N/A",
+    "rank": null,
+    "established": "2017",
+    "category": "Agriculture",
+    "website": "N/A",
+    "image": "https://images.unsplash.com/photo-1627920769263-df62eb018f60?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": null,
+    "totalIntake": 62,
+    "campus": "N/A",
+    "fields": {
+      "B.Sc Agriculture": {
+        "Cutoff": "169/200"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "5.5 LPA",
+      "placementPercentage": "62%",
+      "topRecruiters": [
+        "Agro Industries",
+        "Banks",
+        "Government"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹35,000/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Labs",
+      "Farm Land",
+      "Library",
+      "Hostels"
+    ],
+    "notes": "TNAU affiliated college in Tiruchirappalli."
+  }
+]

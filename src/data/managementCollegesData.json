@@ -1,0 +1,100 @@
+[
+  {
+    "id": 3000,
+    "name": "Great Lakes Institute of Management",
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "affiliation": "Autonomous",
+    "tneaCode": "N/A",
+    "rank": 5,
+    "established": "2004",
+    "category": "Management",
+    "website": "https://www.greatlakes.edu.in/",
+    "image": "https://images.unsplash.com/photo-1577413155829-f80e95a9ac96?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "nirf": 31,
+    "totalIntake": 600,
+    "campus": "27 Acres",
+    "fields": {
+      "PGPM": {
+        "Cutoff": "CAT/GMAT/XAT"
+      },
+      "PGDM": {
+        "Cutoff": "CAT 90%ile"
+      }
+    },
+    "placements": {
+      "averagePackage": "18.1 LPA",
+      "highestPackage": "34.5 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "Bain",
+        "McKinsey",
+        "Cognizant",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "N/A",
+      "managementQuota": "₹17,00,000/program",
+      "hostelFees": "₹1,50,000/year"
+    },
+    "facilities": [
+      "LEED Platinum Campus",
+      "AC Hostels",
+      "Gym",
+      "Trading Lab"
+    ],
+    "notes": "Premier B-School offering exhaustive analytics and management programs."
+  },
+  {
+    "id": 3001,
+    "name": "Indian Institute of Management (IIM Tiruchirappalli)",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government (Central)",
+    "affiliation": "Autonomous",
+    "tneaCode": "N/A",
+    "rank": 6,
+    "established": "2011",
+    "category": "Management",
+    "website": "https://www.iimtrichy.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "N/A",
+    "nirf": 22,
+    "totalIntake": 360,
+    "campus": "175 Acres",
+    "fields": {
+      "PGPM": {
+        "Cutoff": "CAT 94%ile+"
+      },
+      "PGPM-HR": {
+        "Cutoff": "CAT 92%ile+"
+      }
+    },
+    "placements": {
+      "averagePackage": "20.55 LPA",
+      "highestPackage": "41.61 LPA",
+      "placementPercentage": "100%",
+      "topRecruiters": [
+        "JP Morgan",
+        "Microsoft",
+        "Godrej",
+        "ITc"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹16,50,000/program",
+      "managementQuota": "N/A",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "State-of-art Finance Lab",
+      "Library",
+      "Hostels",
+      "Sports Arena"
+    ],
+    "notes": "Fastest growing IIM among the new generation of Indian Institutes of Management."
+  }
+]

@@ -1,0 +1,353 @@
+/* ═══════════════════════════════════════════════
+   Entrance Exams Page - Premium UI Styling
+   ═══════════════════════════════════════════════ */
+
+.exams__page {
+  background: var(--bodyBg);
+  min-height: 100vh;
+  padding-bottom: 80px;
+  font-family: var(--bodyFont);
+}
+
+/* ── Hero Section ── */
+.exams__hero {
+  position: relative;
+  padding: 140px 20px 80px;
+  background: linear-gradient(135deg, rgba(95, 45, 237, 0.08), rgba(68, 206, 169, 0.05));
+  border-bottom: 1px solid rgba(95, 45, 237, 0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.exams__hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(68, 206, 169, 0.08) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.exams__hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.exams__hero__badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: var(--whiteColor);
+  color: var(--primaryColor);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  box-shadow: 0 4px 20px rgba(82, 113, 255, 0.15);
+  margin-bottom: 24px;
+  border: 1px solid rgba(82, 113, 255, 0.2);
+}
+
+.exams__hero__title {
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--blackColor);
+  margin-bottom: 20px;
+  font-family: var(--headingFont);
+  line-height: 1.2;
+}
+
+.exams__hero__title span {
+  background: var(--primaryColor);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.exams__hero__desc {
+  font-size: 18px;
+  color: var(--contentColor);
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ── Filter Toolbar ── */
+.exams__toolbar {
+  max-width: 1200px;
+  margin: -35px auto 40px;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 10;
+}
+
+.exams__filter__btn {
+  padding: 10px 24px;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--contentColor);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--bodyFont);
+}
+
+.exams__filter__btn:hover {
+  color: var(--primaryColor);
+  background: var(--lightGrey10);
+}
+
+.exams__filter__btn.active {
+  background: var(--primaryColor);
+  color: var(--whiteColor);
+  box-shadow: 0 4px 16px rgba(95, 45, 237, 0.25);
+}
+
+/* ── Grid Assembly ── */
+.exams__grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 32px;
+  padding: 0 20px;
+}
+
+/* ── Card Design ── */
+.exams__card {
+  background: var(--whiteColor);
+  border-radius: 20px;
+  border: 1px solid var(--borderColor);
+  overflow: hidden;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.exams__card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(95, 45, 237, 0.15);
+  box-shadow: 0 20px 40px rgba(95, 45, 237, 0.08);
+}
+
+/* Ribbon */
+.exams__card__ribbon {
+  position: absolute;
+  top: 20px;
+  right: 0;
+  padding: 6px 16px;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 20px 0 0 20px;
+  text-transform: uppercase;
+  z-index: 2;
+  color: white;
+}
+
+.ribbon-national {
+  background: linear-gradient(90deg, #FF416C, #FF4B2B);
+  box-shadow: -4px 4px 12px rgba(255, 65, 108, 0.2);
+}
+
+.ribbon-state {
+  background: linear-gradient(90deg, #f12711, #f5af19);
+  box-shadow: -4px 4px 12px rgba(241, 39, 17, 0.2);
+}
+
+.ribbon-university {
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  box-shadow: -4px 4px 12px rgba(17, 153, 142, 0.2);
+}
+
+/* Card Header */
+.exams__card__header {
+  background: rgba(82, 113, 255, 0.03);
+  padding: 30px 24px 20px;
+  border-bottom: 1px dotted var(--borderColor);
+  text-align: center;
+}
+
+.exams__card__icon {
+  width: 65px;
+  height: 65px;
+  background: var(--whiteColor);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: var(--primaryColor);
+  box-shadow: 0 8px 24px rgba(95, 45, 237, 0.15);
+  margin: 0 auto 16px;
+}
+
+.exams__card__name {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--blackColor);
+  font-family: var(--headingFont);
+  margin-bottom: 4px;
+}
+
+.exams__card__fullform {
+  font-size: 12px;
+  color: var(--contentColor);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.exams__card__body {
+  padding: 24px;
+  flex-grow: 1;
+}
+
+/* Exam Details Stack */
+.exams__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.exams__meta__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.exams__meta__item i {
+  color: var(--greencolor);
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.exams__meta__content h5 {
+  font-size: 13px;
+  color: var(--blackColor);
+  font-weight: 700;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.exams__meta__content p {
+  font-size: 13px;
+  color: var(--contentColor);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Format Table */
+.exams__format {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+}
+
+.exams__format h6 {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.exams__format__row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.exams__format__row:last-child {
+  margin-bottom: 0;
+}
+
+.exams__format__row span:first-child {
+  font-weight: 600;
+  color: var(--blackColor);
+}
+
+.exams__format__row span:last-child {
+  color: var(--contentColor);
+  text-align: right;
+  max-width: 65%;
+}
+
+/* Card Footer */
+.exams__card__footer {
+  border-top: 1px solid var(--borderColor);
+  padding: 20px 24px;
+  background: var(--whiteColor);
+}
+
+.exams__apply__btn {
+  display: block;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: var(--primaryColor);
+  border: 2px solid var(--primaryColor);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.exams__apply__btn i {
+  margin-left: 8px;
+}
+
+.exams__apply__btn:hover {
+  background: var(--primaryColor);
+  color: var(--whiteColor);
+  box-shadow: 0 4px 12px rgba(95, 45, 237, 0.25);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .exams__hero {
+    padding: 120px 20px 60px;
+  }
+
+  .exams__hero__title {
+    font-size: 40px;
+  }
+
+  .exams__toolbar {
+    margin: -20px 20px 30px;
+    padding: 12px;
+    border-radius: 16px;
+  }
+
+  .exams__filter__btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .exams__grid {
+    grid-template-columns: 1fr;
+  }
+}

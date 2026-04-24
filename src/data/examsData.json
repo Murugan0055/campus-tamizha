@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "name": "JEE Main",
+    "fullForm": "Joint Entrance Examination (Main)",
+    "level": "National",
+    "conductingBody": "National Testing Agency (NTA)",
+    "mode": "Online CBT",
+    "tentativeDate": "Jan / April 2024",
+    "eligibility": "Passed 10+2 with Physics & Mathematics (Min 75% for NITs/IIITs).",
+    "examFormat": {
+      "subjects": "Physics, Chemistry, Mathematics",
+      "duration": "3 Hours",
+      "questions": "90 Questions (MCQs + Numerical)"
+    },
+    "officialLink": "https://jeemain.nta.ac.in/",
+    "icon": "fa-landmark-dome"
+  },
+  {
+    "id": 2,
+    "name": "JEE Advanced",
+    "fullForm": "Joint Entrance Examination (Advanced)",
+    "level": "National",
+    "conductingBody": "IITs (Joint Admission Board)",
+    "mode": "Online CBT",
+    "tentativeDate": "May 2024",
+    "eligibility": "Top 2.5 Lakh rank holders in JEE Main. Passed 10+2 with 75%.",
+    "examFormat": {
+      "subjects": "Physics, Chemistry, Mathematics (Higher Difficulty)",
+      "duration": "Two Papers (3 Hours Each)",
+      "questions": "Variable (Multiple choice, Numerical, Match, Comprehension)"
+    },
+    "officialLink": "https://jeeadv.ac.in/",
+    "icon": "fa-building-columns"
+  },
+  {
+    "id": 3,
+    "name": "BITSAT",
+    "fullForm": "Birla Institute of Technology and Science Admission Test",
+    "level": "University",
+    "conductingBody": "BITS Pilani",
+    "mode": "Online CBT",
+    "tentativeDate": "May / June 2024",
+    "eligibility": "Passed 10+2 with PCM. Min 75% aggregate and 60% in each subject.",
+    "examFormat": {
+      "subjects": "Physics, Chemistry, English, Logic, Biology/Maths",
+      "duration": "3 Hours",
+      "questions": "130 MCQs"
+    },
+    "officialLink": "https://www.bitsadmission.com/",
+    "icon": "fa-globe"
+  },
+  {
+    "id": 4,
+    "name": "VITEEE",
+    "fullForm": "VIT Engineering Entrance Examination",
+    "level": "University",
+    "conductingBody": "Vellore Institute of Technology",
+    "mode": "Online CBT",
+    "tentativeDate": "April 2024",
+    "eligibility": "Passed 10+2 with Physics, Chem, Math/Bio. Minimum 60% aggregate.",
+    "examFormat": {
+      "subjects": "Physics, Chem, Math/Bio, English, Aptitude",
+      "duration": "2 Hours 30 Minutes",
+      "questions": "125 MCQs"
+    },
+    "officialLink": "https://viteee.vit.ac.in/",
+    "icon": "fa-vial"
+  },
+  {
+    "id": 5,
+    "name": "COMEDK UGET",
+    "fullForm": "Consortium of Medical, Engineering and Dental Colleges of Karnataka",
+    "level": "State",
+    "conductingBody": "COMEDK",
+    "mode": "Online CBT",
+    "tentativeDate": "May 2024",
+    "eligibility": "Passed 10+2 with PCM and English. Min 45% aggregate (40% for SC/ST).",
+    "examFormat": {
+      "subjects": "Physics, Chemistry, Mathematics",
+      "duration": "3 Hours",
+      "questions": "180 MCQs (No Negative Marking)"
+    },
+    "officialLink": "https://www.comedk.org/",
+    "icon": "fa-map-location-dot"
+  },
+  {
+    "id": 6,
+    "name": "MHT CET",
+    "fullForm": "Maharashtra Common Entrance Test",
+    "level": "State",
+    "conductingBody": "State CET Cell, Maharashtra",
+    "mode": "Online CBT",
+    "tentativeDate": "April / May 2024",
+    "eligibility": "Passed 10+2 with PCM. Minimum 45% aggregate marks for General Category.",
+    "examFormat": {
+      "subjects": "Physics, Chemistry, Mathematics",
+      "duration": "180 Minutes (90 + 90 Mins)",
+      "questions": "150 Questions"
+    },
+    "officialLink": "https://cetcell.mahacet.org/",
+    "icon": "fa-building-ngo"
+  },
+  {
+    "id": 7,
+    "name": "CUET (UG)",
+    "fullForm": "Common University Entrance Test",
+    "level": "National",
+    "conductingBody": "National Testing Agency (NTA)",
+    "mode": "Hybrid (CBT & Pen-Paper)",
+    "tentativeDate": "May 2024",
+    "eligibility": "Passed 10+2 from a recognized board. (University-specific criteria apply).",
+    "examFormat": {
+      "subjects": "Language, Domain-Specific Subjects (PCM), Gen Test",
+      "duration": "Varies by Subject",
+      "questions": "Varies by Section"
+    },
+    "officialLink": "https://cuet.samarth.ac.in/",
+    "icon": "fa-users-line"
+  },
+  {
+    "id": 8,
+    "name": "TNEA (Counseling)",
+    "fullForm": "Tamil Nadu Engineering Admissions",
+    "level": "State",
+    "conductingBody": "Directorate of Technical Education, TN",
+    "mode": "Online Counseling",
+    "tentativeDate": "May / June (Reg)",
+    "eligibility": "Passed 10+2 with PCM. Admission based purely on 12th Board Marks Cutoff.",
+    "examFormat": {
+      "subjects": "No Entrance Exam - Direct Merit Based",
+      "duration": "N/A",
+      "questions": "N/A"
+    },
+    "officialLink": "https://www.tneaonline.org/",
+    "icon": "fa-file-signature"
+  },
+  {
+    "id": 9,
+    "name": "SRMJEEE",
+    "fullForm": "SRM Joint Engineering Entrance Examination",
+    "level": "University",
+    "conductingBody": "SRM Institute of Science and Technology",
+    "mode": "Online Remote Proctored",
+    "tentativeDate": "April / June 2024",
+    "eligibility": "Passed 10+2 with PCM. Minimum 60% aggregate.",
+    "examFormat": {
+      "subjects": "Physics, Chemistry, Maths, English, Aptitude",
+      "duration": "2 Hours 30 Mins",
+      "questions": "125 Questions"
+    },
+    "officialLink": "https://applications.srmist.edu.in/",
+    "icon": "fa-laptop-code"
+  },
+  {
+    "id": 10,
+    "name": "WBJEE",
+    "fullForm": "West Bengal Joint Entrance Examination",
+    "level": "State",
+    "conductingBody": "WBJEE Board",
+    "mode": "Offline (OMR Based)",
+    "tentativeDate": "April 2024",
+    "eligibility": "Passed 10+2 with PCM. Minimum 45% aggregate marks (General).",
+    "examFormat": {
+      "subjects": "Paper 1: Maths, Paper 2: Physics & Chem",
+      "duration": "Two Papers (2 Hours Each)",
+      "questions": "155 Questions across multiple categories"
+    },
+    "officialLink": "https://wbjeeb.nic.in/",
+    "icon": "fa-paperclip"
+  }
+]

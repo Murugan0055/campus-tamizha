@@ -1,22 +1,102 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import collegesData from '../data/tnCollegeData.json';
+import medicalData from '../data/medicalCollegesData.json';
+import artsScienceData from '../data/artsScienceCollegesData.json';
+import managementData from '../data/managementCollegesData.json';
+import lawData from '../data/lawCollegesData.json';
+import agricultureData from '../data/agricultureCollegesData.json';
+import architectureData from '../data/architectureCollegesData.json';
+import polytechnicData from '../data/polytechnicCollegesData.json';
+import educationData from '../data/educationCollegesData.json';
 import '../assets/css/colleges.css';
 
-const DISTRICTS = ['All', ...new Set(collegesData.map(c => c.district))].sort();
-const TYPES = ['All', ...new Set(collegesData.map(c => c.type))].sort();
+const ALL_COLLEGES = [
+  ...collegesData.map(c => ({ ...c, category: 'Engineering' })),
+  ...medicalData,
+  ...artsScienceData,
+  ...managementData,
+  ...lawData,
+  ...agricultureData,
+  ...architectureData,
+  ...polytechnicData,
+  ...educationData
+];
+
+const DISTRICTS = ['All', ...new Set(ALL_COLLEGES.map(c => c.district))].sort();
+const TYPES = ['All', ...new Set(ALL_COLLEGES.map(c => c.type))].sort();
+const CATEGORIES = ['All', ...new Set(ALL_COLLEGES.map(c => c.category))].sort();
+
+/* ── Custom Dropdown Component ── */
+function CustomDropdown({ options, value, onChange, placeholder, icon }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const handler = (e) => { if (ref.current && !ref.current.contains(e.target)) setIsOpen(false); };
+    document.addEventListener('mousedown', handler);
+    return () => document.removeEventListener('mousedown', handler);
+  }, []);
+
+  const selectedLabel = options.find(o => o.value === value)?.label || placeholder;
+
+  return (
+    <div className="colleges__custom__dropdown" ref={ref}>
+      <button
+        type="button"
+        className={`colleges__dropdown__trigger ${isOpen ? 'open' : ''}`}
+        onClick={() => setIsOpen(!isOpen)}
+      >
+        <div className="colleges__dd__left">
+          {icon && <i className={icon}></i>}
+          <span>{selectedLabel}</span>
+        </div>
+        <svg className={`colleges__dd__arrow ${isOpen ? 'rotated' : ''}`} width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      </button>
+      <AnimatePresence>
+        {isOpen && (
+          <motion.ul
+            className="colleges__dropdown__menu"
+            initial={{ opacity: 0, y: -8, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -8, scale: 0.96 }}
+            transition={{ duration: 0.2 }}
+          >
+            {options.map(opt => (
+              <li
+                key={opt.value}
+                className={`colleges__dropdown__item ${value === opt.value ? 'active' : ''}`}
+                onClick={() => { onChange(opt.value); setIsOpen(false); }}
+              >
+                <span>{opt.label}</span>
+                {value === opt.value && (
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                )}
+              </li>
+            ))}
+          </motion.ul>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
 
 export default function Colleges() {
   const [search, setSearch] = useState('');
   const [district, setDistrict] = useState('All');
   const [type, setType] = useState('All');
+  const [category, setCategory] = useState('All');
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
   const filtered = useMemo(() => {
-    let list = [...collegesData];
+    let list = [...ALL_COLLEGES];
 
     // Search
     if (search.trim()) {
@@ -36,14 +116,19 @@ export default function Colleges() {
     if (type !== 'All') {
       list = list.filter(c => c.type === type);
     }
+    
+    // Category Filter
+    if (category !== 'All') {
+      list = list.filter(c => c.category === category);
+    }
 
     // Default sorting by Rank (assuming rank 1 is highest/best)
-    list.sort((a, b) => a.rank - b.rank);
+    list.sort((a, b) => (a.rank || 999) - (b.rank || 999));
 
     return list;
-  }, [search, district, type]);
+  }, [search, district, type, category]);
 
-  const topRankedCount = collegesData.filter(c => c.naac === 'A++' || c.naac === 'A+').length;
+  const topRankedCount = ALL_COLLEGES.filter(c => c.naac === 'A++' || c.naac === 'A+' || c.naac === 'A').length;
 
   return (
     <div className="colleges__page">
@@ -69,7 +154,7 @@ export default function Colleges() {
                 Top Institutions
               </span>
               <h1>Discover the <span className="colleges__gradient__text">Best Colleges</span></h1>
-              <p>Explore {collegesData.length}+ leading universities and colleges across Tamil Nadu. Find the perfect campus for your future.</p>
+              <p>Explore {ALL_COLLEGES.length}+ leading universities and colleges across Tamil Nadu. Find the perfect campus for your future.</p>
 
               {/* Search Bar */}
               <div className="colleges__search__wrap">
@@ -90,7 +175,7 @@ export default function Colleges() {
               {/* Stats */}
               <div className="colleges__hero__stats">
                 <div className="colleges__hero__stat">
-                  <span className="colleges__hero__stat__num">{collegesData.length}+</span>
+                  <span className="colleges__hero__stat__num">{ALL_COLLEGES.length}+</span>
                   <span className="colleges__hero__stat__label">Colleges</span>
                 </div>
                 <div className="colleges__hero__stat__divider"></div>
@@ -148,20 +233,38 @@ export default function Colleges() {
           {/* ── Toolbar ── */}
           <div className="colleges__toolbar">
             <div className="colleges__toolbar__left">
-              Showing <strong>{filtered.length}</strong> of {collegesData.length} colleges
+              Showing <strong>{filtered.length}</strong> of {ALL_COLLEGES.length} colleges
             </div>
             <div className="colleges__toolbar__right">
               <div className="colleges__filter__group">
-                <label>District:</label>
-                <select value={district} onChange={e => setDistrict(e.target.value)}>
-                  {DISTRICTS.map(d => <option key={d} value={d}>{d}</option>)}
-                </select>
+                <label>Category</label>
+                <CustomDropdown 
+                  options={CATEGORIES.map(c => ({value: c, label: c === 'All' ? 'All Categories' : c}))}
+                  value={category}
+                  onChange={setCategory}
+                  placeholder="Category"
+                  icon="fa-solid fa-layer-group"
+                />
               </div>
               <div className="colleges__filter__group">
-                <label>Institution:</label>
-                <select value={type} onChange={e => setType(e.target.value)}>
-                  {TYPES.map(t => <option key={t} value={t}>{t}</option>)}
-                </select>
+                <label>District</label>
+                <CustomDropdown 
+                  options={DISTRICTS.map(d => ({value: d, label: d === 'All' ? 'All Districts' : d}))}
+                  value={district}
+                  onChange={setDistrict}
+                  placeholder="District"
+                  icon="fa-solid fa-map-location-dot"
+                />
+              </div>
+              <div className="colleges__filter__group">
+                <label>Institution Type</label>
+                <CustomDropdown 
+                  options={TYPES.map(t => ({value: t, label: t === 'All' ? 'All Types' : t}))}
+                  value={type}
+                  onChange={setType}
+                  placeholder="Institution Type"
+                  icon="fa-solid fa-building"
+                />
               </div>
             </div>
           </div>
@@ -185,12 +288,12 @@ export default function Colleges() {
                     <div className="colleges__card__img">
                       <img src={college.image} alt={college.name} loading="lazy" />
                       <div className="colleges__card__badges">
-                        {college.naac && (
+                        {college.naac && college.naac !== 'N/A' && college.naac !== 'Not Accredited' && (
                           <span className="colleges__badge__naac" title="NAAC Accreditation">
                             NAAC {college.naac}
                           </span>
                         )}
-                        <span className="colleges__badge__type">{college.type}</span>
+                        <span className="colleges__badge__type">{college.category}</span>
                       </div>
                     </div>
 

@@ -1,0 +1,2181 @@
+[
+  {
+    "id": 2000,
+    "name": "PSGR Krishnammal College for Women",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 7,
+    "nirfRank2025": 9,
+    "established": "1963",
+    "category": "Arts & Science",
+    "website": "https://www.psgrkcw.ac.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.71,
+    "genderType": "Women",
+    "totalIntake": 2200,
+    "campus": "10.5 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "95%"
+      },
+      "B.Com": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "93%"
+      },
+      "BCA": {
+        "Cutoff": "92%"
+      },
+      "BBA": {
+        "Cutoff": "90%"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.50 LPA",
+      "highestPackage": "26 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "Zoho"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,500/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹50,000/year"
+    },
+    "facilities": [
+      "Digital Library",
+      "Women's Hostel",
+      "Sports Complex",
+      "Research Labs",
+      "Placement Cell",
+      "Smart Classrooms"
+    ],
+    "notes": "Ranked #7 (NIRF 2024) & #9 (NIRF 2025) among all colleges in India. NAAC A++ (CGPA 3.71). Women-only college under GRG Trust. College of Excellence by UGC. DBT Star College."
+  },
+  {
+    "id": 2001,
+    "name": "Loyola College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 8,
+    "nirfRank2025": 14,
+    "established": "1925",
+    "category": "Arts & Science",
+    "website": "https://www.loyolacollege.edu/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.7,
+    "genderType": "Co-Education",
+    "totalIntake": 3000,
+    "campus": "99 Acres",
+    "fields": {
+      "B.Com": {
+        "Cutoff": "98%"
+      },
+      "B.Sc Visual Communication": {
+        "Cutoff": "90%"
+      },
+      "B.A. Economics": {
+        "Cutoff": "95%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "96%"
+      }
+    },
+    "placements": {
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "21 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Deloitte",
+        "Goldman Sachs",
+        "EY",
+        "Cognizant",
+        "TCS"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹15,000/year",
+      "managementQuota": "₹55,000/year",
+      "hostelFees": "₹80,000/year"
+    },
+    "facilities": [
+      "Cricket Ground",
+      "Hostel",
+      "Digital Library",
+      "Media Centers",
+      "Chapel",
+      "Labs"
+    ],
+    "notes": "Ranked #8 (NIRF 2024). NAAC A++ (CGPA 3.70) — highest-rated Arts & Science college in Tamil Nadu. Catholic Minority institution established by Jesuits in 1925."
+  },
+  {
+    "id": 2002,
+    "name": "PSG College of Arts and Science",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 11,
+    "nirfRank2025": 10,
+    "established": "1947",
+    "category": "Arts & Science",
+    "website": "https://www.psgcas.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.68,
+    "genderType": "Co-Education",
+    "totalIntake": 4000,
+    "campus": "28 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "97%"
+      },
+      "B.Com": {
+        "Cutoff": "96%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "95%"
+      },
+      "BCA": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "93%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.83 LPA",
+      "highestPackage": "27.25 LPA",
+      "placementPercentage": "85-90%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "Zoho",
+        "Capgemini"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹7,000/year",
+      "managementQuota": "₹35,000/year",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "Digital Library",
+      "Sports Complex",
+      "Hostel",
+      "Labs",
+      "Placement Cell",
+      "NSS & NCC"
+    ],
+    "notes": "Ranked #11 (NIRF 2024), #10 (NIRF 2025). NAAC A++ 4th Cycle. College with Potential for Excellence (UGC). DBT Star College. 87+ departments across 29 disciplines."
+  },
+  {
+    "id": 2003,
+    "name": "Presidency College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government (Autonomous)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 13,
+    "nirfRank2025": 15,
+    "established": "1840",
+    "category": "Arts & Science",
+    "website": "https://www.presidencychennai.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "B+",
+    "naacScore": 2.9,
+    "genderType": "Co-Education",
+    "totalIntake": 3500,
+    "campus": "20 Acres",
+    "fields": {
+      "B.A. History": {
+        "Cutoff": "92%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "95%"
+      },
+      "B.Com": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "96%"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.80 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "60%",
+      "topRecruiters": [
+        "Infosys",
+        "TCS",
+        "Wipro",
+        "Accenture",
+        "HCL",
+        "Deloitte"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹3,900/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Central Library",
+      "Sports Ground",
+      "Hostels",
+      "Science Labs",
+      "Auditorium"
+    ],
+    "notes": "One of India's oldest colleges (est. 1840). Government institution ranked #13 (NIRF 2024). Highly affordable fees. 264 UG and 176 PG students placed in 2024."
+  },
+  {
+    "id": 2004,
+    "name": "Madras Christian College (MCC)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 14,
+    "nirfRank2025": 16,
+    "established": "1837",
+    "category": "Arts & Science",
+    "website": "https://mcc.edu.in/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.5,
+    "genderType": "Co-Education",
+    "totalIntake": 2500,
+    "campus": "365 Acres",
+    "fields": {
+      "B.Com": {
+        "Cutoff": "97%"
+      },
+      "B.A. English": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Statistics": {
+        "Cutoff": "95%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "93%"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.5 LPA",
+      "highestPackage": "15 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Accenture",
+        "Wipro",
+        "Deloitte"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹18,000/year",
+      "managementQuota": "₹45,000/year",
+      "hostelFees": "₹60,000/year"
+    },
+    "facilities": [
+      "Wooded Campus",
+      "Sports Complex",
+      "Library",
+      "Hostels",
+      "Chapel",
+      "Research Park"
+    ],
+    "notes": "Oldest existing college in Tamil Nadu (est. 1837). Sprawling 365-acre campus known for academic excellence, biodiversity, and heritage."
+  },
+  {
+    "id": 2005,
+    "name": "Thiagarajar College",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Madurai Kamaraj University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 15,
+    "nirfRank2025": 18,
+    "established": "1949",
+    "category": "Arts & Science",
+    "website": "https://www.thiagarajar.ac.in/",
+    "image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.56,
+    "genderType": "Co-Education",
+    "totalIntake": 2800,
+    "campus": "30 Acres",
+    "fields": {
+      "B.Com": {
+        "Cutoff": "95%"
+      },
+      "BBA": {
+        "Cutoff": "93%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "92%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "94%"
+      },
+      "BCA": {
+        "Cutoff": "91%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Accenture",
+        "Capgemini",
+        "Schneider Electric",
+        "HDFC Bank",
+        "TCS"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹10,000/year",
+      "managementQuota": "₹40,000/year",
+      "hostelFees": "₹45,000/year"
+    },
+    "facilities": [
+      "Boys & Girls Hostels",
+      "Library",
+      "Sports Ground",
+      "Auditorium",
+      "Labs"
+    ],
+    "notes": "Ranked #15 (NIRF 2024). NAAC A++ (4th Cycle). Autonomous since 1987. Managed by Kalaithanthai Karumuttu Thiagarajan Chettiar Memorial Trust. 79 courses offered."
+  },
+  {
+    "id": 2006,
+    "name": "V.O. Chidambaram College",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Government (Aided)",
+    "affiliation": "Manonmaniam Sundaranar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 28,
+    "nirfRank2025": 32,
+    "established": "1951",
+    "category": "Arts & Science",
+    "website": "https://www.vocc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.45,
+    "genderType": "Co-Education",
+    "totalIntake": 2000,
+    "campus": "25 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "92%"
+      },
+      "B.Com": {
+        "Cutoff": "93%"
+      },
+      "B.A. Economics": {
+        "Cutoff": "90%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "91%"
+      },
+      "BBA": {
+        "Cutoff": "89%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹4,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Sports Ground",
+      "Labs",
+      "Auditorium",
+      "Computer Center"
+    ],
+    "notes": "Ranked #28 (NIRF 2024). Named after national freedom fighter V.O. Chidambaram Pillai. Government-aided college with 44 courses across 8 streams."
+  },
+  {
+    "id": 2007,
+    "name": "Stella Maris College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 30,
+    "nirfRank2025": 41,
+    "established": "1947",
+    "category": "Arts & Science",
+    "website": "https://stellamariscollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.68,
+    "genderType": "Women",
+    "totalIntake": 2000,
+    "campus": "15 Acres",
+    "fields": {
+      "B.A. English": {
+        "Cutoff": "95%"
+      },
+      "B.Com": {
+        "Cutoff": "96%"
+      },
+      "B.Sc Psychology": {
+        "Cutoff": "93%"
+      },
+      "BCA": {
+        "Cutoff": "91%"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Sutherland",
+        "Verizon",
+        "Goldman Sachs",
+        "EY",
+        "Wipro",
+        "Cognizant",
+        "TNQ"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹2,400/year",
+      "managementQuota": "₹75,000/year",
+      "hostelFees": "₹65,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Women's Hostel",
+      "Sports Facilities",
+      "Research Labs",
+      "Auditorium",
+      "Chapel"
+    ],
+    "notes": "Premier women-only Catholic college est. 1947 by Franciscan Missionaries of Mary. Ranked #30 (NIRF 2024). NAAC A+ (CGPA 3.68). 44 courses across 11 streams."
+  },
+  {
+    "id": 2008,
+    "name": "Bishop Heber College",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathidasan University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 33,
+    "nirfRank2025": 38,
+    "established": "1966",
+    "category": "Arts & Science",
+    "website": "https://www.bhc.edu.in/",
+    "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.58,
+    "genderType": "Co-Education",
+    "totalIntake": 3000,
+    "campus": "60 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "95%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "93%"
+      },
+      "B.Com": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "92%"
+      },
+      "B.Sc Biotechnology": {
+        "Cutoff": "91%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.16 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "Amazon",
+        "Cognizant",
+        "Infosys",
+        "Accenture",
+        "Wipro"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹20,240/year",
+      "managementQuota": "₹84,110/year",
+      "hostelFees": "₹50,000/year"
+    },
+    "facilities": [
+      "Boys & Girls Hostels",
+      "Sports Ground",
+      "Digital Library",
+      "Science Labs",
+      "Auditorium",
+      "Gym"
+    ],
+    "notes": "Ranked #33 (NIRF 2024). NAAC A++ (CGPA 3.58). Offers 65+ courses across Science, Commerce, Arts, Management and Computer Applications. UGC & AICTE approved."
+  },
+  {
+    "id": 2009,
+    "name": "St. Xavier's College, Palayamkottai",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Manonmaniam Sundaranar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 36,
+    "nirfRank2025": 43,
+    "established": "1923",
+    "category": "Arts & Science",
+    "website": "https://www.xavierscollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.52,
+    "genderType": "Co-Education",
+    "totalIntake": 2200,
+    "campus": "40 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "90%"
+      },
+      "B.Com": {
+        "Cutoff": "91%"
+      },
+      "B.A. English": {
+        "Cutoff": "89%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "92%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Infosys",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹30,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys & Girls Hostels",
+      "Sports Ground",
+      "Science Labs",
+      "Chapel",
+      "Auditorium"
+    ],
+    "notes": "Ranked #36 (NIRF 2024). NAAC A+ accredited Jesuit college established in 1923. One of the oldest colleges in South Tamil Nadu. UGC College with Potential for Excellence."
+  },
+  {
+    "id": 2010,
+    "name": "Sri Krishna Arts and Science College (SKASC)",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Self-Financed)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 37,
+    "nirfRank2025": 40,
+    "established": "2010",
+    "category": "Arts & Science",
+    "website": "https://skasc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1568792923760-d70635a89fdc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.49,
+    "genderType": "Co-Education",
+    "totalIntake": 3200,
+    "campus": "22 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "93%"
+      },
+      "B.Com CA": {
+        "Cutoff": "92%"
+      },
+      "BCA": {
+        "Cutoff": "91%"
+      },
+      "B.Sc Data Science": {
+        "Cutoff": "94%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "HCL",
+        "Zoho",
+        "Capgemini"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹20,000/year",
+      "managementQuota": "₹50,000/year",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "Smart Classrooms",
+      "Hostel",
+      "Library",
+      "Sports Complex",
+      "Placement Cell",
+      "Innovation Center"
+    ],
+    "notes": "Ranked #37 (NIRF 2024), #33 (NIRF 2023). NAAC A+ accredited. Notable for strong IT and computer science programs. Active industry-academia tie-ups."
+  },
+  {
+    "id": 2011,
+    "name": "Holy Cross College",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathidasan University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 41,
+    "nirfRank2025": 41,
+    "established": "1923",
+    "category": "Arts & Science",
+    "website": "https://www.hcctrichy.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.75,
+    "genderType": "Women",
+    "totalIntake": 2500,
+    "campus": "20 Acres",
+    "fields": {
+      "B.Sc Bioinformatics": {
+        "Cutoff": "90%"
+      },
+      "B.Sc Biotechnology": {
+        "Cutoff": "91%"
+      },
+      "B.Com": {
+        "Cutoff": "92%"
+      },
+      "BCA": {
+        "Cutoff": "89%"
+      },
+      "B.A. English": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.40 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Wipro",
+        "TCS",
+        "IBM",
+        "HCL",
+        "Capgemini",
+        "Ramco"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹26,085/year",
+      "managementQuota": "₹86,940/year",
+      "hostelFees": "₹48,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Women's Hostel",
+      "Sports Facilities",
+      "Research Labs",
+      "Medical Facility",
+      "Chapel"
+    ],
+    "notes": "Ranked #41 (NIRF 2024 & 2025). NAAC A++ (CGPA 3.75 — highest among Tamil Nadu women's colleges). UGC College with Potential for Excellence. Est. 1923 by Sisters of the Cross."
+  },
+  {
+    "id": 2012,
+    "name": "Nesamony Memorial Christian College",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Manonmaniam Sundaranar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 42,
+    "nirfRank2025": 48,
+    "established": "1964",
+    "category": "Arts & Science",
+    "website": "https://www.nmcc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.47,
+    "genderType": "Co-Education",
+    "totalIntake": 1800,
+    "campus": "18 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "88%"
+      },
+      "B.Com": {
+        "Cutoff": "89%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "87%"
+      },
+      "B.A. English": {
+        "Cutoff": "86%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹28,000/year",
+      "hostelFees": "₹38,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Auditorium",
+      "Chapel"
+    ],
+    "notes": "Ranked #42 (NIRF 2024). Located in Marthandam, Kanyakumari district. NAAC A+ accredited. Named after martyr pastor Nesamony. UGC recognized institution."
+  },
+  {
+    "id": 2013,
+    "name": "Dhanalakshmi Srinivasan College of Arts and Science for Women",
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "type": "Private (Self-Financed)",
+    "affiliation": "Bharathidasan University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 44,
+    "nirfRank2025": 50,
+    "established": "2007",
+    "category": "Arts & Science",
+    "website": "https://www.dscaswomen.ac.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.44,
+    "genderType": "Women",
+    "totalIntake": 2000,
+    "campus": "15 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "88%"
+      },
+      "B.Com": {
+        "Cutoff": "89%"
+      },
+      "BCA": {
+        "Cutoff": "87%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "86%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹18,000/year",
+      "managementQuota": "₹45,000/year",
+      "hostelFees": "₹42,000/year"
+    },
+    "facilities": [
+      "Women's Hostel",
+      "Library",
+      "Labs",
+      "Sports Facilities",
+      "Smart Classrooms"
+    ],
+    "notes": "Ranked #44 (NIRF 2024). Women-only college. NAAC A+ accredited. Part of Dhanalakshmi Srinivasan Group of Institutions. Strong focus on science and IT courses."
+  },
+  {
+    "id": 2014,
+    "name": "Sacred Heart College",
+    "district": "Tirupattur",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Thiruvalluvar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 47,
+    "nirfRank2025": 47,
+    "established": "1951",
+    "category": "Arts & Science",
+    "website": "https://shctpt.edu/",
+    "image": "https://images.unsplash.com/photo-1568792923760-d70635a89fdc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.53,
+    "genderType": "Co-Education",
+    "totalIntake": 1500,
+    "campus": "30 Acres",
+    "fields": {
+      "B.Sc Chemistry": {
+        "Cutoff": "88%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "87%"
+      },
+      "B.Com": {
+        "Cutoff": "89%"
+      },
+      "BCA": {
+        "Cutoff": "86%"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.92 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "60%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹66,300/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Chapel",
+      "Auditorium"
+    ],
+    "notes": "Ranked #47 (NIRF 2024). NAAC A++ (CGPA 3.53, 5th Cycle). Recognized as 'Best College of the University' by Thiruvalluvar University. Salesian Catholic institution."
+  },
+  {
+    "id": 2015,
+    "name": "Kongunadu Arts and Science College",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 52,
+    "nirfRank2025": 55,
+    "established": "1972",
+    "category": "Arts & Science",
+    "website": "https://kasc.edu.in/",
+    "image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.48,
+    "genderType": "Co-Education",
+    "totalIntake": 2800,
+    "campus": "25 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "92%"
+      },
+      "B.Com": {
+        "Cutoff": "91%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "90%"
+      },
+      "BCA": {
+        "Cutoff": "89%"
+      },
+      "B.Sc Biotechnology": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "HCL",
+        "Wipro",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹30,000/year",
+      "hostelFees": "₹45,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Facilities",
+      "Labs",
+      "Placement Cell"
+    ],
+    "notes": "Ranked #52 (NIRF 2024). NAAC A+ (4th Cycle). College of Excellence by UGC. Strong research output with DST-FIST and DBT-Star College recognition."
+  },
+  {
+    "id": 2016,
+    "name": "The American College",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Madurai Kamaraj University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 54,
+    "nirfRank2025": 57,
+    "established": "1881",
+    "category": "Arts & Science",
+    "website": "https://www.americancollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.45,
+    "genderType": "Co-Education",
+    "totalIntake": 2200,
+    "campus": "50 Acres",
+    "fields": {
+      "B.A. English": {
+        "Cutoff": "90%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "91%"
+      },
+      "B.Com": {
+        "Cutoff": "92%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "89%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹10,000/year",
+      "managementQuota": "₹35,000/year",
+      "hostelFees": "₹42,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys & Girls Hostels",
+      "Cricket Ground",
+      "Science Labs",
+      "Chapel",
+      "Auditorium"
+    ],
+    "notes": "Ranked #54 (NIRF 2024). One of the oldest colleges in Tamil Nadu (est. 1881). Protestant Christian institution. NAAC A+ accredited. 50-acre heritage campus in Madurai."
+  },
+  {
+    "id": 2017,
+    "name": "Sri Ramakrishna College of Arts and Science",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Self-Financed)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 56,
+    "nirfRank2025": 60,
+    "established": "1994",
+    "category": "Arts & Science",
+    "website": "https://www.srcas.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.46,
+    "genderType": "Co-Education",
+    "totalIntake": 3000,
+    "campus": "20 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "90%"
+      },
+      "B.Com": {
+        "Cutoff": "91%"
+      },
+      "BCA": {
+        "Cutoff": "89%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "HCL",
+        "Zoho"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹15,000/year",
+      "managementQuota": "₹45,000/year",
+      "hostelFees": "₹48,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Complex",
+      "Labs",
+      "Placement Cell",
+      "Smart Classrooms"
+    ],
+    "notes": "Ranked #56 (NIRF 2024). NAAC A+ accredited. Under SNR Sons Charitable Trust. Strong IT and computer science programs. Well-equipped labs and placement support."
+  },
+  {
+    "id": 2018,
+    "name": "Jamal Mohamed College",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathidasan University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 59,
+    "nirfRank2025": 65,
+    "established": "1951",
+    "category": "Arts & Science",
+    "website": "https://www.jmc.edu/",
+    "image": "https://images.unsplash.com/photo-1568792923760-d70635a89fdc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.52,
+    "genderType": "Co-Education",
+    "totalIntake": 2500,
+    "campus": "35 Acres",
+    "fields": {
+      "B.Com": {
+        "Cutoff": "91%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "90%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "89%"
+      },
+      "B.A. Economics": {
+        "Cutoff": "88%"
+      },
+      "BCA": {
+        "Cutoff": "87%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "9 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "Infosys",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹32,000/year",
+      "hostelFees": "₹42,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys & Girls Hostels",
+      "Sports Ground",
+      "Science Labs",
+      "Mosque",
+      "Auditorium"
+    ],
+    "notes": "Ranked #59 (NIRF 2024). One of the top minority institutions in Tamil Nadu. Est. 1951. NAAC A+ accredited. UGC College with Potential for Excellence (CPE)."
+  },
+  {
+    "id": 2019,
+    "name": "Ayya Nadar Janaki Ammal College (ANJAC)",
+    "district": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Madurai Kamaraj University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 63,
+    "nirfRank2025": 72,
+    "established": "1963",
+    "category": "Arts & Science",
+    "website": "https://www.anjac.ac.in/",
+    "image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.35,
+    "genderType": "Co-Education",
+    "totalIntake": 2500,
+    "campus": "35 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "88%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "87%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "89%"
+      },
+      "B.Com": {
+        "Cutoff": "90%"
+      },
+      "B.A. Economics": {
+        "Cutoff": "86%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.17 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "60%",
+      "topRecruiters": [
+        "Tamil Nadu Mercantile Bank",
+        "Cognizant",
+        "TCS",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,006/year",
+      "managementQuota": "₹26,000/year",
+      "hostelFees": "₹50,000/year"
+    },
+    "facilities": [
+      "Boys & Girls Hostels",
+      "Library",
+      "Sports Ground",
+      "Gym",
+      "Auditorium",
+      "Medical Facility"
+    ],
+    "notes": "Ranked #63 (NIRF 2024). NAAC 'A' grade. UGC College of Excellence. Offers 85 courses. One of the most affordable colleges in South Tamil Nadu (BA fees ~₹1,006/year)."
+  },
+  {
+    "id": 2020,
+    "name": "Women's Christian College (WCC)",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 67,
+    "nirfRank2025": 75,
+    "established": "1915",
+    "category": "Arts & Science",
+    "website": "https://www.wcc.edu.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.32,
+    "genderType": "Women",
+    "totalIntake": 1800,
+    "campus": "18 Acres",
+    "fields": {
+      "B.A. English": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Psychology": {
+        "Cutoff": "93%"
+      },
+      "B.Com": {
+        "Cutoff": "95%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "92%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.5 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "70%",
+      "topRecruiters": [
+        "Deloitte",
+        "EY",
+        "TCS",
+        "Cognizant",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹10,000/year",
+      "managementQuota": "₹40,000/year",
+      "hostelFees": "₹55,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Chapel",
+      "Auditorium"
+    ],
+    "notes": "Ranked #67 (NIRF 2024). One of Chennai's oldest women's colleges (est. 1915). Affiliated to University of Madras. NAAC 'A' accredited. Strong humanities & science programs."
+  },
+  {
+    "id": 2021,
+    "name": "Government Arts College",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 67,
+    "nirfRank2025": 72,
+    "established": "1945",
+    "category": "Arts & Science",
+    "website": "https://www.gaccoimbatore.ac.in/",
+    "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.4,
+    "genderType": "Co-Education",
+    "totalIntake": 2500,
+    "campus": "30 Acres",
+    "fields": {
+      "B.A. History": {
+        "Cutoff": "88%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "90%"
+      },
+      "B.Com": {
+        "Cutoff": "91%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "89%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.0 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "55%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹2,000/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹25,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Auditorium"
+    ],
+    "notes": "Ranked #67 (NIRF 2024). Government college with highly affordable fees. NAAC A+ accredited. One of the top government Arts & Science colleges in Tamil Nadu."
+  },
+  {
+    "id": 2022,
+    "name": "Queen Mary's College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 71,
+    "nirfRank2025": 62,
+    "established": "1914",
+    "category": "Arts & Science",
+    "website": "https://www.qmc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.3,
+    "genderType": "Women",
+    "totalIntake": 2000,
+    "campus": "12 Acres",
+    "fields": {
+      "B.A. English": {
+        "Cutoff": "92%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "91%"
+      },
+      "B.Com": {
+        "Cutoff": "93%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "89%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.2 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "58%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹22,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Women's Hostel",
+      "Sports Ground",
+      "Labs",
+      "Auditorium",
+      "NCC"
+    ],
+    "notes": "Ranked #71 (NIRF 2024). Government women's college est. 1914. Among the oldest women's colleges in Tamil Nadu. Very affordable fees. NAAC 'A' accredited."
+  },
+  {
+    "id": 2023,
+    "name": "Madras School of Social Work",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 73,
+    "nirfRank2025": 55,
+    "established": "1952",
+    "category": "Arts & Science",
+    "website": "https://www.mssw.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.45,
+    "genderType": "Co-Education",
+    "totalIntake": 800,
+    "campus": "6 Acres",
+    "fields": {
+      "BSW": {
+        "Cutoff": "88%"
+      },
+      "BA HRM": {
+        "Cutoff": "87%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.0 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "72%",
+      "topRecruiters": [
+        "NGOs",
+        "Government Departments",
+        "Corporate CSR",
+        "UN Agencies",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹45,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Field Work Centers",
+      "Community Labs",
+      "Auditorium"
+    ],
+    "notes": "Ranked #73 (NIRF 2024). NAAC A+ accredited. Premier institution for Social Work education in Tamil Nadu. Pioneering institution since 1952 for social science education."
+  },
+  {
+    "id": 2024,
+    "name": "Dr. N.G.P. Arts and Science College",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Self-Financed)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 75,
+    "nirfRank2025": 80,
+    "established": "2006",
+    "category": "Arts & Science",
+    "website": "https://www.drngpasc.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.42,
+    "genderType": "Co-Education",
+    "totalIntake": 3000,
+    "campus": "12 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "88%"
+      },
+      "B.Com": {
+        "Cutoff": "89%"
+      },
+      "BCA": {
+        "Cutoff": "87%"
+      },
+      "B.Sc Data Science": {
+        "Cutoff": "90%"
+      }
+    },
+    "placements": {
+      "averagePackage": "3.2 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "HCL",
+        "Zoho",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹20,000/year",
+      "managementQuota": "₹55,000/year",
+      "hostelFees": "₹50,000/year"
+    },
+    "facilities": [
+      "Smart Classrooms",
+      "Hostel",
+      "Library",
+      "Sports Complex",
+      "Placement Cell",
+      "Labs"
+    ],
+    "notes": "Ranked #75 (NIRF 2024). NAAC A+ accredited. Named after Dr. N.G.P. Trust. Modern campus. Strong in IT, Computer Science, and Data Science programs."
+  },
+  {
+    "id": 2025,
+    "name": "Alagappa Government Arts College",
+    "district": "Karaikudi",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Alagappa University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 76,
+    "nirfRank2025": 82,
+    "established": "1952",
+    "category": "Arts & Science",
+    "website": "https://www.agac.ac.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.28,
+    "genderType": "Co-Education",
+    "totalIntake": 2000,
+    "campus": "22 Acres",
+    "fields": {
+      "B.A. Tamil": {
+        "Cutoff": "86%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "88%"
+      },
+      "B.Com": {
+        "Cutoff": "87%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "89%"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "50%",
+      "topRecruiters": [
+        "Government Departments",
+        "TCS",
+        "HCL",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,800/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹20,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Auditorium"
+    ],
+    "notes": "Ranked #76 (NIRF 2024). Government college in the Chettinad region. NAAC 'A' accredited. Very affordable fees. Named after philanthropist Dr. Alagappa Chettiar."
+  },
+  {
+    "id": 2026,
+    "name": "A.P.C. Mahalaxmi College for Women",
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Manonmaniam Sundaranar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 78,
+    "nirfRank2025": 86,
+    "established": "1974",
+    "category": "Arts & Science",
+    "website": "https://www.apcmahalaxmi.ac.in/",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.44,
+    "genderType": "Women",
+    "totalIntake": 1500,
+    "campus": "12 Acres",
+    "fields": {
+      "B.Com": {
+        "Cutoff": "88%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "87%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "86%"
+      },
+      "B.A. English": {
+        "Cutoff": "85%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.2 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "62%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹6,000/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Women's Hostel",
+      "Sports Ground",
+      "Labs",
+      "Auditorium"
+    ],
+    "notes": "Ranked #78 (NIRF 2024). Women-only college in Thoothukudi. NAAC A+ accredited. Established by A.P.C. Trust. Focus on affordable quality education for women in southern TN."
+  },
+  {
+    "id": 2027,
+    "name": "Ethiraj College for Women",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 79,
+    "nirfRank2025": 64,
+    "established": "1948",
+    "category": "Arts & Science",
+    "website": "https://ethirajcollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.42,
+    "genderType": "Women",
+    "totalIntake": 2500,
+    "campus": "9 Acres",
+    "fields": {
+      "B.A. English": {
+        "Cutoff": "93%"
+      },
+      "B.Com": {
+        "Cutoff": "94%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "92%"
+      },
+      "BCA": {
+        "Cutoff": "90%"
+      },
+      "BBA": {
+        "Cutoff": "91%"
+      }
+    },
+    "placements": {
+      "averagePackage": "4.0 LPA",
+      "highestPackage": "12 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "Deloitte",
+        "EY",
+        "Wipro",
+        "HCL",
+        "Barclays",
+        "Cognizant"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹12,000/year",
+      "managementQuota": "₹50,000/year",
+      "hostelFees": "₹58,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Women's Hostel",
+      "Sports Facilities",
+      "Research Labs",
+      "Computer Labs",
+      "Auditorium"
+    ],
+    "notes": "Ranked #79 (NIRF 2024), #64 (NIRF 2025). NAAC A+ accredited. Est. 1948 by barrister V.L. Ethiraj. UGC CPE status. 693 UG students placed in 2024. Median package ₹4 LPA."
+  },
+  {
+    "id": 2028,
+    "name": "National College",
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government (Aided)",
+    "affiliation": "Bharathidasan University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 82,
+    "nirfRank2025": 90,
+    "established": "1949",
+    "category": "Arts & Science",
+    "website": "https://www.nationalcollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.61,
+    "genderType": "Co-Education",
+    "totalIntake": 2000,
+    "campus": "20 Acres",
+    "fields": {
+      "B.A. History": {
+        "Cutoff": "87%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "89%"
+      },
+      "B.Com": {
+        "Cutoff": "90%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "60%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "Government Depts"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹5,000/year",
+      "managementQuota": "₹20,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Auditorium",
+      "NCC"
+    ],
+    "notes": "Ranked #82 (NIRF 2024). NAAC A+ (CGPA 3.61). Government-aided college established in 1949. One of the leading colleges in Tiruchirappalli with rich academic tradition."
+  },
+  {
+    "id": 2029,
+    "name": "Sri Ramakrishna Mission Vidyalaya College of Arts and Science",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 82,
+    "nirfRank2025": 88,
+    "established": "1930",
+    "category": "Arts & Science",
+    "website": "https://www.srmvcas.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.5,
+    "genderType": "Co-Education",
+    "totalIntake": 1800,
+    "campus": "20 Acres",
+    "fields": {
+      "B.Sc Mathematics": {
+        "Cutoff": "91%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "90%"
+      },
+      "B.Com": {
+        "Cutoff": "89%"
+      },
+      "B.A. English": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.8 LPA",
+      "highestPackage": "8 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "HCL"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹30,000/year",
+      "hostelFees": "₹40,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Meditation Hall",
+      "Auditorium"
+    ],
+    "notes": "Ranked #82 (NIRF 2024). NAAC A+ accredited. Ramakrishna Mission institution founded in 1930. Values-based education in the Vedanta tradition. UGC approved."
+  },
+  {
+    "id": 2030,
+    "name": "Guru Nanak College",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "University of Madras",
+    "tneaCode": "N/A",
+    "nirfRank2024": 89,
+    "nirfRank2025": null,
+    "established": "1971",
+    "category": "Arts & Science",
+    "website": "https://www.gurunanakcollege.edu.in/",
+    "image": "https://images.unsplash.com/photo-1568792923760-d70635a89fdc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A++",
+    "naacScore": 3.68,
+    "genderType": "Co-Education",
+    "totalIntake": 2800,
+    "campus": "8 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "91%"
+      },
+      "B.Com": {
+        "Cutoff": "92%"
+      },
+      "BCA": {
+        "Cutoff": "90%"
+      },
+      "B.A. English": {
+        "Cutoff": "89%"
+      },
+      "BBA": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.15 LPA",
+      "highestPackage": "10 LPA",
+      "placementPercentage": "68%",
+      "topRecruiters": [
+        "Wipro",
+        "Cognizant",
+        "Infosys",
+        "Accenture",
+        "Byju's"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹25,651/year",
+      "managementQuota": "₹80,000/year",
+      "hostelFees": "₹50,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Computer Labs",
+      "TV Production Lab",
+      "Canteen"
+    ],
+    "notes": "Ranked #89 (NIRF 2024). NAAC A++ (CGPA 3.68). Est. 1971 by Lt. Col. Gill. Top 5 Colleges in Chennai (The Week 2022). 750+ students placed. Two-shift classes (Morning & Evening)."
+  },
+  {
+    "id": 2031,
+    "name": "Dr. S.N.S. Rajalakshmi College of Arts and Science",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Private (Self-Financed)",
+    "affiliation": "Bharathiar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 94,
+    "nirfRank2025": 100,
+    "established": "2007",
+    "category": "Arts & Science",
+    "website": "https://www.dsnras.ac.in/",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.28,
+    "genderType": "Co-Education",
+    "totalIntake": 2500,
+    "campus": "14 Acres",
+    "fields": {
+      "B.Sc Computer Science": {
+        "Cutoff": "87%"
+      },
+      "B.Com": {
+        "Cutoff": "86%"
+      },
+      "BCA": {
+        "Cutoff": "85%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "84%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.5 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "65%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "Infosys"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹18,000/year",
+      "managementQuota": "₹45,000/year",
+      "hostelFees": "₹45,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Facilities",
+      "Labs",
+      "Smart Classrooms"
+    ],
+    "notes": "Ranked #94 (NIRF 2024). NAAC 'A' accredited (CGPA 3.28). Part of SNS Group of Institutions. Focus on IT, Computer Science, and Commerce. Active industry connections."
+  },
+  {
+    "id": 2032,
+    "name": "Virudhunagar Hindu Nadars' Senthikumara Nadar College (VHNSNC)",
+    "district": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Madurai Kamaraj University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 95,
+    "nirfRank2025": null,
+    "established": "1947",
+    "category": "Arts & Science",
+    "website": "https://www.vhnsnc.edu.in/",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.3,
+    "genderType": "Co-Education",
+    "totalIntake": 2200,
+    "campus": "28 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "86%"
+      },
+      "B.Sc Chemistry": {
+        "Cutoff": "85%"
+      },
+      "B.Com": {
+        "Cutoff": "87%"
+      },
+      "B.A. Economics": {
+        "Cutoff": "84%"
+      },
+      "BCA": {
+        "Cutoff": "83%"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.44 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "55%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "Banks",
+        "Government Departments"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹500/year",
+      "managementQuota": "₹15,000/year",
+      "hostelFees": "₹30,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys & Girls Hostels",
+      "Sports Ground",
+      "Labs",
+      "Auditorium"
+    ],
+    "notes": "Ranked #95 (NIRF 2024). NAAC 'A' accredited. Est. 1947. One of the most affordable colleges in Tamil Nadu (BA fees ~₹500/year). 68 courses in 9 disciplines. Aids rural students."
+  },
+  {
+    "id": 2033,
+    "name": "Government Arts College, Kumbakonam",
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "affiliation": "Bharathidasan University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 96,
+    "nirfRank2025": 102,
+    "established": "1867",
+    "category": "Arts & Science",
+    "website": "https://www.gac.kumbakonam.ac.in/",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800",
+    "naac": "A",
+    "naacScore": 3.25,
+    "genderType": "Co-Education",
+    "totalIntake": 1800,
+    "campus": "15 Acres",
+    "fields": {
+      "B.A. History": {
+        "Cutoff": "85%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "87%"
+      },
+      "B.Com": {
+        "Cutoff": "86%"
+      },
+      "B.Sc Physics": {
+        "Cutoff": "88%"
+      }
+    },
+    "placements": {
+      "averagePackage": "1.8 LPA",
+      "highestPackage": "5 LPA",
+      "placementPercentage": "50%",
+      "topRecruiters": [
+        "Government Depts",
+        "TCS",
+        "HCL",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹1,500/year",
+      "managementQuota": "N/A",
+      "hostelFees": "₹18,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports Ground",
+      "Labs",
+      "Museum",
+      "Auditorium"
+    ],
+    "notes": "Ranked #96 (NIRF 2024). One of Tamil Nadu's oldest colleges, est. 1867. Government institution in the temple city of Kumbakonam. NAAC 'A' accredited."
+  },
+  {
+    "id": 2034,
+    "name": "Sadakathullah Appa College",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Manonmaniam Sundaranar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 98,
+    "nirfRank2025": 105,
+    "established": "1969",
+    "category": "Arts & Science",
+    "website": "https://www.sac.ac.in/",
+    "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.4,
+    "genderType": "Co-Education",
+    "totalIntake": 2000,
+    "campus": "30 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "87%"
+      },
+      "B.Com": {
+        "Cutoff": "88%"
+      },
+      "B.A. Arabic": {
+        "Cutoff": "82%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "86%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.2 LPA",
+      "highestPackage": "6 LPA",
+      "placementPercentage": "60%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Government Departments",
+        "Banks"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹7,000/year",
+      "managementQuota": "₹25,000/year",
+      "hostelFees": "₹35,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys & Girls Hostels",
+      "Sports Ground",
+      "Labs",
+      "Mosque",
+      "Auditorium"
+    ],
+    "notes": "Ranked #98 (NIRF 2024). NAAC A+ accredited. One of the top minority institutions in Southern Tamil Nadu. Named after Islamic scholar Sadakathullah Appa. Est. 1969."
+  },
+  {
+    "id": 2035,
+    "name": "Scott Christian College",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "type": "Private (Aided)",
+    "affiliation": "Manonmaniam Sundaranar University",
+    "tneaCode": "N/A",
+    "nirfRank2024": 100,
+    "nirfRank2025": 108,
+    "established": "1895",
+    "category": "Arts & Science",
+    "website": "https://www.scottchristiancollege.ac.in/",
+    "image": "https://images.unsplash.com/photo-1568792923760-d70635a89fdc?auto=format&fit=crop&q=80&w=800",
+    "naac": "A+",
+    "naacScore": 3.42,
+    "genderType": "Co-Education",
+    "totalIntake": 1800,
+    "campus": "25 Acres",
+    "fields": {
+      "B.Sc Physics": {
+        "Cutoff": "88%"
+      },
+      "B.Com": {
+        "Cutoff": "87%"
+      },
+      "B.A. English": {
+        "Cutoff": "86%"
+      },
+      "B.Sc Mathematics": {
+        "Cutoff": "85%"
+      }
+    },
+    "placements": {
+      "averagePackage": "2.3 LPA",
+      "highestPackage": "7 LPA",
+      "placementPercentage": "62%",
+      "topRecruiters": [
+        "TCS",
+        "Wipro",
+        "HCL",
+        "Cognizant",
+        "HDFC Bank"
+      ]
+    },
+    "fees": {
+      "governmentQuota": "₹8,000/year",
+      "managementQuota": "₹28,000/year",
+      "hostelFees": "₹38,000/year"
+    },
+    "facilities": [
+      "Library",
+      "Boys & Girls Hostels",
+      "Sports Ground",
+      "Labs",
+      "Chapel",
+      "Auditorium"
+    ],
+    "notes": "Ranked #100 (NIRF 2024). NAAC A+ accredited. One of the oldest colleges in Kanyakumari (est. 1895). Named after Scottish missionary Alexander Scott. Heritage Protestant institution."
+  }
+]

@@ -15330,7 +15330,7 @@ Dark Mode
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 20px;
+  padding: 100px 20px;
 }
 
 .main-wrapper {
