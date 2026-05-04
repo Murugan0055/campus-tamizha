@@ -1,0 +1,103 @@
+[
+  {
+    "id": "bhm",
+    "name": "BHM",
+    "fullForm": "Bachelor of Hotel Management",
+    "category": "Hotel Management",
+    "icon": "fa-solid fa-hotel",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "NCHM JEE / State-level entrance / Institute merit",
+    "avgFees": "₹50,000 – ₹5,00,000/year",
+    "avgSalary": "₹3 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "Food & Beverage Management",
+      "Front Office Management",
+      "Housekeeping",
+      "Event Management",
+      "Culinary Arts"
+    ],
+    "skills": [
+      "Hospitality Management",
+      "Customer Service",
+      "Food Safety",
+      "Event Planning",
+      "Revenue Management"
+    ],
+    "description": "BHM is a four-year hospitality management degree covering hotel operations, food & beverage management, front office, housekeeping, and event management.",
+    "highlights": [
+      "Booming hospitality and tourism industry",
+      "International job opportunities in luxury hotels",
+      "Opportunities in cruise ships, airlines",
+      "Growing MICE (Meetings, Incentives, Conferences) industry"
+    ],
+    "topColleges": [
+      {
+        "name": "IHM Mumbai (Institute of Hotel Management)",
+        "location": "Mumbai, MH",
+        "fees": "₹90,000/year"
+      },
+      {
+        "name": "IHM Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Welcomgroup Graduate School of Hotel Administration",
+        "location": "Manipal, KA",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "IHM Coimbatore",
+        "location": "Coimbatore, TN",
+        "fees": "₹75,000/year"
+      },
+      {
+        "name": "Amity School of Hospitality",
+        "location": "Noida, UP",
+        "fees": "₹3,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Hotel Manager",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Chef / Executive Chef",
+        "avgSalary": "₹4 – ₹20 LPA"
+      },
+      {
+        "role": "Front Office Manager",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Event Manager",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Food & Beverage Manager",
+        "avgSalary": "₹5 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NCHM JEE",
+      "State HM entrance",
+      "Institute-specific"
+    ],
+    "syllabus": [
+      "Year 1: Food Production, Front Office, Housekeeping, Food & Beverage, Communication",
+      "Year 2: Advanced Culinary Arts, Rooms Division Management, Food Safety, Accounting",
+      "Year 3: Hotel Operations, Event Management, Tourism, Revenue Management",
+      "Year 4: Strategic Hospitality Management, Electives, Industrial Training, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can hotel management graduates work internationally?",
+        "a": "Yes, BHM graduates from top IHMs get excellent opportunities in international hotel chains like Taj, Marriott, Hilton, and IHG."
+      }
+    ]
+  }
+]

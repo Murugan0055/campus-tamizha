@@ -1,0 +1,181 @@
+[
+  {
+    "id": "bjmc",
+    "name": "BJMC",
+    "fullForm": "Bachelor of Journalism and Mass Communication",
+    "category": "Media & Journalism",
+    "icon": "fa-solid fa-newspaper",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "Merit-based / Entrance exams (IIMC, CUET)",
+    "avgFees": "₹20,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Print Journalism",
+      "Broadcast Journalism",
+      "Digital Media",
+      "Public Relations",
+      "Advertising"
+    ],
+    "skills": [
+      "News Writing",
+      "Video Production",
+      "Social Media Management",
+      "Interviewing",
+      "Content Creation"
+    ],
+    "description": "BJMC is a three-year degree program covering journalism, mass communication, digital media, public relations, and advertising. It prepares students for careers in print, broadcast, and digital media.",
+    "highlights": [
+      "Growing digital media industry",
+      "Career in TV, print, OTT platforms",
+      "Public relations and corporate communication roles",
+      "Freelance and content creation opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "IIMC New Delhi",
+        "location": "New Delhi",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Symbiosis Institute of Media",
+        "location": "Pune, MH",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "Loyola College (Journalism)",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "Madras Christian College",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "ACJ (Asian College of Journalism)",
+        "location": "Chennai, TN",
+        "fees": "₹3,50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Journalist / Reporter",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Content Writer / Editor",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "PR Manager",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Digital Marketing Specialist",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "TV Anchor / Producer",
+        "avgSalary": "₹4 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IIMC Entrance",
+      "CUET",
+      "IPU CET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Fundamentals of Journalism, Communication Theory, Print Journalism, Photography",
+      "Year 2: Broadcast Journalism, TV Production, Digital Media, Advertising",
+      "Year 3: Investigative Journalism, PR & Corporate Communication, Internship, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is journalism a good career in India?",
+        "a": "With digital media and OTT platforms growing, journalism offers exciting opportunities in content creation, reporting, and PR."
+      }
+    ]
+  },
+  {
+    "id": "mjmc",
+    "name": "MJMC",
+    "fullForm": "Master of Journalism and Mass Communication",
+    "category": "Media & Journalism",
+    "icon": "fa-solid fa-tv",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "Any Bachelor's degree with minimum 50%",
+    "admissionProcess": "Entrance exam / Merit-based",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Investigative Journalism",
+      "Digital Content Strategy",
+      "Broadcast Journalism",
+      "Media Management"
+    ],
+    "skills": [
+      "Advanced Reporting",
+      "Video Editing",
+      "Data Journalism",
+      "Media Ethics"
+    ],
+    "description": "MJMC is a postgraduate journalism and mass communication program offering specialized training in investigative journalism, digital media, broadcast production, and public relations.",
+    "highlights": [
+      "Advanced specializations in media",
+      "Research and academic opportunities",
+      "Senior editorial and management roles"
+    ],
+    "topColleges": [
+      {
+        "name": "IIMC New Delhi",
+        "location": "New Delhi",
+        "fees": "₹1,20,000/year"
+      },
+      {
+        "name": "ACJ Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹4,00,000/year"
+      },
+      {
+        "name": "Symbiosis Pune",
+        "location": "Pune, MH",
+        "fees": "₹3,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Senior Journalist",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Media Manager",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Content Director",
+        "avgSalary": "₹10 – ₹25 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IIMC Entrance",
+      "CUET PG",
+      "University entrance"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Journalism, Research Methodology, Media Law & Ethics, Digital Journalism",
+      "Year 2: Specialization, Dissertation, Industry Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is MJMC necessary after BJMC?",
+        "a": "Not mandatory, but MJMC offers better senior-level career opportunities and academic paths."
+      }
+    ]
+  }
+]

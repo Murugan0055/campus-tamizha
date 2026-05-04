@@ -12,7 +12,7 @@
 /* ── Hero Section ── */
 .exams__hero {
   position: relative;
-  padding: 140px 20px 80px;
+  padding: 160px 20px 80px;
   background: linear-gradient(135deg, rgba(95, 45, 237, 0.08), rgba(68, 206, 169, 0.05));
   border-bottom: 1px solid rgba(95, 45, 237, 0.1);
   overflow: hidden;
@@ -351,3 +351,8 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Global Mobile Header Overlap Fix */
+@media (max-width: 991px) { .exams__hero { padding-top: 140px !important; } }
+@media (max-width: 768px) { .exams__hero { padding-top: 130px !important; } }
+@media (max-width: 576px) { .exams__hero { padding-top: 120px !important; } }

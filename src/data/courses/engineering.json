@@ -1,0 +1,1919 @@
+[
+  {
+    "id": "aerospace",
+    "name": "B.Tech Aerospace",
+    "fullForm": "Bachelor of Technology in Aerospace Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-plane",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%",
+    "admissionProcess": "JEE Main / JEE Advanced / TNEA / Institute-level exams",
+    "avgFees": "₹80,000 – ₹4,00,000/year",
+    "avgSalary": "₹5 – ₹15 LPA",
+    "popular": false,
+    "specializations": [
+      "Aerodynamics",
+      "Propulsion",
+      "Avionics",
+      "Spacecraft Design",
+      "Structural Analysis"
+    ],
+    "skills": [
+      "MATLAB",
+      "CFD Analysis",
+      "Propulsion Systems",
+      "Aircraft Design",
+      "CAD/CAM"
+    ],
+    "description": "Aerospace Engineering deals with the design, development, and testing of aircraft, spacecraft, and related systems. Graduates find careers in ISRO, DRDO, HAL, and civil aviation.",
+    "highlights": [
+      "Exciting careers in ISRO and defense sector",
+      "HAL, DRDO are major government employers",
+      "Growing civil aviation market in India",
+      "Scope for research in space technology"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Bombay",
+        "location": "Mumbai, MH",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "IIT Kanpur",
+        "location": "Kanpur, UP",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "MIT (Anna University)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Amrita University",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,90,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Aerospace Engineer (ISRO/HAL)",
+        "avgSalary": "₹7 – ₹15 LPA"
+      },
+      {
+        "role": "Aircraft Maintenance Engineer",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Defense Scientist (DRDO)",
+        "avgSalary": "₹8 – ₹18 LPA"
+      },
+      {
+        "role": "Flight Simulation Engineer",
+        "avgSalary": "₹6 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main",
+      "JEE Advanced",
+      "TNEA",
+      "BITSAT"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Chemistry, Programming, Workshop",
+      "Year 2: Aerodynamics, Fluid Mechanics, Thermodynamics, Materials Science",
+      "Year 3: Propulsion, Aircraft Structures, Avionics, Flight Mechanics",
+      "Year 4: Spacecraft Design, Electives, Industrial Training, Major Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is Aerospace Engineering good for government jobs?",
+        "a": "Yes, ISRO, DRDO, HAL, and IAF are major employers of Aerospace graduates in India."
+      }
+    ]
+  },
+  {
+    "id": "be",
+    "name": "BE",
+    "fullForm": "Bachelor of Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-wrench",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 50%",
+    "admissionProcess": "TNEA / State entrance exams / Merit-based",
+    "avgFees": "₹40,000 – ₹3,00,000/year",
+    "avgSalary": "₹3.5 – ₹10 LPA",
+    "popular": true,
+    "specializations": [
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Computer Science",
+      "ECE",
+      "EEE"
+    ],
+    "skills": [
+      "Engineering Design",
+      "Machinery Ops",
+      "Construction Management",
+      "Electrical Circuits"
+    ],
+    "description": "BE is a four-year engineering degree with emphasis on theoretical foundations of engineering. Offered by universities like Anna University, it is the standard engineering degree in Tamil Nadu.",
+    "highlights": [
+      "Standard engineering degree in Tamil Nadu",
+      "Anna University affiliation ensures quality",
+      "Equivalent to B.Tech for all purposes",
+      "Strong alumni network across industries"
+    ],
+    "topColleges": [
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      },
+      {
+        "name": "TCE Madurai",
+        "location": "Madurai, TN",
+        "fees": "₹50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Engineer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Design Engineer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Project Engineer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "GATE (for PG)",
+      "Company-specific tests"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Chemistry, Computer Programming, Workshop",
+      "Year 2: Core department subjects, Data Structures, Circuit Theory, Strength of Materials",
+      "Year 3: Advanced core subjects, Labs, Mini project, Professional electives",
+      "Year 4: Electives, Industrial training, Final year project"
+    ],
+    "faqs": [
+      {
+        "q": "Is BE the same as B.Tech?",
+        "a": "BE and B.Tech are equivalent in terms of value and job eligibility."
+      }
+    ]
+  },
+  {
+    "id": "btech-ai",
+    "name": "B.Tech AI & DS",
+    "fullForm": "Bachelor of Technology in Artificial Intelligence & Data Science",
+    "category": "Engineering",
+    "icon": "fa-solid fa-robot",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%",
+    "admissionProcess": "JEE Main / TNEA / Institute-level entrance exams",
+    "avgFees": "₹80,000 – ₹4,50,000/year",
+    "avgSalary": "₹6 – ₹18 LPA",
+    "popular": true,
+    "specializations": [
+      "Machine Learning",
+      "Natural Language Processing",
+      "Big Data Engineering",
+      "Computer Vision",
+      "Reinforcement Learning"
+    ],
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Data Engineering",
+      "TensorFlow",
+      "Statistics"
+    ],
+    "description": "B.Tech AI & Data Science is a cutting-edge engineering program focused on machine learning, deep learning, big data analytics, and artificial intelligence.",
+    "highlights": [
+      "Highest-demand engineering branch in 2024-25",
+      "Average packages often exceed ₹10 LPA at top colleges",
+      "Growing demand across all industries"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "AI/ML Engineer",
+        "avgSalary": "₹8 – ₹25 LPA"
+      },
+      {
+        "role": "Data Scientist",
+        "avgSalary": "₹10 – ₹30 LPA"
+      },
+      {
+        "role": "NLP Engineer",
+        "avgSalary": "₹8 – ₹22 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main",
+      "TNEA",
+      "VITEEE",
+      "SRMJEEE",
+      "BITSAT"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, Programming (Python/C), Data Structures, Discrete Mathematics",
+      "Year 2: Machine Learning, Statistics, Databases, Algorithms, Linear Algebra",
+      "Year 3: Deep Learning, NLP, Computer Vision, Big Data Analytics, Cloud Computing",
+      "Year 4: Reinforcement Learning, AI Ethics, Capstone Project, Industry Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is AI & DS better than CSE?",
+        "a": "AI & DS is a specialization within CSE. If you're sure about AI/ML careers, it's excellent."
+      }
+    ]
+  },
+  {
+    "id": "btech",
+    "name": "B.Tech",
+    "fullForm": "Bachelor of Technology",
+    "category": "Engineering",
+    "icon": "fa-solid fa-microchip",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM (Physics, Chemistry, Mathematics), minimum 60% aggregate",
+    "admissionProcess": "JEE Main / JEE Advanced / State-level entrance exams (TNEA, EAMCET, etc.) followed by counselling",
+    "avgFees": "₹50,000 – ₹4,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": true,
+    "specializations": [
+      "Computer Science",
+      "Mechanical",
+      "ECE",
+      "Civil",
+      "Information Technology",
+      "Electrical"
+    ],
+    "skills": [
+      "Algorithms",
+      "System Design",
+      "Technical Problem Solving",
+      "Data Analysis",
+      "Project Management"
+    ],
+    "description": "B.Tech is a four-year undergraduate engineering degree that covers core and applied aspects of engineering and technology. It is one of India's most sought-after programs with specializations in Computer Science, Mechanical, Electrical, Civil, Electronics, and more.",
+    "highlights": [
+      "Wide range of specializations available",
+      "High demand in IT, core engineering, and startups",
+      "Opportunity for higher studies (M.Tech, MBA, MS abroad)",
+      "Strong placement records at top institutions",
+      "Eligibility for government engineering services (IES/ESE)"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "IIT Bombay",
+        "location": "Mumbai, MH",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹1,97,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Engineer",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Data Scientist",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Mechanical Engineer",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Civil Engineer",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "DevOps Engineer",
+        "avgSalary": "₹7 – ₹18 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main",
+      "JEE Advanced",
+      "TNEA",
+      "BITSAT",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Chemistry, Basic Electronics, Programming (C/Python), Workshop",
+      "Year 2: Data Structures, Digital Electronics, Engineering Mechanics, Electrical Circuits, OOP",
+      "Year 3: Core specialization subjects, DBMS, Operating Systems, Electives, Mini Project",
+      "Year 4: Advanced electives, Industry internship, Major Project / Thesis"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between B.Tech and BE?",
+        "a": "B.Tech focuses more on practical and skill-based learning, while BE emphasizes theoretical knowledge. However, both are equivalent in terms of job eligibility and value."
+      },
+      {
+        "q": "Is JEE Main mandatory for B.Tech admission?",
+        "a": "JEE Main is required for NITs, IIITs, and central universities. State-level exams like TNEA (Tamil Nadu) use 12th marks for admission to state colleges."
+      }
+    ]
+  },
+  {
+    "id": "marine",
+    "name": "B.Tech Marine",
+    "fullForm": "Bachelor of Technology in Marine Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-ship",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%, medical fitness required",
+    "admissionProcess": "IMU CET / JEE / Institute-level entrance",
+    "avgFees": "₹1,00,000 – ₹5,00,000/year",
+    "avgSalary": "₹6 – ₹25 LPA",
+    "popular": false,
+    "specializations": [
+      "Ship Design",
+      "Naval Architecture",
+      "Marine Propulsion",
+      "Offshore Engineering"
+    ],
+    "skills": [
+      "Marine Diesel Engines",
+      "Navigation Systems",
+      "Ship Maintenance",
+      "CAD Designing"
+    ],
+    "description": "Marine Engineering involves the design, construction, and maintenance of ships, submarines, and offshore platforms. Graduates can work as marine engineers on ships or in shipyards with high salaries.",
+    "highlights": [
+      "Very high salaries especially for sea-going engineers",
+      "Global job opportunities on international ships",
+      "Shortage of skilled marine engineers in India",
+      "Scope in offshore oil & gas industry"
+    ],
+    "topColleges": [
+      {
+        "name": "IMU Chennai (Indian Maritime University)",
+        "location": "Chennai, TN",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "Tolani Maritime Institute",
+        "location": "Pune, MH",
+        "fees": "₹3,50,000/year"
+      },
+      {
+        "name": "BITS Pilani (Ocean Engg)",
+        "location": "Goa, GA",
+        "fees": "₹4,50,000/year"
+      },
+      {
+        "name": "SRM IST (Marine)",
+        "location": "Chennai, TN",
+        "fees": "₹2,80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Marine Engineer (Offshore)",
+        "avgSalary": "₹12 – ₹30 LPA"
+      },
+      {
+        "role": "Naval Architect",
+        "avgSalary": "₹7 – ₹18 LPA"
+      },
+      {
+        "role": "Ship Superintendent",
+        "avgSalary": "₹10 – ₹22 LPA"
+      },
+      {
+        "role": "Port Engineer",
+        "avgSalary": "₹8 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IMU CET",
+      "JEE Main",
+      "State entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Fluid Mechanics, Workshop",
+      "Year 2: Thermodynamics, Marine Engines, Ship Design, Electrical Machines",
+      "Year 3: Naval Architecture, Marine Propulsion, Electronics, Ship Stability",
+      "Year 4: Offshore Engineering, Safety, Sea Training, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "Do I need medical fitness for Marine Engineering?",
+        "a": "Yes, candidates must pass a medical examination as per Directorate General of Shipping (DGS) standards."
+      }
+    ]
+  },
+  {
+    "id": "mtech",
+    "name": "M.Tech",
+    "fullForm": "Master of Technology",
+    "category": "Engineering",
+    "icon": "fa-solid fa-gears",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Tech / BE with valid GATE score, minimum 60% in graduation",
+    "admissionProcess": "GATE score-based counselling / Institute-level entrance exams",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹6 – ₹18 LPA",
+    "popular": false,
+    "specializations": [
+      "VLSI Design",
+      "Structural Engineering",
+      "Computer Science Research",
+      "Power Systems",
+      "Thermal Engineering"
+    ],
+    "skills": [
+      "Advanced Research",
+      "Specialized Technical Analysis",
+      "Simulation & Modeling",
+      "Theoretical Research"
+    ],
+    "description": "M.Tech is a two-year postgraduate program that provides advanced technical knowledge and research skills in engineering.",
+    "highlights": [
+      "Deep specialization in engineering domains",
+      "GATE-qualified candidates eligible for stipend (₹12,400/month)",
+      "Opens doors to PhD and academic careers",
+      "Higher salary packages compared to B.Tech"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "IIT Delhi",
+        "location": "New Delhi",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹60,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Senior Software Engineer",
+        "avgSalary": "₹10 – ₹25 LPA"
+      },
+      {
+        "role": "Research Scientist",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Machine Learning Engineer",
+        "avgSalary": "₹12 – ₹30 LPA"
+      }
+    ],
+    "entranceExams": [
+      "GATE",
+      "PGECET",
+      "TANCET"
+    ],
+    "syllabus": [
+      "Year 1: Advanced core subjects, Research Methodology, Lab work, Seminars",
+      "Year 2: Elective specializations, Thesis / Dissertation, Industry project"
+    ],
+    "faqs": [
+      {
+        "q": "Is GATE mandatory for M.Tech?",
+        "a": "GATE is mandatory for admission to IITs, NITs, and government colleges."
+      }
+    ]
+  },
+  {
+    "id": "cse",
+    "name": "B.E / B.Tech CSE",
+    "fullForm": "Bachelor of Engineering / Technology in Computer Science and Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-laptop-code",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM or PCMCs, minimum 60%",
+    "admissionProcess": "TNEA / JEE Main / VITEEE / SRMJEEE / Institute-level exams",
+    "avgFees": "₹50,000 – ₹4,00,000/year",
+    "avgSalary": "₹5 – ₹20 LPA",
+    "popular": true,
+    "specializations": [
+      "Artificial Intelligence",
+      "Cyber Security",
+      "Cloud Computing",
+      "Software Engineering",
+      "Data Science"
+    ],
+    "skills": [
+      "Programming (C, Java, Python)",
+      "Data Structures & Algorithms",
+      "Database Management",
+      "Operating Systems",
+      "Web Development"
+    ],
+    "description": "CSE is the most popular engineering branch in Tamil Nadu, focusing on software development, algorithms, computer architecture, and emerging technologies like AI, cloud, and cybersecurity.",
+    "highlights": [
+      "Most sought-after branch with highest placement rates",
+      "Huge demand in IT giants like TCS, Infosys, Wipro, Google, Amazon",
+      "Opportunity to work in product-based and service-based companies",
+      "Diverse career paths including software dev, data science, and AI"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹75,000/year"
+      },
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹1,97,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer",
+        "avgSalary": "₹5 – ₹18 LPA"
+      },
+      {
+        "role": "Full Stack Developer",
+        "avgSalary": "₹6 – ₹20 LPA"
+      },
+      {
+        "role": "Data Analyst",
+        "avgSalary": "₹5 – ₹14 LPA"
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "avgSalary": "₹6 – ₹16 LPA"
+      },
+      {
+        "role": "Cloud Engineer",
+        "avgSalary": "₹8 – ₹22 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE",
+      "SRMJEEE",
+      "BITSAT"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, C Programming, Physics, Chemistry, Workshop",
+      "Year 2: Data Structures, OOP (Java/C++), DBMS, Computer Organization, Digital Logic",
+      "Year 3: Operating Systems, Computer Networks, Software Engineering, Electives, Mini Project",
+      "Year 4: Cloud Computing, AI/ML Electives, Industry Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is CSE still the best branch in 2025?",
+        "a": "Yes, CSE continues to be the most in-demand engineering branch with the highest average packages and widest career opportunities."
+      }
+    ]
+  },
+  {
+    "id": "it",
+    "name": "B.E / B.Tech IT",
+    "fullForm": "Bachelor of Engineering / Technology in Information Technology",
+    "category": "Engineering",
+    "icon": "fa-solid fa-network-wired",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 50%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹45,000 – ₹3,50,000/year",
+    "avgSalary": "₹4 – ₹14 LPA",
+    "popular": true,
+    "specializations": [
+      "Networking",
+      "Web Technologies",
+      "Information Security",
+      "Database Administration",
+      "Mobile Application Development"
+    ],
+    "skills": [
+      "Networking Protocols",
+      "Web Development",
+      "Database Management",
+      "System Administration",
+      "Information Security"
+    ],
+    "description": "IT engineering focuses on managing and applying computer-based information systems, networking, and software to solve business problems. It is closely related to CSE but has more focus on system administration, networking, and business IT applications.",
+    "highlights": [
+      "Strong focus on practical networking and IT management",
+      "High demand in IT service companies",
+      "Solid foundation for cloud, networking, and cybersecurity roles",
+      "Equivalent career opportunities to CSE graduates"
+    ],
+    "topColleges": [
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,80,000/year"
+      },
+      {
+        "name": "Amrita University",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,75,000/year"
+      },
+      {
+        "name": "SSN College of Engineering",
+        "location": "Chennai, TN",
+        "fees": "₹90,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Network Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Web Developer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "System Administrator",
+        "avgSalary": "₹3.5 – ₹9 LPA"
+      },
+      {
+        "role": "IT Support Engineer",
+        "avgSalary": "₹3 – ₹7 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, C Programming, Physics, English, Workshop",
+      "Year 2: Data Structures, Networking Fundamentals, DBMS, OOP, Computer Architecture",
+      "Year 3: Web Technologies, Information Security, Mobile Computing, Electives, Mini Project",
+      "Year 4: Cloud Infrastructure, IoT, Advanced Electives, Internship, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between CSE and IT?",
+        "a": "CSE focuses more on core computer science theory and software, while IT emphasizes the application of technology in business and networking environments."
+      }
+    ]
+  },
+  {
+    "id": "ece",
+    "name": "B.E / B.Tech ECE",
+    "fullForm": "Bachelor of Engineering / Technology in Electronics and Communication Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-satellite-dish",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 55%",
+    "admissionProcess": "TNEA / JEE Main / VITEEE / SRMJEEE",
+    "avgFees": "₹45,000 – ₹3,50,000/year",
+    "avgSalary": "₹4 – ₹14 LPA",
+    "popular": true,
+    "specializations": [
+      "VLSI Design",
+      "Embedded Systems",
+      "Signal Processing",
+      "Wireless Communication",
+      "Robotics & Automation"
+    ],
+    "skills": [
+      "Circuit Design",
+      "VLSI & Verilog",
+      "Embedded C",
+      "Signal Processing",
+      "MATLAB"
+    ],
+    "description": "ECE covers the design and development of electronic circuits, communication systems, microprocessors, and embedded systems. Graduates work in telecom, semiconductors, defense, and consumer electronics.",
+    "highlights": [
+      "Second most popular engineering branch in Tamil Nadu",
+      "Strong demand in VLSI, embedded, and telecom sectors",
+      "Eligible for ISRO, DRDO, BSNL government jobs",
+      "Gateway to semiconductor and chip design industry"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹75,000/year"
+      },
+      {
+        "name": "Thiagarajar College of Engineering",
+        "location": "Madurai, TN",
+        "fees": "₹55,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "VLSI Design Engineer",
+        "avgSalary": "₹6 – ₹18 LPA"
+      },
+      {
+        "role": "Embedded Systems Engineer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Telecom Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Signal Processing Engineer",
+        "avgSalary": "₹5 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "JEE Advanced",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Basic Electronics, C Programming, Workshop",
+      "Year 2: Electronic Circuits, Digital Systems, Signals & Systems, Electromagnetic Fields",
+      "Year 3: VLSI, Microprocessors, Communication Systems, Embedded Systems, Mini Project",
+      "Year 4: Wireless Networks, Robotics, Electives, Internship, Major Project"
+    ],
+    "faqs": [
+      {
+        "q": "What are the government job opportunities for ECE graduates?",
+        "a": "ECE graduates can apply for ISRO Scientist, DRDO Scientist, BSNL JTO, and Indian Engineering Services (IES)."
+      }
+    ]
+  },
+  {
+    "id": "eee",
+    "name": "B.E / B.Tech EEE",
+    "fullForm": "Bachelor of Engineering / Technology in Electrical and Electronics Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-bolt",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 55%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹40,000 – ₹3,00,000/year",
+    "avgSalary": "₹3.5 – ₹10 LPA",
+    "popular": true,
+    "specializations": [
+      "Power Systems",
+      "Control Systems",
+      "Renewable Energy",
+      "Electric Vehicles",
+      "Smart Grid Technology"
+    ],
+    "skills": [
+      "Power Systems Analysis",
+      "PLC & SCADA",
+      "AutoCAD Electrical",
+      "Circuit Design",
+      "MATLAB/Simulink"
+    ],
+    "description": "EEE deals with the generation, transmission, and utilization of electrical energy and its applications in electronics. Graduates work in power sector, manufacturing, railways, and renewable energy.",
+    "highlights": [
+      "Strong demand in TNEB, BHEL, and power sector",
+      "Growing EV industry creating new opportunities",
+      "Government job scope in TANGEDCO, TNEB, Railways",
+      "Renewable energy sector is rapidly expanding in TN"
+    ],
+    "topColleges": [
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      },
+      {
+        "name": "Government College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹40,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Electrical Engineer (TNEB/BHEL)",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Power Systems Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "EV Systems Engineer",
+        "avgSalary": "₹5 – ₹14 LPA"
+      },
+      {
+        "role": "Control Systems Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "GATE (for PSU/PG)"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Electrical Circuit Theory, Workshop",
+      "Year 2: Electrical Machines, Power Electronics, Control Systems, Digital Electronics",
+      "Year 3: Power Systems, High Voltage Engineering, Drives, Electives, Mini Project",
+      "Year 4: Smart Grid, Renewable Energy Systems, Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "Are there government jobs for EEE graduates in Tamil Nadu?",
+        "a": "Yes, TANGEDCO, TNEB, BHEL, and Railways regularly recruit EEE graduates."
+      }
+    ]
+  },
+  {
+    "id": "mechanical",
+    "name": "B.E / B.Tech Mechanical",
+    "fullForm": "Bachelor of Engineering / Technology in Mechanical Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-cogs",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 50%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹40,000 – ₹3,00,000/year",
+    "avgSalary": "₹3.5 – ₹10 LPA",
+    "popular": true,
+    "specializations": [
+      "Thermal Engineering",
+      "Manufacturing Engineering",
+      "CAD/CAM",
+      "Robotics & Automation",
+      "Automobile Engineering"
+    ],
+    "skills": [
+      "AutoCAD",
+      "SolidWorks / CATIA",
+      "Finite Element Analysis",
+      "CNC Programming",
+      "Thermodynamics"
+    ],
+    "description": "Mechanical Engineering is one of the oldest and broadest engineering branches, covering design, manufacturing, thermal systems, and automation. Graduates work in automotive, aerospace, manufacturing, and energy sectors.",
+    "highlights": [
+      "Evergreen branch with stable demand across industries",
+      "Core industry jobs in automobile and manufacturing",
+      "Growing demand in EV, aerospace, and automation",
+      "Eligible for PSU jobs via GATE (ONGC, BHEL, ISRO)"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      },
+      {
+        "name": "GCT Coimbatore",
+        "location": "Coimbatore, TN",
+        "fees": "₹40,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Design Engineer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Production Engineer",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "Quality Assurance Engineer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Thermal Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "JEE Advanced",
+      "GATE (for PSU/PG)"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Engineering Drawing, Workshop, C Programming",
+      "Year 2: Thermodynamics, Strength of Materials, Fluid Mechanics, Manufacturing Processes",
+      "Year 3: Machine Design, Heat Transfer, CAD/CAM, Dynamics, Electives, Mini Project",
+      "Year 4: Robotics, FEA, Advanced Manufacturing, Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is Mechanical Engineering still in demand?",
+        "a": "Yes, especially in automobile, EV, aerospace, and core manufacturing sectors. PSU recruitment via GATE also remains strong."
+      }
+    ]
+  },
+  {
+    "id": "civil",
+    "name": "B.E / B.Tech Civil",
+    "fullForm": "Bachelor of Engineering / Technology in Civil Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-building-columns",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 50%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹40,000 – ₹2,50,000/year",
+    "avgSalary": "₹3 – ₹9 LPA",
+    "popular": true,
+    "specializations": [
+      "Structural Engineering",
+      "Transportation Engineering",
+      "Environmental Engineering",
+      "Geotechnical Engineering",
+      "Construction Management"
+    ],
+    "skills": [
+      "AutoCAD",
+      "STAAD Pro",
+      "Revit",
+      "Project Management",
+      "Surveying"
+    ],
+    "description": "Civil Engineering deals with the design, construction, and maintenance of infrastructure such as buildings, roads, bridges, dams, and water supply systems. It is a core branch with huge demand in Tamil Nadu's infrastructure sector.",
+    "highlights": [
+      "Huge demand in Tamil Nadu's infrastructure development",
+      "Government jobs in TNPSC, PWD, TWAD Board, CMDA",
+      "Scope in smart cities and urban planning projects",
+      "Entrepreneurship opportunities in construction"
+    ],
+    "topColleges": [
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "Thiagarajar College of Engineering",
+        "location": "Madurai, TN",
+        "fees": "₹55,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Structural Engineer",
+        "avgSalary": "₹3.5 – ₹9 LPA"
+      },
+      {
+        "role": "Site Engineer",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Urban Planner",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Government Engineer (PWD/TNPSC)",
+        "avgSalary": "₹5 – ₹12 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "JEE Advanced",
+      "GATE (for PSU/PG)"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Engineering Drawing, Workshop",
+      "Year 2: Structural Analysis, Fluid Mechanics, Soil Mechanics, Surveying, Construction Materials",
+      "Year 3: Concrete Design, Transportation Engg, Geotechnical Engg, Environmental Engg, Mini Project",
+      "Year 4: Earthquake Engg, Smart Structures, Construction Management, Internship, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "Are there government job opportunities for Civil Engineers in Tamil Nadu?",
+        "a": "Yes, TNPSC recruits Assistant Engineers for PWD, TWAD Board, CMDA, and municipalities regularly."
+      }
+    ]
+  },
+  {
+    "id": "aiml",
+    "name": "B.Tech AI & ML",
+    "fullForm": "Bachelor of Technology in Artificial Intelligence and Machine Learning",
+    "category": "Engineering",
+    "icon": "fa-solid fa-brain",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%",
+    "admissionProcess": "JEE Main / TNEA / VITEEE / SRMJEEE / Institute-level exams",
+    "avgFees": "₹80,000 – ₹4,50,000/year",
+    "avgSalary": "₹7 – ₹22 LPA",
+    "popular": true,
+    "specializations": [
+      "Deep Learning",
+      "Computer Vision",
+      "Natural Language Processing",
+      "Robotics",
+      "Predictive Analytics"
+    ],
+    "skills": [
+      "Python",
+      "TensorFlow / PyTorch",
+      "Machine Learning Algorithms",
+      "Data Preprocessing",
+      "Model Deployment"
+    ],
+    "description": "B.Tech AI & ML is a specialized engineering program dedicated to artificial intelligence, machine learning algorithms, neural networks, and intelligent system design. It prepares graduates for the fastest-growing tech sector globally.",
+    "highlights": [
+      "One of the highest-paying emerging engineering branches",
+      "Used across healthcare, finance, automotive, and tech",
+      "Strong industry tie-ups for internships and placements",
+      "Globally recognized skillset with high demand"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹2,00,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,90,000/year"
+      },
+      {
+        "name": "Amrita University",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "ML Engineer",
+        "avgSalary": "₹8 – ₹25 LPA"
+      },
+      {
+        "role": "AI Researcher",
+        "avgSalary": "₹12 – ₹35 LPA"
+      },
+      {
+        "role": "Computer Vision Engineer",
+        "avgSalary": "₹8 – ₹22 LPA"
+      },
+      {
+        "role": "Data Scientist",
+        "avgSalary": "₹10 – ₹30 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main",
+      "TNEA",
+      "VITEEE",
+      "SRMJEEE",
+      "BITSAT"
+    ],
+    "syllabus": [
+      "Year 1: Python, Mathematics, Statistics, Data Structures, Introduction to AI",
+      "Year 2: Machine Learning, Linear Algebra, Probability, Algorithms, Databases",
+      "Year 3: Deep Learning, Computer Vision, NLP, Cloud Platforms, Mini Project",
+      "Year 4: Generative AI, MLOps, Capstone Project, Industry Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is AI & ML and AI & DS the same?",
+        "a": "Both are similar but AI & ML focuses more on model building and algorithms, while AI & DS emphasizes data pipelines and analytics."
+      }
+    ]
+  },
+  {
+    "id": "csbs",
+    "name": "B.Tech CSBS",
+    "fullForm": "Bachelor of Technology in Computer Science and Business Systems",
+    "category": "Engineering",
+    "icon": "fa-solid fa-briefcase",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM or Commerce + Math, minimum 60%",
+    "admissionProcess": "TNEA / JEE Main / VITEEE / Institute-level exams",
+    "avgFees": "₹80,000 – ₹4,00,000/year",
+    "avgSalary": "₹5 – ₹16 LPA",
+    "popular": true,
+    "specializations": [
+      "Business Analytics",
+      "ERP Systems",
+      "Supply Chain Management",
+      "Financial Technology",
+      "IT Consulting"
+    ],
+    "skills": [
+      "SAP / ERP",
+      "Business Analytics",
+      "Python / Java",
+      "SQL",
+      "Project Management"
+    ],
+    "description": "CSBS is a unique dual-domain program offered in collaboration with TCS, blending computer science with business management. It is ideal for students who want careers at the intersection of technology and business.",
+    "highlights": [
+      "Offered in collaboration with TCS (industry-backed curriculum)",
+      "Dual expertise in technology and business",
+      "High demand in consulting, IT management, and fintech",
+      "Available in many Anna University affiliated colleges in TN"
+    ],
+    "topColleges": [
+      {
+        "name": "Anna University Affiliated Colleges (TCS tie-up)",
+        "location": "Tamil Nadu",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹2,00,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,90,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Business Analyst",
+        "avgSalary": "₹5 – ₹14 LPA"
+      },
+      {
+        "role": "ERP Consultant",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "IT Project Manager",
+        "avgSalary": "₹7 – ₹18 LPA"
+      },
+      {
+        "role": "Fintech Developer",
+        "avgSalary": "₹6 – ₹16 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, C Programming, Business Communication, Economics, Workshop",
+      "Year 2: OOP, DBMS, Financial Management, Operations Research, Data Structures",
+      "Year 3: ERP Systems, Business Analytics, Software Engineering, Supply Chain, Mini Project",
+      "Year 4: Digital Transformation, Electives, Industry Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is CSBS better than CSE?",
+        "a": "CSBS is ideal if you want to combine tech with business. For pure software development, CSE is better."
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "name": "B.Tech Cyber Security",
+    "fullForm": "Bachelor of Technology in Cyber Security",
+    "category": "Engineering",
+    "icon": "fa-solid fa-shield-halved",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 60%",
+    "admissionProcess": "TNEA / JEE Main / VITEEE / SRMJEEE / Institute-level exams",
+    "avgFees": "₹80,000 – ₹4,00,000/year",
+    "avgSalary": "₹6 – ₹20 LPA",
+    "popular": false,
+    "specializations": [
+      "Network Security",
+      "Ethical Hacking",
+      "Forensic Computing",
+      "Cloud Security",
+      "Cryptography"
+    ],
+    "skills": [
+      "Ethical Hacking",
+      "Penetration Testing",
+      "Network Forensics",
+      "Cryptography",
+      "Security Operations"
+    ],
+    "description": "Cyber Security engineering focuses on protecting computer systems, networks, and data from digital attacks. With rising cybercrime, it is one of the fastest-growing fields globally.",
+    "highlights": [
+      "Massive shortage of cybersecurity professionals in India",
+      "High salaries in both government and private sectors",
+      "Certifications like CEH, CISSP boost career significantly",
+      "Scope in CERT-In, government cyber cells, and IT firms"
+    ],
+    "topColleges": [
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹2,00,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,90,000/year"
+      },
+      {
+        "name": "Amrita University",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,80,000/year"
+      },
+      {
+        "name": "Saveetha Engineering College",
+        "location": "Chennai, TN",
+        "fees": "₹1,20,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Ethical Hacker / Pen Tester",
+        "avgSalary": "₹6 – ₹18 LPA"
+      },
+      {
+        "role": "Security Analyst",
+        "avgSalary": "₹5 – ₹14 LPA"
+      },
+      {
+        "role": "Incident Response Specialist",
+        "avgSalary": "₹7 – ₹18 LPA"
+      },
+      {
+        "role": "Cloud Security Engineer",
+        "avgSalary": "₹8 – ₹22 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, Programming, Networking Basics, OS Fundamentals",
+      "Year 2: Network Security, Cryptography, Web Application Security, Digital Forensics",
+      "Year 3: Ethical Hacking, Malware Analysis, Cloud Security, Cyber Law, Mini Project",
+      "Year 4: Advanced Pen Testing, SOC Operations, Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is Cyber Security a good career in India?",
+        "a": "Yes, India faces a massive cybersecurity talent shortage, making it one of the most in-demand and well-paying engineering careers."
+      }
+    ]
+  },
+  {
+    "id": "automobile",
+    "name": "B.E Automobile Engineering",
+    "fullForm": "Bachelor of Engineering in Automobile Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-car",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 50%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹40,000 – ₹2,50,000/year",
+    "avgSalary": "₹3.5 – ₹9 LPA",
+    "popular": false,
+    "specializations": [
+      "Vehicle Dynamics",
+      "Electric Vehicles",
+      "Engine Design",
+      "Automotive Electronics",
+      "Manufacturing & Quality"
+    ],
+    "skills": [
+      "AutoCAD",
+      "CATIA",
+      "Vehicle Testing",
+      "IC Engine Design",
+      "EV Technology"
+    ],
+    "description": "Automobile Engineering covers the design, manufacturing, and maintenance of motor vehicles including cars, trucks, and electric vehicles. Tamil Nadu is a major automobile manufacturing hub, making this branch very relevant.",
+    "highlights": [
+      "Tamil Nadu hosts major auto OEMs: Hyundai, Ford, TVS, Ashok Leyland",
+      "Growing EV ecosystem creates new career avenues",
+      "Scope in DRDO for military vehicle design",
+      "Strong industry connections in Chennai and Hosur"
+    ],
+    "topColleges": [
+      {
+        "name": "MIT (Anna University)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Kumaraguru College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹65,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,80,000/year"
+      },
+      {
+        "name": "Vel Tech University",
+        "location": "Chennai, TN",
+        "fees": "₹1,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Automobile Design Engineer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Quality Control Engineer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "EV Systems Engineer",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Service Engineer",
+        "avgSalary": "₹3 – ₹7 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Engineering Drawing, Workshop",
+      "Year 2: Thermodynamics, Fluid Mechanics, Automotive Materials, IC Engines",
+      "Year 3: Vehicle Dynamics, Automotive Electronics, Transmission Systems, Mini Project",
+      "Year 4: EV Technology, Advanced Electives, Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is Automobile Engineering a good choice in Tamil Nadu?",
+        "a": "Yes, Tamil Nadu is India's auto capital with companies like Hyundai, TVS, Ashok Leyland and many auto component manufacturers."
+      }
+    ]
+  },
+  {
+    "id": "biotechnology",
+    "name": "B.Tech Biotechnology",
+    "fullForm": "Bachelor of Technology in Biotechnology",
+    "category": "Engineering",
+    "icon": "fa-solid fa-dna",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB or PCM, minimum 60%",
+    "admissionProcess": "TNEA / JEE Main / VITEEE / SRMJEEE / Institute-level exams",
+    "avgFees": "₹60,000 – ₹3,50,000/year",
+    "avgSalary": "₹3.5 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "Genetic Engineering",
+      "Bioinformatics",
+      "Pharmaceutical Biotechnology",
+      "Agricultural Biotechnology",
+      "Environmental Biotechnology"
+    ],
+    "skills": [
+      "PCR & Gene Cloning",
+      "Bioinformatics Tools",
+      "Cell Culture",
+      "Microbiology",
+      "Research Methodology"
+    ],
+    "description": "Biotechnology combines engineering principles with biological sciences to develop products and technologies in healthcare, agriculture, and environment. It is ideal for students interested in life sciences and research.",
+    "highlights": [
+      "Growing biotech and pharma industry in Tamil Nadu",
+      "Scope in CSIR, DBT, ICMR government research labs",
+      "Opportunities in vaccine and drug development",
+      "Can pursue M.Tech / M.Sc / MBA after graduation"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹2,20,000/year"
+      },
+      {
+        "name": "VIT Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹1,97,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,80,000/year"
+      },
+      {
+        "name": "Amrita University",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,75,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Research Scientist",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Bioprocess Engineer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Pharmaceutical QC Analyst",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Bioinformatics Analyst",
+        "avgSalary": "₹4 – ₹12 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE",
+      "SRMJEEE"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, Chemistry, Cell Biology, Microbiology, Programming",
+      "Year 2: Biochemistry, Genetics, Immunology, Bioprocess Engineering",
+      "Year 3: Genetic Engineering, Bioinformatics, Protein Engineering, Mini Project",
+      "Year 4: Pharmaceutical Biotech, Advanced Electives, Internship, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can a Biotechnology engineer get government jobs?",
+        "a": "Yes, CSIR, DBT, ICMR, and state government biotechnology boards recruit biotech engineers regularly."
+      }
+    ]
+  },
+  {
+    "id": "chemical",
+    "name": "B.E / B.Tech Chemical Engineering",
+    "fullForm": "Bachelor of Engineering / Technology in Chemical Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-flask",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM/PCB, minimum 55%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹40,000 – ₹2,50,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Petroleum Refining",
+      "Polymer Technology",
+      "Pharmaceutical Processing",
+      "Food Technology",
+      "Environmental Engineering"
+    ],
+    "skills": [
+      "Process Simulation (ASPEN)",
+      "Chemical Reaction Engineering",
+      "Fluid Mechanics",
+      "Heat & Mass Transfer",
+      "Process Safety"
+    ],
+    "description": "Chemical Engineering applies chemistry, physics, and mathematics to design processes that convert raw materials into valuable products. Tamil Nadu has a strong chemical, petroleum, and pharmaceutical industrial base.",
+    "highlights": [
+      "Strong demand in SPIC, CPCL, TANGEDCO, BPCL in TN",
+      "Scope in petrochemical, pharma, and polymer industries",
+      "PSU recruitment via GATE (ONGC, IOCL, HPCL)",
+      "Opportunities in environmental and sustainability sectors"
+    ],
+    "topColleges": [
+      {
+        "name": "Anna University (CEG)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "AC Tech (Anna University)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Process Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Petroleum Refinery Engineer",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Quality Assurance Chemist",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Environmental Engineer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "JEE Advanced",
+      "GATE (for PSU/PG)"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Chemistry, Physics, Engineering Drawing",
+      "Year 2: Fluid Mechanics, Heat Transfer, Mass Transfer, Chemical Thermodynamics",
+      "Year 3: Chemical Reaction Engineering, Process Control, Polymer Tech, Mini Project",
+      "Year 4: Plant Design, Safety Engineering, Electives, Internship, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "What are PSU opportunities for Chemical Engineers?",
+        "a": "GATE-qualified chemical engineers can apply to ONGC, IOCL, HPCL, BPCL, and GAIL through PSU recruitment drives."
+      }
+    ]
+  },
+  {
+    "id": "mechatronics",
+    "name": "B.E Mechatronics",
+    "fullForm": "Bachelor of Engineering in Mechatronics Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-robot",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM, minimum 55%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹50,000 – ₹3,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Robotics",
+      "Automation",
+      "Control Systems",
+      "Embedded Systems",
+      "Industrial IoT"
+    ],
+    "skills": [
+      "PLC & SCADA",
+      "Robotics Programming",
+      "Embedded Systems",
+      "Control Systems",
+      "CAD/CAM"
+    ],
+    "description": "Mechatronics is an interdisciplinary engineering branch combining mechanical, electrical, computer, and control engineering to design intelligent automated systems and robots.",
+    "highlights": [
+      "Combines four engineering disciplines into one",
+      "High demand in manufacturing automation and robotics",
+      "Integral to Industry 4.0 and smart factory concepts",
+      "Opportunities in automobile and aerospace automation"
+    ],
+    "topColleges": [
+      {
+        "name": "PSG College of Technology",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      },
+      {
+        "name": "Kongu Engineering College",
+        "location": "Erode, TN",
+        "fees": "₹60,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Robotics Engineer",
+        "avgSalary": "₹5 – ₹14 LPA"
+      },
+      {
+        "role": "Automation Engineer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Embedded Systems Engineer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Control Systems Engineer",
+        "avgSalary": "₹4 – ₹11 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "VITEEE"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, C Programming, Engineering Drawing, Workshop",
+      "Year 2: Electrical Machines, Sensors & Actuators, Control Theory, Mechanics of Machines",
+      "Year 3: Robotics, PLC/SCADA, Embedded Systems, Industrial Automation, Mini Project",
+      "Year 4: IoT, Advanced Robotics, Electives, Industry Internship, Final Year Project"
+    ],
+    "faqs": [
+      {
+        "q": "What is the job scope for Mechatronics engineers?",
+        "a": "Mechatronics engineers are in demand in automobile, electronics, aerospace, and smart manufacturing industries."
+      }
+    ]
+  },
+  {
+    "id": "food-technology",
+    "name": "B.Tech Food Technology",
+    "fullForm": "Bachelor of Technology in Food Technology",
+    "category": "Engineering",
+    "icon": "fa-solid fa-wheat-awn",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB or PCM, minimum 55%",
+    "admissionProcess": "TNEA / JEE Main / Institute-level exams",
+    "avgFees": "₹50,000 – ₹2,50,000/year",
+    "avgSalary": "₹3.5 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Food Processing",
+      "Food Quality & Safety",
+      "Dairy Technology",
+      "Beverage Technology",
+      "Packaging Technology"
+    ],
+    "skills": [
+      "Food Processing Technology",
+      "Quality Control (FSSAI)",
+      "HACCP Standards",
+      "R&D in Food Science",
+      "Sensory Evaluation"
+    ],
+    "description": "Food Technology engineering involves applying science and engineering principles to the processing, preservation, and packaging of food. Tamil Nadu has a strong food processing and agro-based industry.",
+    "highlights": [
+      "Tamil Nadu has strong food processing industry clusters",
+      "Scope in FSSAI, government food quality departments",
+      "Growing demand in FMCG and packaged food industry",
+      "Opportunities in dairy, beverage, and export sectors"
+    ],
+    "topColleges": [
+      {
+        "name": "AC Tech (Anna University)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Tamil Nadu Agricultural University",
+        "location": "Coimbatore, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "SRM IST",
+        "location": "Chennai, TN",
+        "fees": "₹1,60,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Food Technologist",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Quality Assurance Manager",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "R&D Scientist (FMCG)",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Production Manager",
+        "avgSalary": "₹4 – ₹9 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA",
+      "JEE Main",
+      "Institute-level exams"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, Chemistry, Microbiology, Food Chemistry",
+      "Year 2: Food Processing, Heat & Mass Transfer, Biochemistry, Packaging",
+      "Year 3: Food Preservation, Quality Control, Food Laws, Mini Project",
+      "Year 4: Product Development, Safety Management, Internship, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is Food Technology a good engineering career?",
+        "a": "Yes, with the growing FMCG and food export industry, food technologists are in steady demand in both private sector and government regulatory bodies."
+      }
+    ]
+  },
+  {
+    "id": "agricultural",
+    "name": "B.Tech Agricultural Engineering",
+    "fullForm": "Bachelor of Technology in Agricultural Engineering",
+    "category": "Engineering",
+    "icon": "fa-solid fa-tractor",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM or Agriculture as subject, minimum 50%",
+    "admissionProcess": "TNAU Entrance / JEE Main / TNEA / Institute-level exams",
+    "avgFees": "₹30,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Irrigation & Water Management",
+      "Farm Machinery",
+      "Post-Harvest Technology",
+      "Precision Agriculture",
+      "Soil & Land Reclamation"
+    ],
+    "skills": [
+      "Farm Machinery Design",
+      "Irrigation System Design",
+      "Remote Sensing & GIS",
+      "Agri Drone Technology",
+      "Post-Harvest Processing"
+    ],
+    "description": "Agricultural Engineering applies engineering principles to agriculture, covering farm machinery, irrigation, post-harvest processing, and precision farming. It is vital for Tamil Nadu's agricultural economy.",
+    "highlights": [
+      "Scope in TNAU, agriculture department, and state government",
+      "Growing precision agriculture and drone application sector",
+      "Vital for Tamil Nadu's farming and rural economy",
+      "PSU and government sector opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "Tamil Nadu Agricultural University (TNAU)",
+        "location": "Coimbatore, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Agricultural College & Research Institute",
+        "location": "Madurai, TN",
+        "fees": "₹30,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Agricultural Engineer (Govt)",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Irrigation Design Engineer",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Farm Machinery Designer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Agri-Tech Entrepreneur",
+        "avgSalary": "Variable"
+      }
+    ],
+    "entranceExams": [
+      "TNAU Entrance Exam",
+      "JEE Main",
+      "State-level agricultural entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Mathematics, Physics, Agricultural Science, Farm Machinery Basics",
+      "Year 2: Irrigation Engineering, Soil Mechanics, Farm Power, Agri Structures",
+      "Year 3: Post-Harvest Technology, Water Resources, GIS, Mini Project",
+      "Year 4: Precision Agriculture, Electives, Rural Internship, Final Project"
+    ],
+    "faqs": [
+      {
+        "q": "What government jobs can Agricultural Engineers get in Tamil Nadu?",
+        "a": "They can apply to Tamil Nadu Agricultural University (TNAU), Horticulture Department, Agriculture Engineering Service, and TNPSC Group 1/2 technical services."
+      }
+    ]
+  }
+]

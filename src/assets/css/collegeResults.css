@@ -3,7 +3,7 @@
    ============================================ */
 
 .cr__page {
-  padding: 120px 0 80px;
+  padding: 160px 0 80px;
   min-height: 100vh;
   background: var(--bodyBg);
 }
@@ -494,6 +494,12 @@
   font-style: italic;
   font-size: 13px;
 }
+.cr__cutoff__val--text {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primaryColor);
+  font-family: var(--bodyFont);
+}
 
 /* Expand Button */
 .cr__expand__btn {
@@ -771,3 +777,8 @@
   .cr__card__name { font-size: 15px; }
   .cr__cutoff__val { font-size: 18px; }
 }
+
+/* Global Mobile Header Overlap Fix */
+@media (max-width: 991px) { .cr__page { padding-top: 110px !important; } }
+@media (max-width: 768px) { .cr__page { padding-top: 100px !important; } }
+@media (max-width: 576px) { .cr__page { padding-top: 90px !important; } }

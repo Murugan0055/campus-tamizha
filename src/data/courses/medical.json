@@ -1,0 +1,865 @@
+[
+  {
+    "id": "bams",
+    "name": "BAMS",
+    "fullForm": "Bachelor of Ayurvedic Medicine and Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-leaf",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹25,000 – ₹5,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Kayachikitsa",
+      "Shalya Tantra",
+      "Panchakarma",
+      "Dravyaguna"
+    ],
+    "skills": [
+      "Herbal Identification",
+      "Nadi Pariksha",
+      "Ayurvedic Surgery",
+      "Panchakarma Therapy"
+    ],
+    "description": "BAMS is a degree in Ayurvedic Medicine that trains students in traditional Indian medicine, herbal remedies, diagnosis, and Ayurvedic surgical techniques alongside modern medical knowledge.",
+    "highlights": [
+      "Growing demand for alternative medicine globally",
+      "Government job opportunities in AYUSH ministry",
+      "Lower fees compared to MBBS"
+    ],
+    "topColleges": [
+      {
+        "name": "Govt. Siddha Medical College",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "BHU Faculty of Ayurveda",
+        "location": "Varanasi, UP",
+        "fees": "₹10,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Ayurvedic Doctor",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "AYUSH Medical Officer (Govt.)",
+        "avgSalary": "₹6 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Sanskrit, Padartha Vigyan, Rachana Sharir, Kriya Sharir",
+      "Year 2: Dravyaguna, Rasa Shastra, Roga Nidan",
+      "Year 3: Kayachikitsa, Shalya, Shalakya Tantra",
+      "Year 4: Prasuti & Stri Roga, Kaumarabhritya, Research",
+      "Year 5: Compulsory Rotatory Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Can BAMS doctors prescribe modern medicines?",
+        "a": "BAMS doctors are primarily trained in Ayurvedic medicine. Some states allow allopathy after a bridge course."
+      }
+    ]
+  },
+  {
+    "id": "bds",
+    "name": "BDS",
+    "fullForm": "Bachelor of Dental Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-tooth",
+    "duration": "5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹25,000 – ₹10,00,000/year",
+    "avgSalary": "₹3.5 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Orthodontics",
+      "Oral Surgery",
+      "Prosthodontics",
+      "Periodontics",
+      "Endodontics"
+    ],
+    "skills": [
+      "Dental Surgery",
+      "Oral Examination",
+      "Prosthetics",
+      "Patient Communication"
+    ],
+    "description": "BDS is a five-year dental program covering oral health, dental surgery, prosthodontics, orthodontics, and clinical practice.",
+    "highlights": [
+      "Opportunity to open own dental clinic",
+      "Growing demand for cosmetic dentistry",
+      "Less competitive than MBBS"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras Dental College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "SRM Dental College",
+        "location": "Chennai, TN",
+        "fees": "₹4,00,000/year"
+      },
+      {
+        "name": "Maulana Azad Dental College",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Dentist",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Orthodontist (after MDS)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: General Anatomy, Physiology, Biochemistry, Dental Materials",
+      "Year 2: Dental Anatomy, Pharmacology, Pathology, Microbiology",
+      "Year 3: Prosthodontics, Oral Surgery, Conservative Dentistry",
+      "Year 4: Orthodontics, Periodontics, Community Dentistry, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BDS a good career option?",
+        "a": "Yes, BDS offers stable career opportunities with the ability to set up private practice."
+      }
+    ]
+  },
+  {
+    "id": "bhms",
+    "name": "BHMS",
+    "fullForm": "Bachelor of Homeopathic Medicine and Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-mortar-pestle",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹20,000 – ₹4,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Materia Medica",
+      "Repertory",
+      "Organon of Medicine",
+      "Homeopathic Pharmacy"
+    ],
+    "skills": [
+      "Homeopathic Diagnosis",
+      "Remedy Selection",
+      "Case Taking",
+      "Patient Management"
+    ],
+    "description": "BHMS is a five-year homeopathic medicine degree that trains students in the philosophy, materia medica, and practice of homeopathy. Graduates can practice as homeopathic doctors and open clinics.",
+    "highlights": [
+      "AYUSH ministry supports homeopathy growth",
+      "Can open own practice after registration",
+      "Lower cost of practice compared to allopathy",
+      "Growing global interest in alternative medicine"
+    ],
+    "topColleges": [
+      {
+        "name": "National Institute of Homeopathy",
+        "location": "Kolkata, WB",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Dr. D.Y. Patil Homeopathic College",
+        "location": "Pune, MH",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Sarada Krishna Homoeopathic Medical College",
+        "location": "Kulasekharam, TN",
+        "fees": "₹80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Homeopathic Doctor",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "AYUSH Medical Officer",
+        "avgSalary": "₹5 – ₹9 LPA"
+      },
+      {
+        "role": "Homeopathic Researcher",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Organon of Medicine, Materia Medica",
+      "Year 2: Pathology, Pharmacology, Homeopathic Pharmacy",
+      "Year 3: Practice of Medicine, Repertory, Surgery",
+      "Year 4: Gynaecology, Paediatrics, Psychiatry, Community Medicine",
+      "Year 5: Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BHMS recognized by the government?",
+        "a": "Yes, BHMS is recognized by the Central Council of Homeopathy (CCH) and AYUSH ministry."
+      }
+    ]
+  },
+  {
+    "id": "bnys",
+    "name": "BNYS",
+    "fullForm": "Bachelor of Naturopathy and Yogic Sciences",
+    "category": "Medical",
+    "icon": "fa-solid fa-spa",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹30,000 – ₹4,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Yoga Therapy",
+      "Hydrotherapy",
+      "Diet Therapy",
+      "Mud Therapy",
+      "Acupuncture"
+    ],
+    "skills": [
+      "Naturopathic Diagnosis",
+      "Yoga Teaching",
+      "Therapeutic Massage",
+      "Diet Planning"
+    ],
+    "description": "BNYS is a 5.5-year program in natural healing methods including yoga, diet therapy, hydrotherapy, and naturopathic diagnosis under the AYUSH ministry.",
+    "highlights": [
+      "Booming wellness industry in India and globally",
+      "Can open yoga & wellness centers",
+      "AYUSH ministry support for BNYS practitioners",
+      "International demand in wellness tourism"
+    ],
+    "topColleges": [
+      {
+        "name": "SDM College of Naturopathy",
+        "location": "Ujire, KA",
+        "fees": "₹1,00,000/year"
+      },
+      {
+        "name": "JSS Naturopathy College",
+        "location": "Mysuru, KA",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Government Yoga and Naturopathy College",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Naturopathic Doctor",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Yoga Therapist",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Wellness Center Manager",
+        "avgSalary": "₹5 – ₹12 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Principles of Naturopathy",
+      "Year 2: Hydrotherapy, Mud Therapy, Diet Therapy, Yoga",
+      "Year 3: Naturopathic Practice, Massage Therapy, Acupuncture",
+      "Year 4: Clinical Practice, Research, Yoga Therapy",
+      "Year 5: Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BNYS recognized by the government?",
+        "a": "Yes, BNYS is recognized by the Central Council of Indian Medicine (CCIM) and AYUSH ministry."
+      }
+    ]
+  },
+  {
+    "id": "bpharm",
+    "name": "B.Pharm",
+    "fullForm": "Bachelor of Pharmacy",
+    "category": "Medical",
+    "icon": "fa-solid fa-capsules",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCM/PCB, minimum 50%",
+    "admissionProcess": "State-level entrance exams / Merit-based admission",
+    "avgFees": "₹30,000 – ₹2,50,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Pharmaceutical Analysis",
+      "Pharmacognosy",
+      "Medicinal Chemistry",
+      "Pharmacy Practice"
+    ],
+    "skills": [
+      "Drug Formulation",
+      "Chemical Analysis",
+      "Pharmaceutical Regulations",
+      "Inventory Management"
+    ],
+    "description": "B.Pharm is a four-year program focused on pharmaceutical sciences including drug formulation, pharmacology, medicinal chemistry, and clinical pharmacy.",
+    "highlights": [
+      "Gateway to pharmaceutical industry",
+      "Eligible for Drug Inspector exams",
+      "Can open own pharmacy store"
+    ],
+    "topColleges": [
+      {
+        "name": "JSS College of Pharmacy",
+        "location": "Ooty, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Madras Medical College (Pharmacy)",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Pharmacist",
+        "avgSalary": "₹3 – ₹5 LPA"
+      },
+      {
+        "role": "Drug Inspector",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Pharmaceutical Research Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNPCEE",
+      "GPAT (for M.Pharm)",
+      "NEET (some states)"
+    ],
+    "syllabus": [
+      "Year 1: Pharmaceutical Chemistry, Anatomy, Physiology, Biochemistry",
+      "Year 2: Physical Pharmacy, Pharmacognosy, Pathophysiology",
+      "Year 3: Pharmacology, Medicinal Chemistry, Pharmaceutical Engineering",
+      "Year 4: Clinical Pharmacy, Pharmaceutical Analysis, Hospital Pharmacy, Project"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between B.Pharm and D.Pharm?",
+        "a": "B.Pharm is a 4-year degree program, while D.Pharm is a 2-year diploma."
+      }
+    ]
+  },
+  {
+    "id": "bpt",
+    "name": "BPT",
+    "fullForm": "Bachelor of Physiotherapy",
+    "category": "Medical",
+    "icon": "fa-solid fa-person-walking",
+    "duration": "4.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%",
+    "admissionProcess": "State-level entrance / Merit-based",
+    "avgFees": "₹30,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Orthopedic Physiotherapy",
+      "Neurological Physiotherapy",
+      "Sports Physiotherapy",
+      "Pediatric Physiotherapy",
+      "Cardiopulmonary Physiotherapy"
+    ],
+    "skills": [
+      "Manual Therapy",
+      "Exercise Prescription",
+      "Patient Assessment",
+      "Rehabilitation Techniques"
+    ],
+    "description": "BPT is a 4.5-year program that trains students in physical rehabilitation, therapeutic exercises, manual therapy, and patient care for musculoskeletal, neurological, and sports-related conditions.",
+    "highlights": [
+      "High demand in sports, hospitals, and rehab centers",
+      "Can practice independently after registration",
+      "Growing sports physiotherapy market",
+      "Opportunities abroad (UK, Canada, Australia)"
+    ],
+    "topColleges": [
+      {
+        "name": "AIIMS Delhi (Physiotherapy)",
+        "location": "New Delhi",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "CMC Vellore (Physiotherapy)",
+        "location": "Vellore, TN",
+        "fees": "₹1,20,000/year"
+      },
+      {
+        "name": "SRM Medical College",
+        "location": "Chennai, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Manipal College of Allied Health Sciences",
+        "location": "Manipal, KA",
+        "fees": "₹2,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Physiotherapist (Hospital)",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Sports Physiotherapist",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Rehabilitation Specialist",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Clinical Educator",
+        "avgSalary": "₹5 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State CET",
+      "IPU CET",
+      "AIIMS Allied Health entrance"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Biochemistry, Foundations of Physiotherapy",
+      "Year 2: Kinesiology, Exercise Therapy, Electrotherapy",
+      "Year 3: Orthopedics, Neurology, Cardiopulmonary Physiotherapy",
+      "Year 4: Sports Physiotherapy, Pediatrics, Research Methodology, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BPT a good career?",
+        "a": "Yes, physiotherapists are in high demand in hospitals, sports teams, and rehab centers. Salaries are competitive, especially abroad."
+      }
+    ]
+  },
+  {
+    "id": "bsc-nursing",
+    "name": "B.Sc Nursing",
+    "fullForm": "Bachelor of Science in Nursing",
+    "category": "Medical",
+    "icon": "fa-solid fa-heart-pulse",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET qualified (some states)",
+    "admissionProcess": "State-level entrance / Merit-based / NEET",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": false,
+    "specializations": [
+      "Neonatal Nursing",
+      "Surgical Nursing",
+      "Psychiatric Nursing",
+      "Maternal Nursing"
+    ],
+    "skills": [
+      "Patient Observation",
+      "Medication Admin",
+      "First Aid",
+      "Hospital Management"
+    ],
+    "description": "B.Sc Nursing is a four-year program that trains students in patient care, clinical nursing, community health, and healthcare management.",
+    "highlights": [
+      "High demand in India and abroad",
+      "Opportunities in government hospitals",
+      "International opportunities (UK, USA, Gulf)"
+    ],
+    "topColleges": [
+      {
+        "name": "CMC Vellore College of Nursing",
+        "location": "Vellore, TN",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "AIIMS Nursing",
+        "location": "New Delhi",
+        "fees": "₹5,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Staff Nurse",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "ICU/OT Nurse",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "International Nurse (UK/USA/Gulf)",
+        "avgSalary": "₹15 – ₹40 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG (some states)",
+      "AIIMS Nursing Entrance",
+      "State Nursing CET"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Nutrition, Biochemistry, Nursing Foundations",
+      "Year 2: Medical-Surgical Nursing, Pharmacology, Pathology",
+      "Year 3: Child Health Nursing, Mental Health, Obstetric Nursing",
+      "Year 4: Nursing Research, Management, Advanced Clinical Postings"
+    ],
+    "faqs": [
+      {
+        "q": "Can B.Sc Nursing graduates work abroad?",
+        "a": "Yes, after passing NCLEX (USA) or OET/IELTS (UK, Australia), graduates can work internationally with high salaries."
+      }
+    ]
+  },
+  {
+    "id": "bums",
+    "name": "BUMS",
+    "fullForm": "Bachelor of Unani Medicine and Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-star-and-crescent",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%, NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling",
+    "avgFees": "₹15,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Ilaj-bil-Tadbeer (Regimenal Therapy)",
+      "Unani Surgery",
+      "Pharmacology (Ilmul Advia)"
+    ],
+    "skills": [
+      "Unani Diagnosis (Mizaj)",
+      "Herbal Formulation",
+      "Hijama Therapy",
+      "Unani Pharmacognosy"
+    ],
+    "description": "BUMS is a 5.5-year degree in Unani system of medicine, one of the traditional medicine systems recognized by the AYUSH ministry. Graduates can practice Unani medicine independently.",
+    "highlights": [
+      "AYUSH ministry supported",
+      "Government Unani Medical Officer opportunities",
+      "Can open Unani clinic after registration",
+      "Growing global interest in traditional medicine"
+    ],
+    "topColleges": [
+      {
+        "name": "Govt. Nizamia Tibbi College",
+        "location": "Hyderabad, TS",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Aligarh Muslim University (Unani)",
+        "location": "Aligarh, UP",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "National Institute of Unani Medicine",
+        "location": "Bangalore, KA",
+        "fees": "₹20,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Unani Medical Officer (Govt.)",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Unani Physician (Private)",
+        "avgSalary": "₹3 – ₹7 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Kulliyat (Basics of Unani), Arabic, Anatomy, Physiology",
+      "Year 2: Ilmul Advia (Pharmacology), Pathology, Microbiology",
+      "Year 3: Moalijat (Medicine), Jarahat (Surgery), Ilmul Qabalat",
+      "Year 4: Clinical Postings, Community Medicine",
+      "Year 5: Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BUMS recognized by the government?",
+        "a": "Yes, BUMS is regulated by the Central Council of Indian Medicine (CCIM) and AYUSH ministry."
+      }
+    ]
+  },
+  {
+    "id": "bvsc",
+    "name": "BVSc & AH",
+    "fullForm": "Bachelor of Veterinary Science & Animal Husbandry",
+    "category": "Medical",
+    "icon": "fa-solid fa-paw",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%; NEET UG qualified",
+    "admissionProcess": "NEET UG score-based counselling (State + All India Quota)",
+    "avgFees": "₹20,000 – ₹5,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Animal Surgery",
+      "Veterinary Medicine",
+      "Animal Nutrition",
+      "Veterinary Public Health",
+      "Livestock Production"
+    ],
+    "skills": [
+      "Clinical Diagnosis (Animals)",
+      "Surgical Procedures",
+      "Animal Health Management",
+      "Zoonotic Disease Control"
+    ],
+    "description": "BVSc & AH is a 5.5-year professional veterinary degree that trains students to diagnose and treat animal diseases, perform surgery, and manage livestock production.",
+    "highlights": [
+      "Only path to become a licensed veterinarian",
+      "Government veterinary officer opportunities",
+      "Growing pet care industry in India",
+      "Scope in DRDO, military, zoos, and exports"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras Veterinary College (TANUVAS)",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Veterinary College, Namakkal (TANUVAS)",
+        "location": "Namakkal, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "IVRI Bareilly",
+        "location": "Bareilly, UP",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "GADVASU",
+        "location": "Ludhiana, PB",
+        "fees": "₹40,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Government Veterinary Officer",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Veterinarian (Private Clinic)",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Animal Scientist (ICAR)",
+        "avgSalary": "₹7 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Veterinary Anatomy, Physiology, Biochemistry",
+      "Year 2: Veterinary Microbiology, Pathology, Pharmacology",
+      "Year 3: Veterinary Medicine, Surgery, Clinical Practice",
+      "Year 4: Animal Nutrition, Livestock Production, Public Health",
+      "Year 5: Advanced Clinical, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is NEET mandatory for BVSc?",
+        "a": "Yes, NEET UG is mandatory for admission to BVSc in all states."
+      }
+    ]
+  },
+  {
+    "id": "dpharm",
+    "name": "D.Pharm",
+    "fullForm": "Diploma in Pharmacy",
+    "category": "Medical",
+    "icon": "fa-solid fa-prescription-bottle-medical",
+    "duration": "2 Years",
+    "level": "Diploma",
+    "eligibility": "10+2 with PCM/PCB, minimum 50%",
+    "admissionProcess": "State-level entrance / Merit-based",
+    "avgFees": "₹20,000 – ₹1,50,000/year",
+    "avgSalary": "₹2 – ₹4 LPA",
+    "popular": false,
+    "specializations": [
+      "Hospital Pharmacy",
+      "Clinical Pharmacy",
+      "Community Pharmacy"
+    ],
+    "skills": [
+      "Medicines Handling",
+      "Billing",
+      "Counseling",
+      "Basic First Aid"
+    ],
+    "description": "D.Pharm is a two-year diploma program that trains students in basic pharmaceutical sciences to work as licensed pharmacists in retail, hospital, or clinical settings.",
+    "highlights": [
+      "Short duration – 2 years",
+      "Eligible to register as a pharmacist",
+      "Can open a medical store"
+    ],
+    "topColleges": [
+      {
+        "name": "Govt. College of Pharmacy",
+        "location": "Chennai, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "PSG College of Pharmacy",
+        "location": "Coimbatore, TN",
+        "fees": "₹70,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Registered Pharmacist",
+        "avgSalary": "₹2 – ₹4 LPA"
+      },
+      {
+        "role": "Hospital Pharmacist",
+        "avgSalary": "₹2.5 – ₹4.5 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State Pharmacy Entrance",
+      "TNPCEE"
+    ],
+    "syllabus": [
+      "Year 1: Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Biochemistry",
+      "Year 2: Pharmacology, Community Pharmacy, Drug Store Management, Hospital Pharmacy"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do B.Pharm after D.Pharm?",
+        "a": "Yes, D.Pharm holders can pursue B.Pharm through lateral entry into the 2nd year."
+      }
+    ]
+  },
+  {
+    "id": "mbbs",
+    "name": "MBBS",
+    "fullForm": "Bachelor of Medicine and Bachelor of Surgery",
+    "category": "Medical",
+    "icon": "fa-solid fa-stethoscope",
+    "duration": "5.5 Years (incl. internship)",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB (Physics, Chemistry, Biology), minimum 50% aggregate, NEET qualified",
+    "admissionProcess": "NEET UG score-based counselling (All India + State quota)",
+    "avgFees": "₹20,000 – ₹25,00,000/year",
+    "avgSalary": "₹6 – ₹15 LPA",
+    "popular": true,
+    "specializations": [
+      "Anatomy",
+      "Physiology",
+      "Pathology",
+      "General Medicine",
+      "Surgery",
+      "Pediatrics"
+    ],
+    "skills": [
+      "Clinical Diagnosis",
+      "Patient Care",
+      "Medical Ethics",
+      "Emergency Response",
+      "Health Advocacy"
+    ],
+    "description": "MBBS is the most prestigious medical degree in India, covering comprehensive medical education including anatomy, physiology, pharmacology, pathology, surgery, and clinical rotations.",
+    "highlights": [
+      "Most respected medical degree in India",
+      "Mandatory for practicing medicine legally",
+      "Leads to specialization via MD/MS",
+      "Government medical colleges offer affordable education"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras Medical College",
+        "location": "Chennai, TN",
+        "fees": "₹28,000/year"
+      },
+      {
+        "name": "AIIMS Delhi",
+        "location": "New Delhi",
+        "fees": "₹5,500/year"
+      },
+      {
+        "name": "JIPMER Puducherry",
+        "location": "Puducherry",
+        "fees": "₹10,950/year"
+      },
+      {
+        "name": "CMC Vellore",
+        "location": "Vellore, TN",
+        "fees": "₹2,50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "General Physician",
+        "avgSalary": "₹6 – ₹12 LPA"
+      },
+      {
+        "role": "Surgeon (after MD/MS)",
+        "avgSalary": "₹15 – ₹40 LPA"
+      },
+      {
+        "role": "Medical Officer (Govt.)",
+        "avgSalary": "₹8 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NEET UG"
+    ],
+    "syllabus": [
+      "Year 1: Anatomy, Physiology, Biochemistry",
+      "Year 2: Pharmacology, Pathology, Microbiology, Forensic Medicine",
+      "Year 3: Community Medicine, ENT, Ophthalmology, Clinical postings",
+      "Year 4: Medicine, Surgery, Obstetrics & Gynaecology, Paediatrics",
+      "Year 5: Compulsory Rotatory Residential Internship (CRRI)"
+    ],
+    "faqs": [
+      {
+        "q": "Is NEET the only entrance exam for MBBS?",
+        "a": "Yes, NEET UG is the only entrance exam for MBBS admission in India."
+      }
+    ]
+  }
+]

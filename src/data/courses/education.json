@@ -1,0 +1,262 @@
+[
+  {
+    "id": "bed",
+    "name": "B.Ed",
+    "fullForm": "Bachelor of Education",
+    "category": "Education",
+    "icon": "fa-solid fa-chalkboard-teacher",
+    "duration": "2 Years",
+    "level": "Postgraduate (Professional)",
+    "eligibility": "Any Bachelor's degree with minimum 50%",
+    "admissionProcess": "CUET / State-level entrance (TANCET B.Ed) / Merit-based",
+    "avgFees": "₹10,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": true,
+    "specializations": [
+      "Mathematics Education",
+      "Science Education",
+      "Social Studies",
+      "English Teaching",
+      "Special Education"
+    ],
+    "skills": [
+      "Lesson Planning",
+      "Classroom Management",
+      "Curriculum Development",
+      "Educational Assessment",
+      "Child Psychology"
+    ],
+    "description": "B.Ed is a professional education degree that trains graduates to become school teachers. It is mandatory for teaching in classes 6–12 in India as per NCTE regulations.",
+    "highlights": [
+      "Mandatory for government school teacher recruitment",
+      "Eligible for TET (Teacher Eligibility Test)",
+      "Job security in government school system",
+      "Strong pension and benefits",
+      "CTET / TNTET eligibility"
+    ],
+    "topColleges": [
+      {
+        "name": "Lady Irwin College (DU)",
+        "location": "New Delhi",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Alagappa University B.Ed",
+        "location": "Karaikudi, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Tamil Nadu Teachers Education University",
+        "location": "Chennai, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Madurai Kamaraj University",
+        "location": "Madurai, TN",
+        "fees": "₹6,000/year"
+      },
+      {
+        "name": "Jamia Millia Islamia",
+        "location": "New Delhi",
+        "fees": "₹12,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "School Teacher (Govt.)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "School Teacher (Private)",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Education Counselor",
+        "avgSalary": "₹4 – ₹7 LPA"
+      },
+      {
+        "role": "Curriculum Developer",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Education Technology Trainer",
+        "avgSalary": "₹4 – ₹9 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "TANCET B.Ed",
+      "State-level B.Ed entrance"
+    ],
+    "syllabus": [
+      "Year 1: Childhood and Growing Up, Language across Curriculum, Learning & Teaching, Pedagogy of School Subjects",
+      "Year 2: Gender School & Society, Reading & Reflecting on Texts, School Internship (Teaching Practice), Elective papers"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Ed mandatory for school teaching?",
+        "a": "Yes, B.Ed is mandatory for teaching classes 6-12 in India as per the Right to Education Act and NCTE norms."
+      },
+      {
+        "q": "Can I do B.Ed online?",
+        "a": "IGNOU and some state open universities offer B.Ed through distance/open mode. However, teaching internship must be done in person."
+      }
+    ]
+  },
+  {
+    "id": "deled",
+    "name": "D.El.Ed",
+    "fullForm": "Diploma in Elementary Education",
+    "category": "Education",
+    "icon": "fa-solid fa-pencil",
+    "duration": "2 Years",
+    "level": "Diploma",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "State-level entrance / Merit-based",
+    "avgFees": "₹5,000 – ₹50,000/year",
+    "avgSalary": "₹2.5 – ₹5 LPA",
+    "popular": false,
+    "specializations": [
+      "Primary Education",
+      "Child Development",
+      "Environmental Studies Teaching"
+    ],
+    "skills": [
+      "Activity-based Learning",
+      "Child Psychology",
+      "Creative Teaching",
+      "Classroom Management"
+    ],
+    "description": "D.El.Ed (formerly D.T.Ed) is a 2-year diploma that qualifies candidates to teach classes 1–8 (Primary and Upper Primary). It is required for TET exams for primary school teaching.",
+    "highlights": [
+      "Mandatory for primary school (Class 1-8) teaching",
+      "Lower eligibility compared to B.Ed",
+      "Government school jobs after CTET/TET",
+      "Affordable course in government institutes"
+    ],
+    "topColleges": [
+      {
+        "name": "DIET (District Institute of Education and Training)",
+        "location": "All Districts, TN",
+        "fees": "₹3,000/year"
+      },
+      {
+        "name": "SCERT (State Council of Educational Research)",
+        "location": "Chennai, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "RIE (Regional Institute of Education) NCERT",
+        "location": "Mysuru, KA",
+        "fees": "₹8,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Primary School Teacher (Govt.)",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Anganwadi Worker / Supervisor",
+        "avgSalary": "₹2.5 – ₹4 LPA"
+      },
+      {
+        "role": "Private School Teacher",
+        "avgSalary": "₹2.5 – ₹4 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State D.El.Ed Entrance",
+      "District-level selection"
+    ],
+    "syllabus": [
+      "Year 1: Child Development, Language Education, Environmental Studies, Mathematics Education, Art Education",
+      "Year 2: Social Studies Education, School Internship, Community Work, Physical Education"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between D.El.Ed and B.Ed?",
+        "a": "D.El.Ed qualifies for Classes 1-8 teaching; B.Ed qualifies for Classes 6-12 teaching. B.Ed requires a graduation degree."
+      }
+    ]
+  },
+  {
+    "id": "med",
+    "name": "M.Ed",
+    "fullForm": "Master of Education",
+    "category": "Education",
+    "icon": "fa-solid fa-graduation-cap",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Ed with minimum 50%",
+    "admissionProcess": "CUET PG / State entrance / Merit-based",
+    "avgFees": "₹10,000 – ₹1,00,000/year",
+    "avgSalary": "₹4 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "Educational Administration",
+      "Educational Psychology",
+      "Curriculum and Instruction",
+      "Special Education"
+    ],
+    "skills": [
+      "Educational Research",
+      "Curriculum Design",
+      "School Leadership",
+      "Educational Assessment"
+    ],
+    "description": "M.Ed is a postgraduate degree for education professionals who want to become education researchers, administrators, or teacher educators. It is required for lecturers in B.Ed colleges.",
+    "highlights": [
+      "Required for teaching in B.Ed colleges",
+      "Career in educational administration",
+      "Research in education sector",
+      "PhD pathway in Education"
+    ],
+    "topColleges": [
+      {
+        "name": "Alagappa University",
+        "location": "Karaikudi, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "BHU Faculty of Education",
+        "location": "Varanasi, UP",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Jamia Millia Islamia",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Lecturer (B.Ed College)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Education Officer",
+        "avgSalary": "₹5 – ₹9 LPA"
+      },
+      {
+        "role": "School Principal",
+        "avgSalary": "₹6 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "University entrance"
+    ],
+    "syllabus": [
+      "Year 1: Philosophy of Education, Educational Psychology, Research Methodology, Educational Technology",
+      "Year 2: Curriculum Studies, School Management, Dissertation, Specialization papers"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Ed required for NET in Education?",
+        "a": "Yes, UGC NET in Education requires at least 55% in M.Ed for eligibility."
+      }
+    ]
+  }
+]

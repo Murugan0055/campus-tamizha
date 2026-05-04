@@ -1,0 +1,84 @@
+[
+  {
+    "id": "bdes",
+    "name": "B.Des",
+    "fullForm": "Bachelor of Design",
+    "category": "Design",
+    "icon": "fa-solid fa-pen-nib",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "UCEED / NID DAT / NIFT Entrance / Portfolio review",
+    "avgFees": "₹1,00,000 – ₹6,00,000/year",
+    "avgSalary": "₹4 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "UX/UI Design",
+      "Fashion Design",
+      "Product Design",
+      "Graphic Design",
+      "Interior Design"
+    ],
+    "skills": [
+      "Creative Design",
+      "Sketching",
+      "Prototyping Tools",
+      "Visual Communication"
+    ],
+    "description": "B.Des is a four-year creative program covering UI/UX design, product design, graphic design, fashion design, and communication design.",
+    "highlights": [
+      "Booming demand for UX/UI designers",
+      "Freelancing and entrepreneurship opportunities",
+      "Top institutes have excellent placement records"
+    ],
+    "topColleges": [
+      {
+        "name": "NID Ahmedabad",
+        "location": "Ahmedabad, GJ",
+        "fees": "₹3,68,000/year"
+      },
+      {
+        "name": "NIFT Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "IIT Bombay (IDC)",
+        "location": "Mumbai, MH",
+        "fees": "₹2,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "UI/UX Designer",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Product Designer",
+        "avgSalary": "₹6 – ₹18 LPA"
+      },
+      {
+        "role": "Fashion Designer",
+        "avgSalary": "₹4 – ₹12 LPA"
+      }
+    ],
+    "entranceExams": [
+      "UCEED",
+      "NID DAT",
+      "NIFT Entrance",
+      "CEED"
+    ],
+    "syllabus": [
+      "Year 1: Design Fundamentals, Drawing, Color Theory, Digital Tools, Design History",
+      "Year 2: Typography, Branding, User Research, Prototyping, Photography",
+      "Year 3: UI/UX Design, Product Design, Studio projects, Internship",
+      "Year 4: Advanced specialization, Portfolio development, Thesis project"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Des better than B.Tech for design careers?",
+        "a": "Yes, B.Des is specifically tailored for design careers with creative skills and portfolio building."
+      }
+    ]
+  }
+]

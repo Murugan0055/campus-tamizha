@@ -1,14 +1,30 @@
 /* eslint-disable no-unused-vars */
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import collegeData from '../data/tnCollegeData.json';
+import medicalData from '../data/medicalCollegesData.json';
+import artsScienceData from '../data/artsScienceCollegesData.json';
+import managementData from '../data/managementCollegesData.json';
+import lawData from '../data/lawCollegesData.json';
+import agricultureData from '../data/agricultureCollegesData.json';
+import architectureData from '../data/architectureCollegesData.json';
+import polytechnicData from '../data/polytechnicCollegesData.json';
+import educationData from '../data/educationCollegesData.json';
 import '../assets/css/collegePredictor.css';
 
-// Extract unique fields from all colleges
-const ALL_FIELDS = [...new Set(
-  collegeData.flatMap(c => Object.keys(c.fields))
-)].sort();
+/* ── Degree Categories Config ── */
+const DEGREE_CATEGORIES = [
+  { value: 'Engineering', label: 'B.E / B.Tech (Engineering)', icon: 'fa-solid fa-microchip', data: collegeData },
+  { value: 'Medical', label: 'MBBS / BDS / Nursing (Medical)', icon: 'fa-solid fa-stethoscope', data: medicalData },
+  { value: 'Arts & Science', label: 'B.Sc / B.A / B.Com (Arts & Science)', icon: 'fa-solid fa-book-open', data: artsScienceData },
+  { value: 'Law', label: 'LL.B / LL.M (Law)', icon: 'fa-solid fa-gavel', data: lawData },
+  { value: 'Agriculture', label: 'B.Sc Agriculture', icon: 'fa-solid fa-seedling', data: agricultureData },
+  { value: 'Architecture', label: 'B.Arch / B.Plan (Architecture)', icon: 'fa-solid fa-drafting-compass', data: architectureData },
+  { value: 'Polytechnic', label: 'Diploma Programs (Polytechnic)', icon: 'fa-solid fa-tools', data: polytechnicData },
+  { value: 'Education', label: 'B.Ed / M.Ed (Education)', icon: 'fa-solid fa-chalkboard-teacher', data: educationData },
+  { value: 'Management', label: 'PGPM / PGDM (Management)', icon: 'fa-solid fa-briefcase', data: managementData },
+];
 
 const COMMUNITIES = [
   { value: 'OC', label: 'OC (General)' },
@@ -21,22 +37,34 @@ const COMMUNITIES = [
 /* ── Custom Dropdown Component ── */
 function CustomDropdown({ options, value, onChange, placeholder, error, icon }) {
   const [isOpen, setIsOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState('');
   const ref = useRef(null);
+  const searchRef = useRef(null);
 
   useEffect(() => {
-    const handler = (e) => { if (ref.current && !ref.current.contains(e.target)) setIsOpen(false); };
+    const handler = (e) => { if (ref.current && !ref.current.contains(e.target)) { setIsOpen(false); setSearchTerm(''); } };
     document.addEventListener('mousedown', handler);
     return () => document.removeEventListener('mousedown', handler);
   }, []);
 
+  useEffect(() => {
+    if (isOpen && searchRef.current && options.length > 10) {
+      searchRef.current.focus();
+    }
+  }, [isOpen, options.length]);
+
   const selectedLabel = options.find(o => o.value === value)?.label || '';
+
+  const filteredOptions = searchTerm
+    ? options.filter(o => o.label.toLowerCase().includes(searchTerm.toLowerCase()))
+    : options;
 
   return (
     <div className="cp__custom__dropdown" ref={ref}>
       <button
         type="button"
         className={`cp__dropdown__trigger ${isOpen ? 'open' : ''} ${error ? 'has-error' : ''}`}
-        onClick={() => setIsOpen(!isOpen)}
+        onClick={() => { setIsOpen(!isOpen); setSearchTerm(''); }}
       >
         <div className="cp__dd__left">
           {icon && <i className={icon}></i>}
@@ -48,28 +76,46 @@ function CustomDropdown({ options, value, onChange, placeholder, error, icon }) 
       </button>
       <AnimatePresence>
         {isOpen && (
-          <motion.ul
+          <motion.div
             className="cp__dropdown__menu"
             initial={{ opacity: 0, y: -8, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.96 }}
             transition={{ duration: 0.2 }}
           >
-            {options.map(opt => (
-              <li
-                key={opt.value}
-                className={`cp__dropdown__item ${value === opt.value ? 'active' : ''}`}
-                onClick={() => { onChange(opt.value); setIsOpen(false); }}
-              >
-                <span>{opt.label}</span>
-                {value === opt.value && (
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primaryColor)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                    <polyline points="20 6 9 17 4 12" />
-                  </svg>
-                )}
-              </li>
-            ))}
-          </motion.ul>
+            {options.length > 10 && (
+              <div className="cp__dropdown__search">
+                <i className="fa-solid fa-magnifying-glass"></i>
+                <input
+                  ref={searchRef}
+                  type="text"
+                  placeholder="Search..."
+                  value={searchTerm}
+                  onChange={e => setSearchTerm(e.target.value)}
+                  onClick={e => e.stopPropagation()}
+                />
+              </div>
+            )}
+            <ul className="cp__dropdown__list">
+              {filteredOptions.map(opt => (
+                <li
+                  key={opt.value}
+                  className={`cp__dropdown__item ${value === opt.value ? 'active' : ''}`}
+                  onClick={() => { onChange(opt.value); setIsOpen(false); setSearchTerm(''); }}
+                >
+                  <span>{opt.label}</span>
+                  {value === opt.value && (
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primaryColor)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  )}
+                </li>
+              ))}
+              {filteredOptions.length === 0 && (
+                <li className="cp__dropdown__empty">No matches found</li>
+              )}
+            </ul>
+          </motion.div>
         )}
       </AnimatePresence>
     </div>
@@ -98,6 +144,7 @@ export default function CollegePredictor() {
   const [formData, setFormData] = useState({
     fullName: '',
     phone: '',
+    degree: '',
     field: '',
     community: '',
     cutoff: '',
@@ -105,8 +152,39 @@ export default function CollegePredictor() {
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
 
+  // Check if the selected degree is Engineering (has numeric cutoffs)
+  const isEngineering = formData.degree === 'Engineering';
+
+  // Get the current category config
+  const currentCategory = DEGREE_CATEGORIES.find(d => d.value === formData.degree);
+
+  // Get course/field options dynamically based on selected degree
+  const fieldOptions = useMemo(() => {
+    if (!currentCategory) return [];
+    const allFields = [...new Set(
+      currentCategory.data.flatMap(c => Object.keys(c.fields))
+    )].sort();
+    return allFields.map(f => ({ value: f, label: f }));
+  }, [currentCategory]);
+
+  // Total colleges across all categories
+  const totalColleges = useMemo(() =>
+    DEGREE_CATEGORIES.reduce((sum, cat) => sum + cat.data.length, 0)
+  , []);
+
   const handleChange = (key, value) => {
-    setFormData(prev => ({ ...prev, [key]: value }));
+    setFormData(prev => {
+      const updated = { ...prev, [key]: value };
+      // Reset dependent fields when degree changes
+      if (key === 'degree') {
+        updated.field = '';
+        if (value !== 'Engineering') {
+          updated.community = '';
+          updated.cutoff = '';
+        }
+      }
+      return updated;
+    });
     if (errors[key]) setErrors(prev => ({ ...prev, [key]: '' }));
   };
 
@@ -115,13 +193,18 @@ export default function CollegePredictor() {
     if (!formData.fullName.trim()) e.fullName = 'Full name is required';
     if (!formData.phone.trim()) e.phone = 'Phone number is required';
     else if (!/^[6-9]\d{9}$/.test(formData.phone)) e.phone = 'Enter a valid 10-digit mobile number';
-    if (!formData.field) e.field = 'Please select an engineering field';
-    if (!formData.community) e.community = 'Please select your community';
-    if (!formData.cutoff) e.cutoff = 'Cutoff marks are required';
-    else {
-      const n = parseFloat(formData.cutoff);
-      if (isNaN(n) || n < 0 || n > 200) e.cutoff = 'Enter a valid cutoff (0 – 200)';
+    if (!formData.degree) e.degree = 'Please select a degree category';
+    if (!formData.field) e.field = 'Please select a course / branch';
+
+    if (isEngineering) {
+      if (!formData.community) e.community = 'Please select your community';
+      if (!formData.cutoff) e.cutoff = 'Cutoff marks are required';
+      else {
+        const n = parseFloat(formData.cutoff);
+        if (isNaN(n) || n < 0 || n > 200) e.cutoff = 'Enter a valid cutoff (0 – 200)';
+      }
     }
+
     setErrors(e);
     return Object.keys(e).length === 0;
   };
@@ -130,24 +213,31 @@ export default function CollegePredictor() {
     e.preventDefault();
     if (validate()) {
       setIsSubmitting(true);
-      // Brief animation delay for polish
       await new Promise(r => setTimeout(r, 600));
       const params = new URLSearchParams({
         name: formData.fullName,
         phone: formData.phone,
+        degree: formData.degree,
         field: formData.field,
-        community: formData.community,
-        cutoff: formData.cutoff,
       });
+      if (isEngineering) {
+        params.set('community', formData.community);
+        params.set('cutoff', formData.cutoff);
+      }
       navigate(`/college-results?${params.toString()}`);
     }
   };
 
-  const fieldOptions = ALL_FIELDS.map(f => ({ value: f, label: f }));
-
   // Calculate completion percentage
-  const filledFields = Object.values(formData).filter(v => v !== '').length;
-  const completionPercent = (filledFields / 5) * 100;
+  const totalRequired = isEngineering ? 6 : 4; // name, phone, degree, field (+community, cutoff for engg)
+  const filledFields = [
+    formData.fullName,
+    formData.phone,
+    formData.degree,
+    formData.field,
+    ...(isEngineering ? [formData.community, formData.cutoff] : []),
+  ].filter(v => v !== '').length;
+  const completionPercent = (filledFields / totalRequired) * 100;
 
   return (
     <div className="cp__section" id="college-predictor">
@@ -173,11 +263,11 @@ export default function CollegePredictor() {
           <div className="cp__badge__wrapper">
             <span className="cp__badge">
               <i className="fa-solid fa-wand-magic-sparkles"></i>
-              TNEA College Predictor
+              College Predictor
             </span>
           </div>
           <h2>Discover Your <span className="cp__gradient__text">Perfect College</span></h2>
-          <p>Enter your TNEA cutoff marks and let our intelligent predictor match you with the best Tamil Nadu engineering colleges suited to your profile.</p>
+          <p>Enter your details and let our intelligent predictor match you with the best Tamil Nadu colleges suited to your profile — across Engineering, Medical, Arts, Law & more.</p>
         </motion.div>
 
         {/* ── Stats Bar ── */}
@@ -188,9 +278,9 @@ export default function CollegePredictor() {
           transition={{ duration: 0.6, delay: 0.15 }}
           viewport={{ once: true }}
         >
-          <AnimatedStat icon="fa-solid fa-building-columns" number={`${collegeData.length}+`} label="Colleges" />
+          <AnimatedStat icon="fa-solid fa-building-columns" number={`${totalColleges}+`} label="Colleges" />
           <div className="cp__stat__divider"></div>
-          <AnimatedStat icon="fa-solid fa-graduation-cap" number={`${ALL_FIELDS.length}+`} label="Branches" />
+          <AnimatedStat icon="fa-solid fa-layer-group" number={`${DEGREE_CATEGORIES.length}`} label="Degree Types" />
           <div className="cp__stat__divider"></div>
           <AnimatedStat icon="fa-solid fa-users" number="5" label="Categories" />
           <div className="cp__stat__divider"></div>
@@ -276,68 +366,105 @@ export default function CollegePredictor() {
                 <i className="fa-solid fa-graduation-cap"></i>
                 <span>Academic Preferences</span>
               </div>
+
+              {/* Degree Category */}
               <div className="cp__form__row">
-                {/* Engineering Field */}
                 <div className="cp__form__group">
-                  <label>Engineering Branch <span className="cp__required">*</span></label>
+                  <label>Degree Category <span className="cp__required">*</span></label>
+                  <CustomDropdown
+                    options={DEGREE_CATEGORIES.map(d => ({ value: d.value, label: d.label }))}
+                    value={formData.degree}
+                    onChange={v => handleChange('degree', v)}
+                    placeholder="Select degree type"
+                    error={errors.degree}
+                    icon={currentCategory?.icon || 'fa-solid fa-graduation-cap'}
+                  />
+                  {errors.degree && <span className="cp__error"><i className="fa-solid fa-triangle-exclamation"></i> {errors.degree}</span>}
+                </div>
+
+                {/* Course / Branch (shown only after degree is selected) */}
+                <div className="cp__form__group">
+                  <label>{isEngineering ? 'Engineering Branch' : 'Course / Program'} <span className="cp__required">*</span></label>
                   <CustomDropdown
                     options={fieldOptions}
                     value={formData.field}
                     onChange={v => handleChange('field', v)}
-                    placeholder="Select your branch"
+                    placeholder={formData.degree ? 'Select your course' : 'Select degree first'}
                     error={errors.field}
-                    icon="fa-solid fa-microchip"
+                    icon={isEngineering ? 'fa-solid fa-microchip' : 'fa-solid fa-book'}
                   />
                   {errors.field && <span className="cp__error"><i className="fa-solid fa-triangle-exclamation"></i> {errors.field}</span>}
                 </div>
-
-                {/* Community */}
-                <div className="cp__form__group">
-                  <label>Community Category <span className="cp__required">*</span></label>
-                  <CustomDropdown
-                    options={COMMUNITIES}
-                    value={formData.community}
-                    onChange={v => handleChange('community', v)}
-                    placeholder="Select your community"
-                    error={errors.community}
-                    icon="fa-solid fa-users"
-                  />
-                  {errors.community && <span className="cp__error"><i className="fa-solid fa-triangle-exclamation"></i> {errors.community}</span>}
-                </div>
               </div>
-            </div>
 
-            {/* ── Row 3: Cutoff ── */}
-            <div className="cp__form__section">
-              <div className="cp__section__title">
-                <i className="fa-solid fa-chart-line"></i>
-                <span>Cutoff Details</span>
-              </div>
-              <div className="cp__form__row cp__row--single">
-                <div className="cp__form__group cp__cutoff__group">
-                  <label htmlFor="cp-cutoff">TNEA Cutoff Marks <span className="cp__required">*</span></label>
-                  <div className={`cp__input__wrap cp__cutoff__input ${errors.cutoff ? 'has-error' : ''} ${formData.cutoff ? 'filled' : ''}`}>
-                    <i className="fa-solid fa-chart-line cp__input__icon"></i>
-                    <input
-                      id="cp-cutoff"
-                      type="number"
-                      step="0.5"
-                      min="0"
-                      max="200"
-                      placeholder="Enter your cutoff (0 – 200)"
-                      value={formData.cutoff}
-                      onChange={e => handleChange('cutoff', e.target.value)}
+              {/* Community — Engineering only */}
+              {isEngineering && (
+                <div className="cp__form__row">
+                  <div className="cp__form__group">
+                    <label>Community Category <span className="cp__required">*</span></label>
+                    <CustomDropdown
+                      options={COMMUNITIES}
+                      value={formData.community}
+                      onChange={v => handleChange('community', v)}
+                      placeholder="Select your community"
+                      error={errors.community}
+                      icon="fa-solid fa-users"
                     />
-                    {formData.cutoff && <span className="cp__cutoff__badge">{formData.cutoff} / 200</span>}
+                    {errors.community && <span className="cp__error"><i className="fa-solid fa-triangle-exclamation"></i> {errors.community}</span>}
                   </div>
-                  {errors.cutoff && <span className="cp__error"><i className="fa-solid fa-triangle-exclamation"></i> {errors.cutoff}</span>}
-                  <div className="cp__cutoff__hint">
-                    <i className="fa-solid fa-circle-info"></i>
-                    Cutoff = Mathematics + Physics/2 + Chemistry/2 (Max: 200)
+                </div>
+              )}
+            </div>
+
+            {/* ── Row 3: Cutoff — Engineering only ── */}
+            {isEngineering && (
+              <div className="cp__form__section">
+                <div className="cp__section__title">
+                  <i className="fa-solid fa-chart-line"></i>
+                  <span>Cutoff Details</span>
+                </div>
+                <div className="cp__form__row cp__row--single">
+                  <div className="cp__form__group cp__cutoff__group">
+                    <label htmlFor="cp-cutoff">TNEA Cutoff Marks <span className="cp__required">*</span></label>
+                    <div className={`cp__input__wrap cp__cutoff__input ${errors.cutoff ? 'has-error' : ''} ${formData.cutoff ? 'filled' : ''}`}>
+                      <i className="fa-solid fa-chart-line cp__input__icon"></i>
+                      <input
+                        id="cp-cutoff"
+                        type="number"
+                        step="0.5"
+                        min="0"
+                        max="200"
+                        placeholder="Enter your cutoff (0 – 200)"
+                        value={formData.cutoff}
+                        onChange={e => handleChange('cutoff', e.target.value)}
+                      />
+                      {formData.cutoff && <span className="cp__cutoff__badge">{formData.cutoff} / 200</span>}
+                    </div>
+                    {errors.cutoff && <span className="cp__error"><i className="fa-solid fa-triangle-exclamation"></i> {errors.cutoff}</span>}
+                    <div className="cp__cutoff__hint">
+                      <i className="fa-solid fa-circle-info"></i>
+                      Cutoff = Mathematics + Physics/2 + Chemistry/2 (Max: 200)
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
+            )}
+
+            {/* ── Non-Engineering Info Banner ── */}
+            {formData.degree && !isEngineering && (
+              <motion.div
+                className="cp__info__banner"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.3 }}
+              >
+                <i className="fa-solid fa-circle-info"></i>
+                <div>
+                  <strong>{currentCategory?.label}</strong>
+                  <p>We&apos;ll show you all {currentCategory?.data.length} colleges offering {formData.degree} programs in Tamil Nadu with their admission details and cutoff information.</p>
+                </div>
+              </motion.div>
+            )}
 
             {/* ── Submit ── */}
             <div className="cp__submit__wrapper">
@@ -356,7 +483,7 @@ export default function CollegePredictor() {
                 ) : (
                   <>
                     <i className="fa-solid fa-magnifying-glass"></i>
-                    Find My Colleges
+                    {isEngineering ? 'Find My Colleges' : 'Explore Colleges'}
                     <svg className="cp__btn__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <line x1="5" y1="12" x2="19" y2="12" />
                       <polyline points="12 5 19 12 12 19" />
@@ -392,7 +519,7 @@ export default function CollegePredictor() {
           </div>
           <div className="cp__trust__item">
             <i className="fa-solid fa-star"></i>
-            <span>TNEA Official</span>
+            <span>Official Data</span>
           </div>
         </motion.div>
 

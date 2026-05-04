@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "ba",
+    "name": "BA",
+    "fullForm": "Bachelor of Arts",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-palette",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45-50%",
+    "admissionProcess": "Merit-based (HSC marks) / CUET for central universities / TNGASA counselling for govt colleges",
+    "avgFees": "₹1,350 – ₹50,000/year",
+    "avgSalary": "₹2.5 – ₹5 LPA",
+    "popular": true,
+    "specializations": [
+      "English Literature",
+      "Tamil",
+      "Economics",
+      "History",
+      "Political Science",
+      "Sociology",
+      "Psychology",
+      "Geography",
+      "Public Administration",
+      "Defence & Strategic Studies",
+      "Journalism & Mass Communication",
+      "Social Work",
+      "Visual Communication",
+      "Arabic",
+      "Hindi"
+    ],
+    "skills": [
+      "Critical Thinking",
+      "Writing Skills",
+      "Social Analysis",
+      "Research",
+      "Public Speaking"
+    ],
+    "description": "BA is the most popular undergraduate degree in Tamil Nadu, offered by 494 colleges. It covers humanities subjects including English, Tamil, History, Economics, Political Science, Sociology, Psychology and more. Strong foundation for civil services, teaching, journalism, and law.",
+    "highlights": [
+      "Best preparation for UPSC / TNPSC Civil Services",
+      "Most affordable degree — govt colleges from ₹1,350/year",
+      "Gateway to MA, B.Ed, LLB, MSW",
+      "Available in 494 colleges across Tamil Nadu"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹1,350/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹11,900/year"
+      },
+      {
+        "name": "Madras Christian College (MCC)",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Ethiraj College for Women",
+        "location": "Chennai, TN",
+        "fees": "₹9,456/year"
+      },
+      {
+        "name": "MOP Vaishnav College for Women",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "St. Joseph's College (Autonomous)",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Quaide-E-Millath Govt College for Women",
+        "location": "Chennai, TN",
+        "fees": "₹1,350/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Civil Services (IAS/IPS/IRS)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "TNPSC Group I/II Officer",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Content Writer / Editor",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Journalist / Reporter",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "HR Executive",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Teacher (after B.Ed)",
+        "avgSalary": "₹3 – ₹7 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET UG",
+      "TNGASA Counselling",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Foundation papers in chosen major & minors, Language papers (Tamil / English)",
+      "Year 2: Core papers in specialization, Allied subjects, Skill-based electives",
+      "Year 3: Advanced core papers, Project / Dissertation, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BA useful for government jobs?",
+        "a": "Yes, BA graduates are eligible for most government exams including UPSC, TNPSC, SSC, Railways, and Banking."
+      },
+      {
+        "q": "Which BA specialization is best for UPSC?",
+        "a": "Political Science, History, Public Administration, and Geography are highly preferred for UPSC Civil Services."
+      }
+    ]
+  },
+  {
+    "id": "bfa",
+    "name": "BFA",
+    "fullForm": "Bachelor of Fine Arts",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-paintbrush",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45-50%; portfolio/aptitude test for some colleges",
+    "admissionProcess": "Entrance exams (BHU, NSD, JNAFAU) / Portfolio review / Merit",
+    "avgFees": "₹5,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Painting",
+      "Sculpture",
+      "Applied Arts",
+      "Art History",
+      "Photography",
+      "Printmaking",
+      "Ceramic Art"
+    ],
+    "skills": [
+      "Visual Art",
+      "Creative Expression",
+      "Art Direction",
+      "Digital Illustration",
+      "Conceptual Design"
+    ],
+    "description": "BFA is a four-year undergraduate program focused on fine arts, visual arts, painting, sculpture, and applied arts. Graduates find careers in art direction, animation, game design, and education. Government College of Fine Arts in Chennai is the premier Tamil Nadu institution.",
+    "highlights": [
+      "Growing animation and gaming industry in Tamil Nadu",
+      "Opportunities in advertising and media",
+      "Teaching career in arts colleges",
+      "Freelance and gallery art careers"
+    ],
+    "topColleges": [
+      {
+        "name": "Government College of Fine Arts",
+        "location": "Chennai, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "Government College of Fine Arts",
+        "location": "Kumbakonam, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "BHU Faculty of Visual Arts",
+        "location": "Varanasi, UP",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "JNAFAU",
+        "location": "Hyderabad, TS",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Sir J.J. School of Art",
+        "location": "Mumbai, MH",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Art Director",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Animator",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Illustrator / Graphic Designer",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Art Teacher",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Game Artist",
+        "avgSalary": "₹5 – ₹14 LPA"
+      }
+    ],
+    "entranceExams": [
+      "BHU UET",
+      "JNAFAU Entrance",
+      "State Fine Arts Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Drawing, Color Theory, Art History, Design Fundamentals",
+      "Year 2: Painting / Sculpture (Specialization), Typography, Photography",
+      "Year 3: Advanced Studio Practice, Digital Art, Exhibition Design",
+      "Year 4: Thesis Exhibition, Portfolio Development, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Can BFA graduates work in animation studios?",
+        "a": "Yes, Tamil Nadu animation studios like Tata Elxsi and DQ Entertainment hire BFA graduates."
+      }
+    ]
+  },
+  {
+    "id": "bsc",
+    "name": "B.Sc",
+    "fullForm": "Bachelor of Science",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-flask",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Science stream (PCM / PCB), minimum 50%",
+    "admissionProcess": "Merit-based (HSC marks) / CUET UG / TNGASA counselling for govt colleges",
+    "avgFees": "₹3,000 – ₹2,00,000/year",
+    "avgSalary": "₹2 – ₹9 LPA",
+    "popular": true,
+    "specializations": [
+      "Mathematics",
+      "Physics",
+      "Chemistry",
+      "Computer Science",
+      "Information Technology",
+      "Botany",
+      "Zoology",
+      "Biotechnology",
+      "Biochemistry",
+      "Microbiology",
+      "Statistics",
+      "Electronics",
+      "Nursing",
+      "Food & Nutrition",
+      "Environmental Science",
+      "Psychology",
+      "Data Science",
+      "Artificial Intelligence"
+    ],
+    "skills": [
+      "Analytical Thinking",
+      "Laboratory Skills",
+      "Data Analysis",
+      "Research Methodology",
+      "Problem Solving"
+    ],
+    "description": "B.Sc is one of the most popular science undergraduate degrees in Tamil Nadu, offered by 858+ colleges. Specializations range from pure sciences (Physics, Chemistry, Maths) to applied fields (Computer Science, Biotechnology, Data Science). Combines theory with extensive lab work.",
+    "highlights": [
+      "858+ colleges across Tamil Nadu offer B.Sc",
+      "Computer Science is the most sought-after specialization (479+ colleges)",
+      "Gateway to M.Sc, MCA, MBA, B.Ed, UPSC",
+      "Strong industry demand in IT, pharma, biotech, and research"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹3,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹32,900/year (total 3yr)"
+      },
+      {
+        "name": "Madras Christian College (MCC)",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹7,000/year"
+      },
+      {
+        "name": "PSGR Krishnammal College for Women",
+        "location": "Coimbatore, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Thiagarajar College",
+        "location": "Madurai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "St. Joseph's College (Autonomous)",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹6,000/year"
+      },
+      {
+        "name": "Kamaraj College",
+        "location": "Tuticorin, TN",
+        "fees": "₹1,197/3yr (lowest)"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer (CS/IT)",
+        "avgSalary": "₹3 – ₹12 LPA"
+      },
+      {
+        "role": "Data Analyst",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Research Scientist",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Lab Technician / Chemist",
+        "avgSalary": "₹2.5 – ₹6 LPA"
+      },
+      {
+        "role": "Quality Control Manager",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Biotech / Pharma Associate",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Teacher / Lecturer (after B.Ed / NET)",
+        "avgSalary": "₹3 – ₹7 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET UG",
+      "TNGASA Counselling",
+      "ICAR AIEEA (Agriculture/Biotech)",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Core subject fundamentals, Language papers, Allied subjects, Practical labs",
+      "Year 2: Advanced core papers, Elective subjects, Lab practicals, Skill-based subjects",
+      "Year 3: Major electives, Project work, Internship, Comprehensive lab practicals"
+    ],
+    "faqs": [
+      {
+        "q": "Which B.Sc specialization has the best placement?",
+        "a": "B.Sc Computer Science and B.Sc IT have the highest placement rates, with top recruiters like TCS, Infosys, Wipro, Google, and Amazon."
+      },
+      {
+        "q": "Can B.Sc students appear for UPSC?",
+        "a": "Yes, B.Sc graduates are eligible for UPSC Civil Services. Physics, Chemistry, Maths, and Geography are popular optional subjects."
+      }
+    ]
+  },
+  {
+    "id": "bcom",
+    "name": "B.Com",
+    "fullForm": "Bachelor of Commerce",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-coins",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream (Commerce preferred), minimum 45-50%",
+    "admissionProcess": "Merit-based (HSC marks) / CUET UG / TNGASA counselling for govt colleges",
+    "avgFees": "₹1,500 – ₹60,000/year",
+    "avgSalary": "₹2.5 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "General Commerce",
+      "Accounting & Finance",
+      "Corporate Secretaryship",
+      "Computer Applications",
+      "Banking & Insurance",
+      "Taxation",
+      "E-Commerce",
+      "Co-operation"
+    ],
+    "skills": [
+      "Financial Accounting",
+      "Taxation Knowledge",
+      "Business Communication",
+      "Tally / ERP Software",
+      "Analytical Skills"
+    ],
+    "description": "B.Com is one of Tamil Nadu's most popular commerce degrees, offered across 500+ colleges. It provides foundational knowledge in accounting, finance, taxation, business law, and management. Strong pathway to CA, CS, MBA, and government banking exams.",
+    "highlights": [
+      "Ideal gateway for CA / CS / CMA professional certifications",
+      "High demand in banking, finance, and corporate sectors",
+      "Available in most government arts & science colleges",
+      "Strong placement in accounting and finance roles"
+    ],
+    "topColleges": [
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "Guru Nanak College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹18,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹1,500/year"
+      },
+      {
+        "name": "Thiagarajar College",
+        "location": "Madurai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "St. Xavier's College (Autonomous)",
+        "location": "Palayamkottai, TN",
+        "fees": "₹12,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Accountant / Financial Analyst",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "Tax Consultant / GST Analyst",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Banking Officer (IBPS / SBI PO)",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Company Secretary (after CS)",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Chartered Accountant (after CA)",
+        "avgSalary": "₹8 – ₹25 LPA"
+      },
+      {
+        "role": "HR / Admin Executive",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET UG",
+      "TNGASA Counselling",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Financial Accounting, Business Economics, Business Law, Business Mathematics & Statistics",
+      "Year 2: Cost Accounting, Taxation, Company Law, Financial Management",
+      "Year 3: Auditing, Advanced Accounting, Strategic Management, Project / Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Com good for a CA career?",
+        "a": "Yes, B.Com is the most common undergraduate degree pursued alongside CA (Chartered Accountancy) due to curriculum alignment."
+      },
+      {
+        "q": "Can B.Com students appear for government bank exams?",
+        "a": "Yes, B.Com graduates are eligible for IBPS PO, SBI PO, RBI Grade B, and other banking recruitment exams."
+      }
+    ]
+  },
+  {
+    "id": "bba",
+    "name": "BBA",
+    "fullForm": "Bachelor of Business Administration",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-briefcase",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45-50%",
+    "admissionProcess": "Merit-based (HSC marks) / Management entrance tests / Direct admission",
+    "avgFees": "₹15,000 – ₹1,50,000/year",
+    "avgSalary": "₹2.5 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "General Management",
+      "Marketing",
+      "Finance",
+      "Human Resources",
+      "International Business",
+      "Entrepreneurship",
+      "Retail Management",
+      "Digital Marketing"
+    ],
+    "skills": [
+      "Management Principles",
+      "Marketing & Sales",
+      "Financial Planning",
+      "Leadership",
+      "Business Communication"
+    ],
+    "description": "BBA is a popular undergraduate management degree widely offered across Tamil Nadu. It equips students with business, marketing, finance, and human resource management skills. Preferred pathway to MBA and corporate careers.",
+    "highlights": [
+      "Direct MBA pathway after graduation",
+      "Strong corporate and entrepreneurship focus",
+      "Widely available in private arts & science colleges",
+      "Industry internships and live projects"
+    ],
+    "topColleges": [
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "MOP Vaishnav College for Women",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "Guru Nanak College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "Nehru Arts and Science College",
+        "location": "Coimbatore, TN",
+        "fees": "₹18,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Marketing Executive",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "HR Executive",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "Business Development Associate",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Sales Manager",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Entrepreneur",
+        "avgSalary": "Variable"
+      }
+    ],
+    "entranceExams": [
+      "CUET UG",
+      "College-level entrance",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Principles of Management, Business Economics, Financial Accounting, Business Communication",
+      "Year 2: Marketing Management, HRM, Financial Management, Business Statistics",
+      "Year 3: Strategic Management, Entrepreneurship, International Business, Internship & Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is BBA better than B.Com?",
+        "a": "BBA focuses on management and business skills, making it better for corporate careers and MBA. B.Com is better for CA/CS/accounting careers."
+      }
+    ]
+  },
+  {
+    "id": "bca",
+    "name": "BCA",
+    "fullForm": "Bachelor of Computer Applications",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-laptop-code",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream (Mathematics preferred), minimum 45-50%",
+    "admissionProcess": "Merit-based (HSC marks) / TNGASA counselling for govt colleges / College entrance",
+    "avgFees": "₹5,000 – ₹1,00,000/year",
+    "avgSalary": "₹2.5 – ₹8 LPA",
+    "popular": true,
+    "specializations": [
+      "Software Development",
+      "Web Development",
+      "Data Science",
+      "Cybersecurity",
+      "Artificial Intelligence",
+      "Cloud Computing",
+      "Mobile App Development"
+    ],
+    "skills": [
+      "Programming (Python, Java, C++)",
+      "Database Management (SQL)",
+      "Web Development",
+      "Software Engineering",
+      "Computer Networks"
+    ],
+    "description": "BCA is a popular undergraduate IT degree in Tamil Nadu, focusing on computer applications, software development, and programming. It is a preferred pathway for students without an engineering background who want to enter the IT industry. Available in government and private colleges across the state.",
+    "highlights": [
+      "IT industry-ready curriculum",
+      "Gateway to MCA, M.Sc (CS), MBA (IT)",
+      "Available in 300+ colleges across Tamil Nadu",
+      "Top recruiters: TCS, Infosys, Wipro, HCL, Cognizant"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹12,000/year"
+      },
+      {
+        "name": "DKM College for Women",
+        "location": "Vellore, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Guru Nanak College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer",
+        "avgSalary": "₹3 – ₹10 LPA"
+      },
+      {
+        "role": "Web Developer (Full Stack)",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "System Analyst",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Database Administrator",
+        "avgSalary": "₹3 – ₹8 LPA"
+      },
+      {
+        "role": "IT Support Engineer",
+        "avgSalary": "₹2.5 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET UG",
+      "TNGASA Counselling",
+      "College-level entrance",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: C Programming, Mathematics, Digital Computer Fundamentals, Data Structures",
+      "Year 2: Java, DBMS, Operating Systems, Web Technologies, Software Engineering",
+      "Year 3: Python, AI & ML basics, Cloud Computing, Project Work, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BCA equivalent to B.Tech CS?",
+        "a": "BCA and B.Tech CS cover similar programming topics, but B.Tech is an engineering degree with higher industry recognition for core tech roles. BCA is ideal for IT services and application development."
+      }
+    ]
+  },
+  {
+    "id": "bsw",
+    "name": "BSW",
+    "fullForm": "Bachelor of Social Work",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-hands-holding-circle",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45-50%",
+    "admissionProcess": "Merit-based (HSC marks) / TNGASA counselling for govt colleges",
+    "avgFees": "₹3,000 – ₹50,000/year",
+    "avgSalary": "₹2.5 – ₹5 LPA",
+    "popular": false,
+    "specializations": [
+      "Community Development",
+      "Medical & Psychiatric Social Work",
+      "Child Welfare",
+      "Labour Welfare",
+      "Rural Development",
+      "HR & Labour Studies"
+    ],
+    "skills": [
+      "Counselling",
+      "Community Mobilization",
+      "Case Work & Group Work",
+      "Social Research",
+      "NGO Management"
+    ],
+    "description": "BSW is a professional degree focused on social welfare, community development, and human services. Tamil Nadu has 31 colleges offering BSW. Graduates work in NGOs, government welfare departments, hospitals, and corporate CSR divisions.",
+    "highlights": [
+      "31 colleges in Tamil Nadu offer BSW",
+      "Pathway to MSW (Master of Social Work)",
+      "Government jobs in social welfare departments",
+      "Strong NGO and CSR sector demand"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras School of Social Work",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "Stella Maris College",
+        "location": "Chennai, TN",
+        "fees": "₹18,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Social Worker / Case Worker",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "HR Executive (Labour Welfare)",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Community Development Officer",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "NGO Program Coordinator",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "Government Welfare Officer (after exams)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNGASA Counselling",
+      "State-level merit",
+      "College-level entrance"
+    ],
+    "syllabus": [
+      "Year 1: Introduction to Social Work, Sociology, Psychology, Social Work Practice (Case Work)",
+      "Year 2: Group Work, Community Organization, Social Welfare Administration, Field Work",
+      "Year 3: Social Research, Labour Welfare, Medical Social Work, Project & Field Practicum"
+    ],
+    "faqs": [
+      {
+        "q": "Is BSW a government-recognized degree?",
+        "a": "Yes, BSW is recognized by UGC and graduates are eligible for government welfare department recruitment and TNPSC exams."
+      }
+    ]
+  },
+  {
+    "id": "ma",
+    "name": "MA",
+    "fullForm": "Master of Arts",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-book-open",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BA in relevant discipline, minimum 50%",
+    "admissionProcess": "Merit-based / CUET PG / TANCET / University entrance exams",
+    "avgFees": "₹5,000 – ₹1,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": [
+      "English Literature",
+      "Tamil",
+      "History",
+      "Economics",
+      "Political Science",
+      "Applied Psychology",
+      "Sociology",
+      "International Relations",
+      "Public Administration",
+      "Journalism & Mass Communication",
+      "LLB (Integrated)",
+      "Geography"
+    ],
+    "skills": [
+      "Sociological Analysis",
+      "Advanced Writing",
+      "Archival Research",
+      "Research Methodology",
+      "Academic Presentation"
+    ],
+    "description": "MA is a postgraduate program offering advanced study in humanities and social sciences. Tamil Nadu has 401 colleges offering MA programs. It is the primary qualification for UGC-NET / SET for college teaching and a stepping stone for PhD research.",
+    "highlights": [
+      "401 colleges in Tamil Nadu offer MA",
+      "Essential for college teaching (after UGC-NET / TNSET)",
+      "Strong preparation for UPSC / TNPSC",
+      "PhD pathway for academic careers"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras University (Institute of Distance Education)",
+        "location": "Chennai, TN",
+        "fees": "₹6,000/year"
+      },
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "JNU",
+        "location": "New Delhi",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹12,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Assistant Professor (after UGC-NET)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Civil Services (IAS/IPS)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Research Associate",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Journalist / Editor",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "JNU Entrance",
+      "Madurai Kamaraj University Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Advanced core papers, Research Methodology, Seminar presentations, Allied electives",
+      "Year 2: Specialization electives, Dissertation / Thesis, Viva voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is MA useful for government jobs?",
+        "a": "Yes, MA graduates are eligible for UPSC, TNPSC, SSC and UGC-NET/SET for teaching jobs."
+      }
+    ]
+  },
+  {
+    "id": "msc",
+    "name": "M.Sc",
+    "fullForm": "Master of Science",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-atom",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Sc in relevant discipline, minimum 50%",
+    "admissionProcess": "Merit-based / CUET PG / TANCET / University entrance exams",
+    "avgFees": "₹5,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹10 LPA",
+    "popular": true,
+    "specializations": [
+      "Mathematics",
+      "Physics",
+      "Chemistry",
+      "Computer Science",
+      "Information Technology",
+      "Botany",
+      "Zoology",
+      "Biotechnology",
+      "Biochemistry",
+      "Microbiology",
+      "Statistics",
+      "Electronics",
+      "Environmental Science",
+      "Data Science",
+      "Bio-Informatics"
+    ],
+    "skills": [
+      "Advanced Research",
+      "Lab / Experimental Skills",
+      "Scientific Writing",
+      "Data Analysis",
+      "Project Management"
+    ],
+    "description": "M.Sc is a two-year postgraduate science degree widely offered across Tamil Nadu. It provides deep specialization for research, academia, and industry. Pathway to PhD, teaching (after NET/SET), and industry roles in IT, pharma, biotech, and data science.",
+    "highlights": [
+      "Strong research and lab training",
+      "Eligibility for UGC-NET / TNSET for college teaching",
+      "Gateway to PhD and high-end research careers",
+      "Top recruiters: TCS, Infosys, pharma, DRDO, ISRO"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Madras Christian College (MCC)",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "PSGR Krishnammal College for Women",
+        "location": "Coimbatore, TN",
+        "fees": "₹2,258/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Bharathidasan University",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹8,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Research Scientist / Analyst",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Assistant Professor (after NET)",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Data Scientist (CS/Stats)",
+        "avgSalary": "₹6 – ₹18 LPA"
+      },
+      {
+        "role": "Pharmaceutical / Biotech Researcher",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Software Engineer (CS/IT)",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Quality Control Analyst",
+        "avgSalary": "₹3 – ₹7 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "JAM (for IITs/IISc)",
+      "University entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Advanced core subjects, Research Methodology, Seminar, Lab practicals",
+      "Year 2: Elective specializations, Dissertation / Project, Viva voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Sc CS equivalent to MCA?",
+        "a": "Both are PG-level IT degrees. M.Sc CS is more research-oriented; MCA is more application/industry focused. Both are equally valued by IT companies."
+      }
+    ]
+  },
+  {
+    "id": "mcom",
+    "name": "M.Com",
+    "fullForm": "Master of Commerce",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-chart-line",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Com or equivalent, minimum 50%",
+    "admissionProcess": "Merit-based / CUET PG / TANCET / University entrance",
+    "avgFees": "₹5,000 – ₹80,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Accounting & Taxation",
+      "Finance",
+      "E-Commerce",
+      "Banking & Insurance",
+      "Corporate Finance",
+      "International Trade"
+    ],
+    "skills": [
+      "Advanced Accounting",
+      "Taxation & Auditing",
+      "Financial Analysis",
+      "Business Law",
+      "Research Skills"
+    ],
+    "description": "M.Com is a two-year postgraduate degree offering advanced knowledge in commerce, accounting, finance, and taxation. Widely available in Tamil Nadu colleges, it is the standard PG qualification for commerce teaching and a stepping stone for UGC-NET / TNSET.",
+    "highlights": [
+      "Required for commerce teaching (UGC-NET / TNSET)",
+      "Strong CA / CS complementary degree",
+      "Pathway to Ph.D in Commerce",
+      "Eligible for banking, finance, and corporate roles"
+    ],
+    "topColleges": [
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹4,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Thiagarajar College",
+        "location": "Madurai, TN",
+        "fees": "₹8,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Assistant Professor (after NET)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Financial Analyst",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Taxation Consultant",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Auditor / Accountant",
+        "avgSalary": "₹3 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "University entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Accounting, Business Laws, Research Methodology, Managerial Economics",
+      "Year 2: Advanced Taxation, Financial Markets, Dissertation / Project, Elective papers"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Com needed for commerce teaching?",
+        "a": "Yes, M.Com + UGC-NET / TNSET is the standard requirement to become an Assistant Professor in commerce in Tamil Nadu colleges."
+      }
+    ]
+  },
+  {
+    "id": "mca",
+    "name": "MCA",
+    "fullForm": "Master of Computer Applications",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-computer",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BCA / B.Sc (CS/IT/Maths) or any degree with Mathematics at 10+2 or graduation level, minimum 50%",
+    "admissionProcess": "TANCET / NIMCET / University entrance exams / Merit-based",
+    "avgFees": "₹10,000 – ₹2,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": true,
+    "specializations": [
+      "Software Engineering",
+      "Data Science & AI",
+      "Cloud Computing",
+      "Cybersecurity",
+      "Full Stack Development",
+      "Mobile Computing"
+    ],
+    "skills": [
+      "Advanced Programming (Java, Python, C++)",
+      "Database Design (Oracle, MySQL)",
+      "Software Architecture",
+      "Web & Mobile Development",
+      "Project Management"
+    ],
+    "description": "MCA is a two-year postgraduate IT degree that is a professional qualification for software engineering and IT management. After the 2022 UGC revision, MCA is now a 2-year program. Widely available in Tamil Nadu's government and private colleges.",
+    "highlights": [
+      "UGC-revised to 2 years (from 3 years) since 2022",
+      "Eligible for IT campus placements alongside B.Tech/BE graduates",
+      "TANCET is the main entrance for Tamil Nadu colleges",
+      "Top recruiters: TCS, Infosys, Wipro, HCL, Cognizant, Zoho"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "PSG College of Arts and Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Government Arts College",
+        "location": "Coimbatore, TN",
+        "fees": "₹5,000/year"
+      },
+      {
+        "name": "Alagappa University",
+        "location": "Karaikudi, TN",
+        "fees": "₹12,000/year"
+      },
+      {
+        "name": "Bharathidasan University",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹10,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer / Engineer",
+        "avgSalary": "₹4 – ₹14 LPA"
+      },
+      {
+        "role": "Full Stack Developer",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Data Scientist / ML Engineer",
+        "avgSalary": "₹6 – ₹20 LPA"
+      },
+      {
+        "role": "System Analyst / Architect",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "IT Manager",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TANCET",
+      "NIMCET",
+      "MAH MCA CET",
+      "University entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Algorithms, OOP with Java, Database Management, Operating Systems, Software Engineering",
+      "Year 2: AI/ML, Cloud & DevOps, Full Stack Development, Project / Dissertation, Industry Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is MCA equivalent to M.Tech?",
+        "a": "MCA is a professional IT degree comparable to M.Tech (CS) for software roles. M.Tech carries more weight in core engineering and research roles."
+      }
+    ]
+  },
+  {
+    "id": "msw",
+    "name": "MSW",
+    "fullForm": "Master of Social Work",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-people-group",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BSW / BA (Sociology/Psychology) / any degree, minimum 50%",
+    "admissionProcess": "Merit-based / University entrance exams / TANCET",
+    "avgFees": "₹8,000 – ₹1,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Community Development",
+      "Medical & Psychiatric Social Work",
+      "Child & Family Welfare",
+      "Labour Welfare & HRM",
+      "Criminal Justice & Correctional Administration",
+      "Rural Development",
+      "Disaster Management"
+    ],
+    "skills": [
+      "Counselling & Therapy",
+      "Community Organizing",
+      "Social Research & Statistics",
+      "Program Management",
+      "Policy Analysis"
+    ],
+    "description": "MSW is a two-year professional postgraduate program equipping students for advanced social work practice, policy, and research. Tamil Nadu has 115 colleges offering MSW. It is the standard qualification for professional social work and NGO leadership roles.",
+    "highlights": [
+      "115 colleges in Tamil Nadu offer MSW",
+      "UGC-NET eligibility for social work teaching",
+      "Government welfare officer recruitment pathways",
+      "Strong NGO, hospital, and CSR sector placements"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras School of Social Work",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Alagappa University",
+        "location": "Karaikudi, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Bharathidasan University",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹8,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Senior Social Worker / Case Manager",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "HR Manager (Labour Welfare)",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "NGO Director / Program Manager",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Medical Social Worker (Hospitals)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Assistant Professor (after NET)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TANCET",
+      "University entrance exams",
+      "College-level entrance"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Social Work Practice, Social Research, Social Policy, Organizational Behaviour, Field Practicum I",
+      "Year 2: Specialization electives, Programme Evaluation, Dissertation, Field Practicum II"
+    ],
+    "faqs": [
+      {
+        "q": "Is MSW good for government jobs?",
+        "a": "Yes, MSW graduates are eligible for welfare officer posts in government, TNPSC group exams, and UGC-NET for teaching."
+      }
+    ]
+  },
+  {
+    "id": "mfa",
+    "name": "MFA",
+    "fullForm": "Master of Fine Arts",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-brush",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BFA or BA (Fine Arts), minimum 50%",
+    "admissionProcess": "Portfolio review / Entrance exam",
+    "avgFees": "₹15,000 – ₹2,00,000/year",
+    "avgSalary": "₹4 – ₹10 LPA",
+    "popular": false,
+    "specializations": [
+      "Advanced Painting",
+      "Sculpture",
+      "New Media Art",
+      "Applied Arts",
+      "Printmaking",
+      "Ceramic Art"
+    ],
+    "skills": [
+      "Advanced Studio Practice",
+      "Art Criticism",
+      "Research Methods",
+      "Exhibition Curation",
+      "Art Education"
+    ],
+    "description": "MFA is a postgraduate fine arts degree for artists seeking advanced studio practice, research, and academic careers. Government College of Fine Arts in Chennai and Kumbakonam are the primary Tamil Nadu institutions offering MFA.",
+    "highlights": [
+      "UGC-NET / TNSET eligibility for college art teaching",
+      "Recognition in national and international art circles",
+      "Research and exhibition opportunities",
+      "Tamil Nadu's premier institutions: Govt College of Fine Arts, Chennai & Kumbakonam"
+    ],
+    "topColleges": [
+      {
+        "name": "Government College of Fine Arts",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Government College of Fine Arts",
+        "location": "Kumbakonam, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "BHU Faculty of Visual Arts",
+        "location": "Varanasi, UP",
+        "fees": "₹12,000/year"
+      },
+      {
+        "name": "JNAFAU",
+        "location": "Hyderabad, TS",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Sir J.J. School of Art",
+        "location": "Mumbai, MH",
+        "fees": "₹18,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Art Professor / Lecturer",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Senior Art Director",
+        "avgSalary": "₹8 – ₹18 LPA"
+      },
+      {
+        "role": "Gallery Curator",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Freelance Fine Artist",
+        "avgSalary": "Variable"
+      }
+    ],
+    "entranceExams": [
+      "State Fine Arts Entrance",
+      "BHU PET",
+      "University Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Studio Practice, Research Methodology, Art Theory, Contemporary Art Studies",
+      "Year 2: Specialization, Dissertation, Solo Exhibition, Portfolio"
+    ],
+    "faqs": [
+      {
+        "q": "Is MFA needed for college teaching?",
+        "a": "Yes, MFA + UGC-NET / TNSET qualifies for teaching in art colleges and fine arts departments across Tamil Nadu."
+      }
+    ]
+  },
+  {
+    "id": "mphil",
+    "name": "M.Phil",
+    "fullForm": "Master of Philosophy",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-microscope",
+    "duration": "1–2 Years",
+    "level": "Postgraduate / Pre-Doctoral",
+    "eligibility": "MA / M.Sc / M.Com / MCA with minimum 55% (50% for SC/ST)",
+    "admissionProcess": "University entrance exam / Merit / Research proposal",
+    "avgFees": "₹5,000 – ₹50,000/year",
+    "avgSalary": "₹4 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "English",
+      "Tamil",
+      "History",
+      "Economics",
+      "Chemistry",
+      "Mathematics",
+      "Commerce",
+      "Computer Science",
+      "Environmental Science"
+    ],
+    "skills": [
+      "Advanced Research Methods",
+      "Academic Writing",
+      "Thesis Development",
+      "Literature Review",
+      "Statistical Analysis"
+    ],
+    "description": "M.Phil is a pre-doctoral research degree offered by Tamil Nadu universities and autonomous colleges. It bridges PG studies and PhD research. Note: UGC discontinued M.Phil programs from 2023 under NEP 2020, but many Tamil Nadu universities still offer it for current enrolled students.",
+    "highlights": [
+      "Pre-doctoral qualification bridging PG and PhD",
+      "Strong research publication opportunities",
+      "UGC-NET score may be waived with M.Phil for teaching",
+      "299 colleges in Tamil Nadu historically offered M.Phil"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras University",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Bharathidasan University",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹6,000/year"
+      },
+      {
+        "name": "Alagappa University",
+        "location": "Karaikudi, TN",
+        "fees": "₹7,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Research Associate",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Junior Lecturer (after NET)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Analyst / Consultant (domain-specific)",
+        "avgSalary": "₹4 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "University-level research entrance",
+      "UGC-NET (for fellowship)",
+      "TANCET"
+    ],
+    "syllabus": [
+      "Semester 1: Research Methodology, Subject-specific advanced papers, Literature survey",
+      "Semester 2: Thesis Writing, Seminars, Viva voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Phil discontinued?",
+        "a": "UGC issued guidelines to phase out M.Phil from 2023 under NEP 2020. However, many Tamil Nadu universities still process enrolled students. New admissions are restricted. Check the university you plan to apply to."
+      }
+    ]
+  },
+  {
+    "id": "phd",
+    "name": "Ph.D",
+    "fullForm": "Doctor of Philosophy",
+    "category": "Arts & Science",
+    "icon": "fa-solid fa-graduation-cap",
+    "duration": "3–6 Years",
+    "level": "Doctoral",
+    "eligibility": "MA / M.Sc / M.Com / MCA / M.Phil with minimum 55% (50% for SC/ST); UGC-NET / JRF preferred",
+    "admissionProcess": "University entrance exam + Research proposal + Interview",
+    "avgFees": "₹10,000 – ₹1,00,000/year",
+    "avgSalary": "₹6 – ₹20 LPA (post-PhD)",
+    "popular": false,
+    "specializations": [
+      "English",
+      "Tamil",
+      "History",
+      "Economics",
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Computer Science",
+      "Environmental Science",
+      "Commerce",
+      "Biotechnology",
+      "Management"
+    ],
+    "skills": [
+      "Advanced Research Design",
+      "Academic Publishing",
+      "Grant Writing",
+      "Statistical Modeling",
+      "Peer Review"
+    ],
+    "description": "Ph.D is the highest academic degree, involving 3–6 years of original research culminating in a thesis. Tamil Nadu universities like Madras University, Bharathidasan University, Alagappa University, and MKU have extensive doctoral programs. JRF/SRF fellowships provide stipend support.",
+    "highlights": [
+      "Highest academic qualification",
+      "JRF / SRF fellowship of ₹31,000 – ₹35,000/month (UGC)",
+      "Direct recruitment as Assistant Professor in central universities",
+      "Research careers in DRDO, ISRO, CSIR, IITs, IIMs"
+    ],
+    "topColleges": [
+      {
+        "name": "University of Madras",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "Bharathidasan University",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Alagappa University",
+        "location": "Karaikudi, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Madurai Kamaraj University (MKU)",
+        "location": "Madurai, TN",
+        "fees": "₹10,000/year"
+      },
+      {
+        "name": "Loyola College (Autonomous)",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Associate / Assistant Professor",
+        "avgSalary": "₹7 – ₹15 LPA"
+      },
+      {
+        "role": "Senior Research Scientist",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Research Consultant",
+        "avgSalary": "₹8 – ₹18 LPA"
+      },
+      {
+        "role": "DRDO / ISRO / CSIR Scientist",
+        "avgSalary": "₹8 – ₹18 LPA"
+      }
+    ],
+    "entranceExams": [
+      "UGC-NET / JRF",
+      "CSIR-UGC NET",
+      "University Doctoral Entrance Test",
+      "TANCET Ph.D"
+    ],
+    "syllabus": [
+      "Year 1: Coursework (Research Methodology, Subject specialization papers), Qualifying exam",
+      "Year 2–3: Literature review, Research design, Data collection",
+      "Year 3–6: Thesis writing, Publication in peer-reviewed journals, Viva voce & external evaluation"
+    ],
+    "faqs": [
+      {
+        "q": "Is UGC-NET mandatory for PhD admission in Tamil Nadu?",
+        "a": "UGC-NET/JRF is preferred and often exempts candidates from university entrance tests. However, universities also conduct their own Ph.D entrance exams (e.g., TANCET Ph.D)."
+      }
+    ]
+  }
+]

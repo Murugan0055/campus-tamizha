@@ -1,12 +1,77 @@
-/* eslint-disable no-unused-vars */
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import coursesData from '../data/coursesData.json';
+import coursesData from '../data/courses';
 import '../assets/css/courses.css';
 
 const CATEGORIES = ['All', ...new Set(coursesData.map(c => c.category))];
 const LEVELS = ['All', 'Undergraduate', 'Postgraduate', 'Diploma'];
+
+function CustomDropdown({ options, value, onChange, placeholder, icon }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const handler = (e) => {
+      if (ref.current && !ref.current.contains(e.target)) setIsOpen(false);
+    };
+    document.addEventListener('mousedown', handler);
+    return () => document.removeEventListener('mousedown', handler);
+  }, []);
+
+  const selectedOption = options.find(o => o.value === value);
+  const selectedLabel = selectedOption ? selectedOption.label : '';
+
+  return (
+    <div className="courses__dropdown" ref={ref}>
+      <button 
+        type="button" 
+        className={`courses__dropdown__trigger ${isOpen ? 'open' : ''}`} 
+        onClick={() => setIsOpen(!isOpen)}
+      >
+        {icon && <span className="courses__dropdown__icon">{icon}</span>}
+        <span className={selectedLabel ? '' : 'courses__placeholder'}>
+          {selectedLabel || placeholder}
+        </span>
+        <svg 
+          className={`courses__dropdown__arrow ${isOpen ? 'rotated' : ''}`} 
+          width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"
+        >
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      </button>
+      <AnimatePresence>
+        {isOpen && (
+          <motion.ul 
+            className="courses__dropdown__menu"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.2 }}
+          >
+            {options.map(opt => (
+              <li 
+                key={opt.value} 
+                className={`courses__dropdown__item ${value === opt.value ? 'active' : ''}`}
+                onClick={() => {
+                  onChange(opt.value);
+                  setIsOpen(false);
+                }}
+              >
+                {opt.label}
+                {value === opt.value && (
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--primaryColor)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                )}
+              </li>
+            ))}
+          </motion.ul>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
 
 export default function Courses() {
   const navigate = useNavigate();
@@ -17,6 +82,12 @@ export default function Courses() {
   const [shortlisted, setShortlisted] = useState([]);
   const [showShortlistedOnly, setShowShortlistedOnly] = useState(false);
   const [compareList, setCompareList] = useState([]);
+  const [displayLimit, setDisplayLimit] = useState(12);
+
+  // Reset limit when filters change
+  useEffect(() => {
+    setDisplayLimit(12);
+  }, [search, category, level, sortBy, showShortlistedOnly]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -99,7 +170,18 @@ export default function Courses() {
     return list;
   }, [search, category, level, sortBy, showShortlistedOnly, shortlisted]);
 
+  const visibleCourses = useMemo(() => {
+    return filtered.slice(0, displayLimit);
+  }, [filtered, displayLimit]);
+
   const popularCount = coursesData.filter(c => c.popular).length;
+
+  const levelOptions = useMemo(() => LEVELS.map(l => ({ value: l, label: l })), []);
+  const sortOptions = [
+    { value: 'popular', label: 'Popular First' },
+    { value: 'az', label: 'A → Z' },
+    { value: 'duration', label: 'Duration' }
+  ];
 
   return (
     <div className="courses__page">
@@ -231,7 +313,7 @@ export default function Courses() {
           <div className="courses__toolbar">
             <div className="courses__toolbar__left">
               <span className="courses__result__count">
-                Showing <strong>{filtered.length}</strong> of {coursesData.length} courses
+                Showing <strong>{visibleCourses.length}</strong> of {filtered.length} courses
               </span>
               <button 
                 className={`courses__shortlist__toggle ${showShortlistedOnly ? 'active' : ''}`}
@@ -244,17 +326,21 @@ export default function Courses() {
             <div className="courses__toolbar__right">
               <div className="courses__filter__group">
                 <label>Level:</label>
-                <select value={level} onChange={e => setLevel(e.target.value)}>
-                  {LEVELS.map(l => <option key={l} value={l}>{l}</option>)}
-                </select>
+                <CustomDropdown 
+                  options={levelOptions} 
+                  value={level} 
+                  onChange={setLevel} 
+                  placeholder="Select Level" 
+                />
               </div>
               <div className="courses__filter__group">
                 <label>Sort:</label>
-                <select value={sortBy} onChange={e => setSortBy(e.target.value)}>
-                  <option value="popular">Popular First</option>
-                  <option value="az">A → Z</option>
-                  <option value="duration">Duration</option>
-                </select>
+                <CustomDropdown 
+                  options={sortOptions} 
+                  value={sortBy} 
+                  onChange={setSortBy} 
+                  placeholder="Sort by" 
+                />
               </div>
             </div>
           </div>
@@ -262,7 +348,7 @@ export default function Courses() {
           {/* ── Course Grid ── */}
           <div className="courses__grid">
             <AnimatePresence mode="popLayout">
-              {filtered.map((course, idx) => {
+              {visibleCourses.map((course, idx) => {
                 const isItemShortlisted = shortlisted.includes(course.id);
                 const isComparing = compareList.includes(course.id);
                 
@@ -359,6 +445,19 @@ export default function Courses() {
               })}
             </AnimatePresence>
           </div>
+
+          {/* ── Load More ── */}
+          {displayLimit < filtered.length && (
+            <div className="courses__loadmore">
+              <button 
+                className="courses__loadmore__btn"
+                onClick={() => setDisplayLimit(prev => prev + 12)}
+              >
+                <span>Load More Courses</span>
+                <i className="fa-solid fa-chevron-down"></i>
+              </button>
+            </div>
+          )}
 
           {/* ── Empty State ── */}
           {filtered.length === 0 && (

@@ -1,0 +1,510 @@
+[
+  {
+    "id": "bsc-biotech",
+    "name": "B.Sc Biotechnology",
+    "fullForm": "Bachelor of Science in Biotechnology",
+    "category": "Science",
+    "icon": "fa-solid fa-dna",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%",
+    "admissionProcess": "Merit-based / CUET / State entrance",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": [
+      "Medical Biotechnology",
+      "Agricultural Biotechnology",
+      "Industrial Biotechnology",
+      "Bioinformatics"
+    ],
+    "skills": [
+      "Recombinant DNA Technology",
+      "Cell Culture",
+      "PCR",
+      "ELISA",
+      "Bioinformatics Tools"
+    ],
+    "description": "B.Sc Biotechnology is a three-year program combining biology and technology to develop products and solutions in healthcare, agriculture, and industry.",
+    "highlights": [
+      "India's biotech sector growing at 15%+ annually",
+      "CSIR, DBT, ICMR research opportunities",
+      "Pharma, agricultural, and food industry jobs",
+      "Gateway to M.Sc, M.Tech Biotech"
+    ],
+    "topColleges": [
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Madras Christian College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Amity University",
+        "location": "Noida, UP",
+        "fees": "₹1,80,000/year"
+      },
+      {
+        "name": "Bharathiar University",
+        "location": "Coimbatore, TN",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Research Assistant",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "QA/QC Analyst (Biotech/Pharma)",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "Bioinformatics Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "State-level merit",
+      "JNU BET"
+    ],
+    "syllabus": [
+      "Year 1: Cell Biology, Biochemistry, Genetics, Microbiology",
+      "Year 2: Molecular Biology, Immunology, Plant Biotech, Biostatistics",
+      "Year 3: Recombinant DNA Technology, Bioinformatics, Industrial Biotech, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Sc Biotechnology a good career?",
+        "a": "Yes, with M.Sc or research qualifications, Biotech offers excellent opportunities in pharma, research, and biotech startups."
+      }
+    ]
+  },
+  {
+    "id": "bsc-cs",
+    "name": "B.Sc CS",
+    "fullForm": "Bachelor of Science in Computer Science",
+    "category": "Science",
+    "icon": "fa-solid fa-terminal",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Maths, minimum 50%",
+    "admissionProcess": "Merit-based / CUET",
+    "avgFees": "₹15,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": true,
+    "specializations": [
+      "Algorithms & Theory",
+      "Artificial Intelligence",
+      "Data Science",
+      "Cybersecurity",
+      "Software Engineering"
+    ],
+    "skills": [
+      "Core Programming",
+      "Algorithm Design",
+      "Data Structures",
+      "Machine Learning Basics",
+      "Problem Solving"
+    ],
+    "description": "B.Sc CS is a three-year science degree in computer science that covers programming, algorithms, data structures, AI, and software development. It has a more theoretical foundation than BCA.",
+    "highlights": [
+      "Strong theoretical CS foundation",
+      "Pathway to M.Sc CS, MCA, or M.Tech",
+      "IT industry employment",
+      "Good for research and academia"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹4,000/year"
+      },
+      {
+        "name": "Madras Christian College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "PSG College of Arts & Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "IISc (BS Research)",
+        "location": "Bangalore, KA",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Data Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Research Assistant",
+        "avgSalary": "₹3 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: C / C++, Discrete Mathematics, Digital Electronics, Data Structures",
+      "Year 2: Java, Algorithms, DBMS, Computer Networks, Operating Systems",
+      "Year 3: Python/ML Basics, Software Engineering, Electives, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Should I choose B.Sc CS or BCA?",
+        "a": "B.Sc CS is better for research and theory-focused roles; BCA suits application and development roles directly."
+      }
+    ]
+  },
+  {
+    "id": "bsc-it",
+    "name": "B.Sc IT",
+    "fullForm": "Bachelor of Science in Information Technology",
+    "category": "Science",
+    "icon": "fa-solid fa-server",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 (any stream, Maths preferred), minimum 50%",
+    "admissionProcess": "Merit-based / University entrance",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": [
+      "Web Development",
+      "Networking & Cybersecurity",
+      "Cloud Computing",
+      "Data Analytics",
+      "Mobile App Development"
+    ],
+    "skills": [
+      "Programming (Python/Java)",
+      "Networking",
+      "Database Management",
+      "Web Development",
+      "Cloud Services"
+    ],
+    "description": "B.Sc IT is a three-year science-based IT degree that focuses on software development, networking, databases, and cloud computing. It is a popular alternative to B.Tech CSE for students who did not write engineering entrance exams.",
+    "highlights": [
+      "No engineering entrance exam required",
+      "Strong IT industry demand",
+      "Can pursue MCA / M.Sc IT after graduation",
+      "Affordable compared to B.Tech"
+    ],
+    "topColleges": [
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "PSG College of Arts & Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Christ University",
+        "location": "Bangalore, KA",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹4,000/year"
+      },
+      {
+        "name": "Bhavan's Vivekananda College",
+        "location": "Hyderabad, TS",
+        "fees": "₹40,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Network Administrator",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "IT Support Engineer",
+        "avgSalary": "₹3 – ₹5 LPA"
+      },
+      {
+        "role": "Cloud Engineer (Junior)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "Merit-based",
+      "CUET",
+      "State-level"
+    ],
+    "syllabus": [
+      "Year 1: C Programming, Mathematics, PC Hardware, Operating Systems",
+      "Year 2: Java, DBMS (SQL), Networking, Data Structures, Web Technologies",
+      "Year 3: Python, Cloud Computing, Cybersecurity Basics, Mobile Development, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Sc IT same as BCA?",
+        "a": "Both cover similar areas, but B.Sc IT has more science-based syllabus while BCA is application-oriented. Both are good for IT careers."
+      }
+    ]
+  },
+  {
+    "id": "bsc-microbiology",
+    "name": "B.Sc Microbiology",
+    "fullForm": "Bachelor of Science in Microbiology",
+    "category": "Science",
+    "icon": "fa-solid fa-bacterium",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB, minimum 50%",
+    "admissionProcess": "Merit-based / CUET",
+    "avgFees": "₹15,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": false,
+    "specializations": [
+      "Medical Microbiology",
+      "Industrial Microbiology",
+      "Environmental Microbiology",
+      "Food Microbiology"
+    ],
+    "skills": [
+      "Microbial Culture Techniques",
+      "Sterile Techniques",
+      "PCR & Gel Electrophoresis",
+      "Bioinformatics Basics"
+    ],
+    "description": "B.Sc Microbiology is a three-year program covering the study of microorganisms and their applications in medicine, food, industry, and environment.",
+    "highlights": [
+      "Growing pharmaceutical and biotech sector demand",
+      "Research opportunities in ICMR, DBT labs",
+      "Quality control roles in food and pharma industry"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras Christian College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "Fergusson College",
+        "location": "Pune, MH",
+        "fees": "₹20,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Quality Control Analyst (Pharma/Food)",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Lab Technician",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "Research Assistant (ICMR/DBT)",
+        "avgSalary": "₹3.5 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: General Microbiology, Biochemistry, Cell Biology",
+      "Year 2: Medical Microbiology, Immunology, Industrial Microbiology",
+      "Year 3: Environmental Microbiology, Food Microbiology, Genetic Engineering, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Sc Microbiology good for pharma jobs?",
+        "a": "Yes, pharma and food companies actively hire Microbiology graduates for QA/QC roles."
+      }
+    ]
+  },
+  {
+    "id": "bsc",
+    "name": "B.Sc",
+    "fullForm": "Bachelor of Science",
+    "category": "Science",
+    "icon": "fa-solid fa-flask",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Science stream (PCM/PCB), minimum 50%",
+    "admissionProcess": "Merit-based / CUET for central universities",
+    "avgFees": "₹10,000 – ₹1,50,000/year",
+    "avgSalary": "₹2.5 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Biotechnology",
+      "Microbiology",
+      "Data Science",
+      "Computer Science"
+    ],
+    "skills": [
+      "Scientific Methodology",
+      "Laboratory Skills",
+      "Data Analysis",
+      "Mathematical Computation"
+    ],
+    "description": "B.Sc is a foundational science degree offering specializations in Physics, Chemistry, Mathematics, Computer Science, Biotechnology, Microbiology, and more.",
+    "highlights": [
+      "Foundation for M.Sc, PhD, and research careers",
+      "Specializations in emerging fields like Data Science, AI",
+      "Eligible for government science positions (ISRO, DRDO)"
+    ],
+    "topColleges": [
+      {
+        "name": "Presidency College",
+        "location": "Chennai, TN",
+        "fees": "₹4,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹30,000/year"
+      },
+      {
+        "name": "IISc Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Lab Technician",
+        "avgSalary": "₹2.5 – ₹4 LPA"
+      },
+      {
+        "role": "Data Analyst (B.Sc CS)",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Research Assistant",
+        "avgSalary": "₹3 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "NEST (NISER/CBS)",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Core papers in major subject, Allied subjects, Languages",
+      "Year 2: Advanced core, Practical labs, Elective papers",
+      "Year 3: Specialization papers, Project work, Skill-based elective, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Which B.Sc has the best scope?",
+        "a": "B.Sc Computer Science, Data Science, Biotechnology, and Physics have excellent career scope."
+      }
+    ]
+  },
+  {
+    "id": "msc",
+    "name": "M.Sc",
+    "fullForm": "Master of Science",
+    "category": "Science",
+    "icon": "fa-solid fa-atom",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Sc in relevant discipline, minimum 55%",
+    "admissionProcess": "Entrance exam (JAM, CUET PG, TANCET) / Merit-based",
+    "avgFees": "₹10,000 – ₹2,00,000/year",
+    "avgSalary": "₹3.5 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Theoretical Physics",
+      "Organic Chemistry",
+      "Genetics",
+      "Cybersecurity",
+      "Applied Mathematics"
+    ],
+    "skills": [
+      "Scientific Research",
+      "Data Modeling",
+      "Experiment Design"
+    ],
+    "description": "M.Sc is an advanced science degree that deepens subject expertise in areas like Physics, Chemistry, Mathematics, Biotechnology, and Computer Science.",
+    "highlights": [
+      "Required for PhD and research careers",
+      "Eligible for NET/SET for teaching",
+      "Fellowship and stipend opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "IISc Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "Bharathiar University",
+        "location": "Coimbatore, TN",
+        "fees": "₹10,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Research Scientist",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Data Scientist (M.Sc CS/Stats)",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IIT JAM",
+      "CUET PG",
+      "TANCET",
+      "BHU PET"
+    ],
+    "syllabus": [
+      "Year 1: Advanced core papers, Practical labs, Research Methodology, Seminar",
+      "Year 2: Specialization electives, Dissertation / Thesis, Viva voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is JAM mandatory for M.Sc?",
+        "a": "JAM is required for IITs and some NITs. State universities use CUET PG or their own exams."
+      }
+    ]
+  }
+]

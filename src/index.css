@@ -3,3 +3,18 @@
 @tailwind components;
 @tailwind utilities; */
 
+/* Global Mobile Header Overlap Fix */
+@media (max-width: 1200px) {
+  .herobannerarea, 
+  .colleges__hero, 
+  .courses__hero, 
+  .exams__hero, 
+  .schol__hero, 
+  .compare__hero, 
+  .cd__hero, 
+  .cp__section, 
+  .cr__page, 
+  .app-container {
+    padding-top: 150px !important;
+  }
+}

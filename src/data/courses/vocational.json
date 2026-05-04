@@ -1,0 +1,271 @@
+[
+  {
+    "id": "bvoc",
+    "name": "B.Voc",
+    "fullForm": "Bachelor of Vocation",
+    "category": "Vocational",
+    "icon": "fa-solid fa-toolbox",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 45%",
+    "admissionProcess": "Merit-based / Institution-level",
+    "avgFees": "₹15,000 – ₹1,00,000/year",
+    "avgSalary": "₹2.5 – ₹6 LPA",
+    "popular": false,
+    "specializations": [
+      "Software Development",
+      "Retail Management",
+      "Healthcare",
+      "Media Production",
+      "Food Processing",
+      "Automotive Technology",
+      "Construction Technology"
+    ],
+    "skills": [
+      "Industry-specific Technical Skills",
+      "Workplace Competency",
+      "Entrepreneurship"
+    ],
+    "description": "B.Voc is a skill-based degree under the National Skills Qualification Framework (NSQF) that combines vocational training with academic education. It is designed for industry-ready employment.",
+    "highlights": [
+      "Skill-focused with industry certifications",
+      "Exit options at Certificate / Diploma / Degree levels",
+      "Government initiative under Skill India Mission",
+      "High employability in trades and technical roles"
+    ],
+    "topColleges": [
+      {
+        "name": "Jadavpur University",
+        "location": "Kolkata, WB",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "Christ University",
+        "location": "Bangalore, KA",
+        "fees": "₹80,000/year"
+      },
+      {
+        "name": "Symbiosis Skills and Professional University",
+        "location": "Pune, MH",
+        "fees": "₹1,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Technical Supervisor",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Production Executive",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "Retail Manager",
+        "avgSalary": "₹3 – ₹5 LPA"
+      }
+    ],
+    "entranceExams": [
+      "Merit-based",
+      "State-level"
+    ],
+    "syllabus": [
+      "Year 1: Certificate – Foundation vocational skills + general education",
+      "Year 2: Diploma – Intermediate skills + electives",
+      "Year 3: Degree – Advanced specialization + industry project"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Voc equal to a regular degree?",
+        "a": "Yes, B.Voc is a UGC-recognized degree equivalent to any other bachelor's degree for employment purposes."
+      }
+    ]
+  },
+  {
+    "id": "diploma-engg",
+    "name": "Diploma (Engineering)",
+    "fullForm": "Diploma in Engineering",
+    "category": "Vocational",
+    "icon": "fa-solid fa-ruler-combined",
+    "duration": "3 Years",
+    "level": "Diploma",
+    "eligibility": "10th pass with minimum 35-50% in Science & Maths",
+    "admissionProcess": "State Polytechnic Entrance / TNEA Polytechnic",
+    "avgFees": "₹8,000 – ₹60,000/year",
+    "avgSalary": "₹2 – ₹5 LPA",
+    "popular": true,
+    "specializations": [
+      "Civil Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Electronics & Communication",
+      "Computer Engineering",
+      "Automobile Engineering",
+      "Chemical Engineering"
+    ],
+    "skills": [
+      "Technical Drawing",
+      "Lab & Field Work",
+      "Basic Machinery Operation",
+      "Material Testing"
+    ],
+    "description": "A 3-year Diploma in Engineering offered by government and private polytechnic colleges. Diploma holders can join B.E./B.Tech in 2nd year through lateral entry, or directly work as junior engineers.",
+    "highlights": [
+      "Lateral entry to B.E./B.Tech (2nd year)",
+      "Junior Engineer eligibility in PWD, TANGEDCO, etc.",
+      "Very affordable compared to degree programs",
+      "Available in government polytechnics across all districts"
+    ],
+    "topColleges": [
+      {
+        "name": "Central Polytechnic College",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Government Polytechnic College, Coimbatore",
+        "location": "Coimbatore, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "PSG Polytechnic College",
+        "location": "Coimbatore, TN",
+        "fees": "₹45,000/year"
+      },
+      {
+        "name": "Government Polytechnic, Guindy",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Government Polytechnic, Salem",
+        "location": "Salem, TN",
+        "fees": "₹8,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Junior Engineer (Govt./PSU)",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "Site Supervisor (Civil)",
+        "avgSalary": "₹2 – ₹4 LPA"
+      },
+      {
+        "role": "Service Engineer",
+        "avgSalary": "₹2 – ₹4 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNEA Polytechnic Counselling",
+      "State Polytechnic Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Engineering Mathematics, Physics, Chemistry, Engineering Drawing, Workshop",
+      "Year 2: Core branch subjects, Practical Labs, Surveying / Workshop",
+      "Year 3: Advanced subjects, Industrial Training, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can I join BE after Diploma?",
+        "a": "Yes, Diploma holders can join B.E./B.Tech 2nd year via Lateral Entry."
+      }
+    ]
+  },
+  {
+    "id": "iti",
+    "name": "ITI",
+    "fullForm": "Industrial Training Institute Certificate",
+    "category": "Vocational",
+    "icon": "fa-solid fa-screwdriver-wrench",
+    "duration": "1 – 2 Years",
+    "level": "Certificate / Diploma",
+    "eligibility": "Class 8th / 10th / 12th depending on trade",
+    "admissionProcess": "State ITI Entrance / Merit in qualifying exam",
+    "avgFees": "₹1,000 – ₹20,000/year",
+    "avgSalary": "₹1.5 – ₹5 LPA",
+    "popular": true,
+    "specializations": [
+      "Electrician",
+      "Fitter",
+      "Welder",
+      "Mechanic (Motor Vehicle)",
+      "Plumber",
+      "Carpenter",
+      "COPA (Computer Operator)",
+      "Electronics Mechanic",
+      "Draughtsman (Civil / Mechanical)"
+    ],
+    "skills": [
+      "Trade-specific Technical Skills",
+      "Tool Handling",
+      "Safety Procedures",
+      "Maintenance"
+    ],
+    "description": "ITI is a government vocational training program that prepares students for skilled trades in engineering and non-engineering sectors. Offered under the Directorate General of Training (DGT), ITI courses are among the most affordable skill-building options.",
+    "highlights": [
+      "Job-ready in 1-2 years",
+      "Government and private sector employment",
+      "Apprenticeship under Apprenticeship Act",
+      "Railway, DRDO, PSU recruitment accept ITI"
+    ],
+    "topColleges": [
+      {
+        "name": "Government ITI, Anna Nagar",
+        "location": "Chennai, TN",
+        "fees": "₹1,500/year"
+      },
+      {
+        "name": "Government ITI Coimbatore",
+        "location": "Coimbatore, TN",
+        "fees": "₹1,500/year"
+      },
+      {
+        "name": "Government ITI, Guindy",
+        "location": "Chennai, TN",
+        "fees": "₹1,500/year"
+      },
+      {
+        "name": "Central ITI, Jodhpur",
+        "location": "Rajasthan",
+        "fees": "₹2,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Electrician (TNEB / Industry)",
+        "avgSalary": "₹2 – ₹5 LPA"
+      },
+      {
+        "role": "Fitter (Railways / PSU)",
+        "avgSalary": "₹2.5 – ₹5 LPA"
+      },
+      {
+        "role": "Computer Operator (COPA)",
+        "avgSalary": "₹1.5 – ₹3.5 LPA"
+      },
+      {
+        "role": "Motor Vehicle Mechanic",
+        "avgSalary": "₹2 – ₹4 LPA"
+      }
+    ],
+    "entranceExams": [
+      "State ITI Online Counselling",
+      "National ITI Admission Portal"
+    ],
+    "syllabus": [
+      "Year 1: Trade Theory, Trade Practice, Engineering Drawing, Workshop Calculation, Employability Skills",
+      "Year 2 (if applicable): Advanced Trade Practice, Project Work, Apprenticeship"
+    ],
+    "faqs": [
+      {
+        "q": "Can ITI holders get government jobs?",
+        "a": "Yes, Railways, DRDO, PSUs, TNEB, and other government bodies recruit ITI holders."
+      },
+      {
+        "q": "Can I do B.Voc after ITI?",
+        "a": "Yes, many universities allow lateral entry into B.Voc after ITI."
+      }
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "phd",
+    "name": "PhD",
+    "fullForm": "Doctor of Philosophy",
+    "category": "Research",
+    "icon": "fa-solid fa-microscope",
+    "duration": "3 – 6 Years",
+    "level": "Doctoral",
+    "eligibility": "Master's degree in relevant field with minimum 55% (50% for SC/ST)",
+    "admissionProcess": "UGC NET / CSIR NET / GATE / Institute entrance + Interview",
+    "avgFees": "₹20,000 – ₹2,00,000/year",
+    "avgSalary": "₹6 – ₹20 LPA (post-PhD)",
+    "popular": false,
+    "specializations": [
+      "Engineering & Technology",
+      "Sciences",
+      "Management",
+      "Humanities & Social Sciences",
+      "Law",
+      "Medicine",
+      "Agriculture"
+    ],
+    "skills": [
+      "Research Methodology",
+      "Academic Writing",
+      "Data Analysis",
+      "Grant Writing",
+      "Teaching"
+    ],
+    "description": "PhD is the highest academic degree awarded upon completion of original research contributing to knowledge in a specific field. PhD holders pursue careers in academia, research institutions, and R&D departments.",
+    "highlights": [
+      "Highest academic qualification",
+      "UGC JRF/SRF fellowship ₹31,000-35,000/month available",
+      "Opportunities in IITs, IISc, CSIR labs",
+      "Gateway to professorship in universities",
+      "R&D roles in industry and government"
+    ],
+    "topColleges": [
+      {
+        "name": "IISc Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "IIT Madras",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "IIT Bombay",
+        "location": "Mumbai, MH",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Anna University (PhD)",
+        "location": "Chennai, TN",
+        "fees": "₹15,000/year"
+      },
+      {
+        "name": "TIFR Mumbai",
+        "location": "Mumbai, MH",
+        "fees": "₹5,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Assistant Professor",
+        "avgSalary": "₹8 – ₹18 LPA"
+      },
+      {
+        "role": "Research Scientist (ISRO/DRDO/CSIR)",
+        "avgSalary": "₹10 – ₹20 LPA"
+      },
+      {
+        "role": "Senior R&D Engineer",
+        "avgSalary": "₹12 – ₹30 LPA"
+      },
+      {
+        "role": "Data Scientist / ML Researcher",
+        "avgSalary": "₹15 – ₹40 LPA"
+      }
+    ],
+    "entranceExams": [
+      "UGC NET / JRF",
+      "CSIR NET",
+      "GATE",
+      "ICMR JRF",
+      "Institute-specific exam"
+    ],
+    "syllabus": [
+      "Year 1: Coursework (Research Methods, Electives), Literature Review",
+      "Year 2: Research Proposal, Qualifying Exam, Experimental Work",
+      "Year 3-6: Research, Publications, Thesis Writing, Viva Voce"
+    ],
+    "faqs": [
+      {
+        "q": "Is UGC NET mandatory for PhD?",
+        "a": "UGC NET/JRF is required for PhD with scholarship in most universities. Without NET, direct institute entrance is possible."
+      },
+      {
+        "q": "Can I do PhD part-time?",
+        "a": "Yes, many universities offer part-time PhD for working professionals."
+      }
+    ]
+  }
+]

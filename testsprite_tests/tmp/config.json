@@ -1,0 +1,13 @@
+{
+  "status": "init",
+  "executionArgs": {
+    "projectName": "campus-tamizha",
+    "projectPath": "d:\\All Projects\\CampusThamizha\\ui\\campus-tamizha",
+    "testIds": [],
+    "additionalInstruction": "Verify that the Courses page has pagination. \n1. Navigate to /courses.\n2. Check if 'Showing 12 of X courses' is displayed.\n3. Click 'Load More Courses' button.\n4. Check if 'Showing 24 of X courses' is displayed.",
+    "serverMode": "development",
+    "envs": {
+      "API_KEY": "sk-user-VLkvJhsIRoHP9_PPW3nQejO9ktqtKGUqErT9ZZlFHWuNnD_y6-L0jnwDql0a4LdPBR602rPCav03Vzy_b0z_wYO2_j7esOL1eWE_uBFpPAW-DbTZs_VsXKeyYkxsHZIeEow"
+    }
+  }
+}

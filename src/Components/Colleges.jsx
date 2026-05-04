@@ -1,5 +1,10 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
+import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
+import { getDistrictCoords, TN_CENTER, TN_DEFAULT_ZOOM } from '../utils/geoUtils';
 import collegesData from '../data/tnCollegeData.json';
 import medicalData from '../data/medicalCollegesData.json';
 import artsScienceData from '../data/artsScienceCollegesData.json';
@@ -10,6 +15,14 @@ import architectureData from '../data/architectureCollegesData.json';
 import polytechnicData from '../data/polytechnicCollegesData.json';
 import educationData from '../data/educationCollegesData.json';
 import '../assets/css/colleges.css';
+
+/* Fix default Leaflet marker icons */
+delete L.Icon.Default.prototype._getIconUrl;
+L.Icon.Default.mergeOptions({
+  iconRetinaUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-icon-2x.png',
+  iconUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-icon.png',
+  shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png',
+});
 
 const ALL_COLLEGES = [
   ...collegesData.map(c => ({ ...c, category: 'Engineering' })),
@@ -90,6 +103,13 @@ export default function Colleges() {
   const [district, setDistrict] = useState('All');
   const [type, setType] = useState('All');
   const [category, setCategory] = useState('All');
+  const [displayLimit, setDisplayLimit] = useState(12);
+  const [viewMode, setViewMode] = useState('list'); // 'list' | 'map'
+
+  // Reset limit when filters change
+  useEffect(() => {
+    setDisplayLimit(12);
+  }, [search, district, type, category]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -116,7 +136,7 @@ export default function Colleges() {
     if (type !== 'All') {
       list = list.filter(c => c.type === type);
     }
-    
+
     // Category Filter
     if (category !== 'All') {
       list = list.filter(c => c.category === category);
@@ -127,6 +147,10 @@ export default function Colleges() {
 
     return list;
   }, [search, district, type, category]);
+
+  const visibleColleges = useMemo(() => {
+    return filtered.slice(0, displayLimit);
+  }, [filtered, displayLimit]);
 
   const topRankedCount = ALL_COLLEGES.filter(c => c.naac === 'A++' || c.naac === 'A+' || c.naac === 'A').length;
 
@@ -192,18 +216,18 @@ export default function Colleges() {
             </motion.div>
 
             {/* Right Banner Image */}
-            <motion.div 
+            <motion.div
               className="colleges__hero__banner"
               initial={{ opacity: 0, x: 30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               <div className="colleges__banner__img__wrap">
-                <img 
-                  src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                  alt="University Campus" 
+                <img
+                  src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                  alt="University Campus"
                 />
-                
+
                 {/* Floating Elements */}
                 <div className="colleges__banner__float colleges__banner__float--1">
                   <i className="fa-solid fa-graduation-cap"></i>
@@ -216,7 +240,7 @@ export default function Colleges() {
                     <i className="fa-solid fa-check"></i>
                   </div>
                   <div className="colleges__float__text">
-                    <strong>TNEA</strong>
+                    <strong>All Colleges</strong>
                     <span>Verified Partners</span>
                   </div>
                 </div>
@@ -233,13 +257,13 @@ export default function Colleges() {
           {/* ── Toolbar ── */}
           <div className="colleges__toolbar">
             <div className="colleges__toolbar__left">
-              Showing <strong>{filtered.length}</strong> of {ALL_COLLEGES.length} colleges
+              Showing <strong>{viewMode === 'list' ? visibleColleges.length : filtered.length}</strong> of {filtered.length} colleges
             </div>
             <div className="colleges__toolbar__right">
               <div className="colleges__filter__group">
                 <label>Category</label>
-                <CustomDropdown 
-                  options={CATEGORIES.map(c => ({value: c, label: c === 'All' ? 'All Categories' : c}))}
+                <CustomDropdown
+                  options={CATEGORIES.map(c => ({ value: c, label: c === 'All' ? 'All Categories' : c }))}
                   value={category}
                   onChange={setCategory}
                   placeholder="Category"
@@ -248,8 +272,8 @@ export default function Colleges() {
               </div>
               <div className="colleges__filter__group">
                 <label>District</label>
-                <CustomDropdown 
-                  options={DISTRICTS.map(d => ({value: d, label: d === 'All' ? 'All Districts' : d}))}
+                <CustomDropdown
+                  options={DISTRICTS.map(d => ({ value: d, label: d === 'All' ? 'All Districts' : d }))}
                   value={district}
                   onChange={setDistrict}
                   placeholder="District"
@@ -258,83 +282,170 @@ export default function Colleges() {
               </div>
               <div className="colleges__filter__group">
                 <label>Institution Type</label>
-                <CustomDropdown 
-                  options={TYPES.map(t => ({value: t, label: t === 'All' ? 'All Types' : t}))}
+                <CustomDropdown
+                  options={TYPES.map(t => ({ value: t, label: t === 'All' ? 'All Types' : t }))}
                   value={type}
                   onChange={setType}
                   placeholder="Institution Type"
                   icon="fa-solid fa-building"
                 />
               </div>
+              <div className="colleges__view__toggle">
+                <button
+                  className={`colleges__view__btn ${viewMode === 'list' ? 'active' : ''}`}
+                  onClick={() => setViewMode('list')}
+                  title="List View"
+                >
+                  <i className="fa-solid fa-table-cells"></i>
+                </button>
+                <button
+                  className={`colleges__view__btn ${viewMode === 'map' ? 'active' : ''}`}
+                  onClick={() => setViewMode('map')}
+                  title="Map View"
+                >
+                  <i className="fa-solid fa-map-location-dot"></i>
+                </button>
+              </div>
             </div>
           </div>
 
-          {/* ── Grid ── */}
-          <div className="colleges__grid">
-            <AnimatePresence mode="popLayout">
-              {filtered.map((college, idx) => (
-                <motion.div
-                  key={college.id}
-                  className="colleges__card"
-                  initial={{ opacity: 0, y: 20, scale: 0.97 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.3, delay: Math.min(idx * 0.05, 0.5) }}
-                  layout
-                >
-                  <a href={college.website} target="_blank" rel="noopener noreferrer" className="colleges__card__link">
-                    
-                    {/* Card Image Cover */}
-                    <div className="colleges__card__img">
-                      <img src={college.image} alt={college.name} loading="lazy" />
-                      <div className="colleges__card__badges">
-                        {college.naac && college.naac !== 'N/A' && college.naac !== 'Not Accredited' && (
-                          <span className="colleges__badge__naac" title="NAAC Accreditation">
-                            NAAC {college.naac}
-                          </span>
+          {/* ── Grid View ── */}
+          {viewMode === 'list' && (
+            <>
+              <div className="colleges__grid">
+                <AnimatePresence mode="popLayout">
+                  {visibleColleges.map((college, idx) => (
+                    <motion.div
+                      key={college.id}
+                      className="colleges__card"
+                      initial={{ opacity: 0, y: 20, scale: 0.97 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, scale: 0.95 }}
+                      transition={{ duration: 0.3, delay: Math.min(idx * 0.05, 0.5) }}
+                      layout
+                    >
+                      {/* Main Card Link - wraps content only */}
+                      <Link to={`/colleges/${college.id}`} className="colleges__card__body">
+                        {/* Content */}
+                        <div className="colleges__card__content">
+                          <div className="colleges__card__location">
+                            <i className="fa-solid fa-location-dot"></i> {college.district}
+                          </div>
+
+                          <h3 className="colleges__card__name">{college.name}</h3>
+
+                          <div className="colleges__card__stats">
+                            <div className="colleges__card__stat">
+                              <span className="colleges__card__stat__label">Est. Year</span>
+                              <span className="colleges__card__stat__value">{college.established}</span>
+                            </div>
+                            <div className="colleges__card__stat">
+                              <span className="colleges__card__stat__label">NIRF Rank</span>
+                              <span className="colleges__card__stat__value">{college.nirf || 'N/A'}</span>
+                            </div>
+                            <div className="colleges__card__stat">
+                              <span className="colleges__card__stat__label">Campus Size</span>
+                              <span className="colleges__card__stat__value">
+                                {college.campus && (college.campus.toLowerCase().includes('acre') || college.campus.toLowerCase().includes('sq') || college.campus.toLowerCase().includes('part of')) 
+                                  ? college.campus 
+                                  : 'N/A'}
+                              </span>
+                            </div>
+                            <div className="colleges__card__stat">
+                              <span className="colleges__card__stat__label">Intake Cap</span>
+                              <span className="colleges__card__stat__value">{college.totalIntake}</span>
+                            </div>
+                          </div>
+                        </div>
+                      </Link>
+
+                      {/* Footer - dedicated buttons */}
+                      <div className="colleges__card__footer">
+                        <Link to={`/colleges/${college.id}`} className="colleges__card__btn colleges__card__btn--details">
+                          Details <i className="fa-solid fa-circle-info"></i>
+                        </Link>
+                        {college.website && (
+                          <a 
+                            href={college.website} 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            className="colleges__card__btn colleges__card__btn--web"
+                          >
+                            Website <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                          </a>
                         )}
-                        <span className="colleges__badge__type">{college.category}</span>
                       </div>
-                    </div>
+                    </motion.div>
+                  ))}
+                </AnimatePresence>
+              </div>
 
-                    {/* Content */}
-                    <div className="colleges__card__content">
-                      <div className="colleges__card__location">
-                        <i className="fa-solid fa-location-dot"></i> {college.district}
-                      </div>
-                      
-                      <h3 className="colleges__card__name">{college.name}</h3>
+              {/* ── Load More ── */}
+              {displayLimit < filtered.length && (
+                <div className="colleges__loadmore">
+                  <button 
+                    className="colleges__loadmore__btn"
+                    onClick={() => setDisplayLimit(prev => prev + 12)}
+                  >
+                    <span>Load More Colleges</span>
+                    <i className="fa-solid fa-chevron-down"></i>
+                  </button>
+                </div>
+              )}
+            </>
+          )}
 
-                      <div className="colleges__card__stats">
-                        <div className="colleges__card__stat">
-                          <span className="colleges__card__stat__label">Est. Year</span>
-                          <span className="colleges__card__stat__value">{college.established}</span>
+          {/* ── Map View ── */}
+          {viewMode === 'map' && (
+            <motion.div
+              className="colleges__map__wrapper"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.4 }}
+            >
+              <MapContainer
+                center={TN_CENTER}
+                zoom={TN_DEFAULT_ZOOM}
+                className="colleges__leaflet__map"
+                scrollWheelZoom={true}
+              >
+                <TileLayer
+                  attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+                  url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+                />
+                {filtered.map(college => {
+                  const coords = getDistrictCoords(college.district);
+                  // Add slight random offset to avoid marker overlap in same district
+                  const offset = [((college.id * 7) % 100 - 50) * 0.002, ((college.id * 13) % 100 - 50) * 0.002];
+                  return (
+                    <Marker key={college.id} position={[coords[0] + offset[0], coords[1] + offset[1]]}>
+                      <Popup className="colleges__map__popup">
+                        <div className="colleges__popup__content">
+                          <strong>{college.name}</strong>
+                          <span className="colleges__popup__district">
+                            <i className="fa-solid fa-location-dot"></i> {college.district}
+                          </span>
+                          <div className="colleges__popup__meta">
+                            {college.naac && college.naac !== 'N/A' && (
+                              <span className="colleges__popup__badge">NAAC {college.naac}</span>
+                            )}
+                            <span className="colleges__popup__badge colleges__popup__badge--cat">{college.category}</span>
+                          </div>
+                          <Link to={`/colleges/${college.id}`} className="colleges__popup__link">
+                            View Details <i className="fa-solid fa-arrow-right"></i>
+                          </Link>
                         </div>
-                        <div className="colleges__card__stat">
-                          <span className="colleges__card__stat__label">NIRF Rank</span>
-                          <span className="colleges__card__stat__value">{college.nirf || 'N/A'}</span>
-                        </div>
-                        <div className="colleges__card__stat">
-                          <span className="colleges__card__stat__label">Campus Size</span>
-                          <span className="colleges__card__stat__value">{college.campus}</span>
-                        </div>
-                        <div className="colleges__card__stat">
-                          <span className="colleges__card__stat__label">Intake Cap</span>
-                          <span className="colleges__card__stat__value">{college.totalIntake}</span>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Footer */}
-                    <div className="colleges__card__footer">
-                      Visit Official Website <i className="fa-solid fa-arrow-right-long"></i>
-                    </div>
-
-                  </a>
-                </motion.div>
-              ))}
-            </AnimatePresence>
-          </div>
+                      </Popup>
+                    </Marker>
+                  );
+                })}
+              </MapContainer>
+              <div className="colleges__map__info">
+                <i className="fa-solid fa-circle-info"></i>
+                Showing {filtered.length} colleges on the map. Click a marker to see details.
+              </div>
+            </motion.div>
+          )}
 
           {/* ── Empty State ── */}
           {filtered.length === 0 && (

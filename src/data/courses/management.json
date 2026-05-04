@@ -1,0 +1,259 @@
+[
+  {
+    "id": "bba",
+    "name": "BBA",
+    "fullForm": "Bachelor of Business Administration",
+    "category": "Management",
+    "icon": "fa-solid fa-briefcase",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream, minimum 50%",
+    "admissionProcess": "Merit-based / Entrance exams (IPMAT, SET, etc.)",
+    "avgFees": "₹30,000 – ₹4,00,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "Marketing Management",
+      "Human Resource Management",
+      "Operations Management",
+      "Event Management",
+      "Entrepreneurship"
+    ],
+    "skills": [
+      "Communication",
+      "Leadership",
+      "Decision Making",
+      "Strategic Planning"
+    ],
+    "description": "BBA is a management-focused undergraduate program that covers marketing, finance, HR, operations, and entrepreneurship.",
+    "highlights": [
+      "Strong foundation for MBA admission",
+      "Develops leadership and management skills",
+      "Practical learning through case studies and internships"
+    ],
+    "topColleges": [
+      {
+        "name": "Christ University",
+        "location": "Bangalore, KA",
+        "fees": "₹3,25,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹50,000/year"
+      },
+      {
+        "name": "IIM Indore (IPM)",
+        "location": "Indore, MP",
+        "fees": "₹5,50,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Business Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Marketing Executive",
+        "avgSalary": "₹3 – ₹6 LPA"
+      }
+    ],
+    "entranceExams": [
+      "IPMAT",
+      "SET",
+      "NPAT",
+      "CUET",
+      "DU JAT"
+    ],
+    "syllabus": [
+      "Year 1: Principles of Management, Business Communication, Financial Accounting",
+      "Year 2: Marketing Management, HR Management, Business Law, Operations Management",
+      "Year 3: Strategic Management, Entrepreneurship, International Business, Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Is BBA necessary for MBA?",
+        "a": "No, MBA accepts graduates from any field. However, BBA gives a strong foundation."
+      }
+    ]
+  },
+  {
+    "id": "mba",
+    "name": "MBA",
+    "fullForm": "Master of Business Administration",
+    "category": "Management",
+    "icon": "fa-solid fa-chart-line",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "Bachelor's degree in any discipline, minimum 50%",
+    "admissionProcess": "CAT / MAT / XAT / GMAT score + GD/PI rounds",
+    "avgFees": "₹1,00,000 – ₹25,00,000/year",
+    "avgSalary": "₹8 – ₹30 LPA",
+    "popular": true,
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Logistics & SCM",
+      "Human Resources",
+      "Digital Marketing",
+      "Business Analytics"
+    ],
+    "skills": [
+      "Strategic Leadership",
+      "Networking",
+      "Risk Management",
+      "Negotiation",
+      "Financial Forecasting"
+    ],
+    "description": "MBA is the most sought-after postgraduate management degree globally. It covers strategy, finance, marketing, operations, and leadership.",
+    "highlights": [
+      "Highest ROI postgraduate degree",
+      "Average placements at top B-schools exceed ₹20 LPA",
+      "Global career opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "IIM Bangalore",
+        "location": "Bangalore, KA",
+        "fees": "₹24,50,000/year"
+      },
+      {
+        "name": "IIM Ahmedabad",
+        "location": "Ahmedabad, GJ",
+        "fees": "₹23,00,000/year"
+      },
+      {
+        "name": "IIT Madras (DoMS)",
+        "location": "Chennai, TN",
+        "fees": "₹10,00,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Management Consultant",
+        "avgSalary": "₹15 – ₹35 LPA"
+      },
+      {
+        "role": "Product Manager",
+        "avgSalary": "₹12 – ₹30 LPA"
+      },
+      {
+        "role": "Investment Banker",
+        "avgSalary": "₹15 – ₹50 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CAT",
+      "XAT",
+      "MAT",
+      "CMAT",
+      "GMAT",
+      "TANCET"
+    ],
+    "syllabus": [
+      "Year 1: Organizational Behaviour, Financial Management, Marketing, Economics, Quantitative Methods",
+      "Year 2: Specialization electives, Summer internship, Capstone project"
+    ],
+    "faqs": [
+      {
+        "q": "What is the best entrance exam for MBA?",
+        "a": "CAT is the most widely accepted exam for top B-schools like IIMs."
+      }
+    ]
+  },
+  {
+    "id": "pgdm",
+    "name": "PGDM",
+    "fullForm": "Post Graduate Diploma in Management",
+    "category": "Management",
+    "icon": "fa-solid fa-chart-bar",
+    "duration": "2 Years",
+    "level": "Postgraduate Diploma",
+    "eligibility": "Bachelor's degree (any discipline) + Work experience (preferred), minimum 50%",
+    "admissionProcess": "CAT / XAT / GMAT / MAT score + GD/PI",
+    "avgFees": "₹5,00,000 – ₹20,00,000 (total)",
+    "avgSalary": "₹8 – ₹30 LPA",
+    "popular": true,
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Operations",
+      "HR",
+      "Business Analytics",
+      "Supply Chain Management",
+      "International Business"
+    ],
+    "skills": [
+      "Leadership",
+      "Strategic Thinking",
+      "Financial Analysis",
+      "Marketing Analytics",
+      "Team Management"
+    ],
+    "description": "PGDM is an industry-oriented postgraduate diploma equivalent to MBA, offered by autonomous B-schools approved by AICTE. It is more industry-focused and frequently updated compared to MBA.",
+    "highlights": [
+      "Equivalent to MBA for employment purposes",
+      "More industry-oriented curriculum",
+      "Offered by top B-schools like IIM Indore",
+      "Strong placement networks"
+    ],
+    "topColleges": [
+      {
+        "name": "IIM Indore (PGDM)",
+        "location": "Indore, MP",
+        "fees": "₹20,00,000 (total)"
+      },
+      {
+        "name": "MDI Gurgaon",
+        "location": "Gurgaon, HR",
+        "fees": "₹22,00,000 (total)"
+      },
+      {
+        "name": "IMT Ghaziabad",
+        "location": "Ghaziabad, UP",
+        "fees": "₹16,00,000 (total)"
+      },
+      {
+        "name": "Great Lakes Institute of Management",
+        "location": "Chennai, TN",
+        "fees": "₹18,00,000 (total)"
+      },
+      {
+        "name": "IFMR GSB (Krea University)",
+        "location": "Chennai, TN",
+        "fees": "₹14,00,000 (total)"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Business Development Manager",
+        "avgSalary": "₹10 – ₹25 LPA"
+      },
+      {
+        "role": "Marketing Manager",
+        "avgSalary": "₹10 – ₹20 LPA"
+      },
+      {
+        "role": "Operations Manager",
+        "avgSalary": "₹8 – ₹18 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CAT",
+      "XAT",
+      "GMAT",
+      "MAT",
+      "CMAT"
+    ],
+    "syllabus": [
+      "Year 1: Organizational Behaviour, Financial Management, Marketing, Quantitative Methods, Economics, Operations",
+      "Year 2: Specialization electives, Summer internship report, Live projects, Leadership Development"
+    ],
+    "faqs": [
+      {
+        "q": "Is PGDM better than MBA?",
+        "a": "PGDM from autonomous schools is more industry-updated. Both are equivalent for jobs."
+      }
+    ]
+  }
+]

@@ -42,7 +42,7 @@
 
 /* ── Hero Banner ── */
 .compare__hero {
-  padding: 140px 0 60px;
+  padding: 160px 0 60px;
   text-align: center;
   background: linear-gradient(175deg, rgba(95, 45, 237, 0.05) 0%, rgba(242, 39, 126, 0.02) 100%);
   position: relative;
@@ -290,3 +290,8 @@
   .compare__label__col { width: 180px; }
   .compare__hero h1 { font-size: 32px; }
 }
+
+/* Global Mobile Header Overlap Fix */
+@media (max-width: 991px) { .compare__hero { padding-top: 110px !important; } }
+@media (max-width: 768px) { .compare__hero { padding-top: 100px !important; } }
+@media (max-width: 576px) { .compare__hero { padding-top: 90px !important; } }

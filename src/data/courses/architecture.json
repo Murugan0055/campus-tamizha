@@ -1,0 +1,196 @@
+[
+  {
+    "id": "barch",
+    "name": "B.Arch",
+    "fullForm": "Bachelor of Architecture",
+    "category": "Architecture",
+    "icon": "fa-solid fa-building-columns",
+    "duration": "5 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Mathematics, minimum 50%; NATA or JEE Paper 2 qualified",
+    "admissionProcess": "NATA score / JEE Paper 2 / State-level entrance exams",
+    "avgFees": "₹50,000 – ₹5,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Urban Design",
+      "Interior Architecture",
+      "Landscape Architecture",
+      "Sustainable Design",
+      "Heritage Conservation"
+    ],
+    "skills": [
+      "AutoCAD",
+      "3D Modeling",
+      "Sketching",
+      "Structural Analysis",
+      "Urban Planning"
+    ],
+    "description": "B.Arch is a five-year professional degree that trains students in architectural design, structural systems, urban planning, and building technology. Graduates can work as licensed architects, urban planners, or interior designers.",
+    "highlights": [
+      "Only professional degree for licensed architects",
+      "Council of Architecture (CoA) regulated",
+      "Growing opportunities in smart city projects",
+      "Scope in interior design, urban planning, and real estate",
+      "Freelance and entrepreneurship potential"
+    ],
+    "topColleges": [
+      {
+        "name": "School of Planning and Architecture (SPA)",
+        "location": "New Delhi",
+        "fees": "₹50,000/year"
+      },
+      {
+        "name": "IIT Roorkee (Arch)",
+        "location": "Roorkee, UK",
+        "fees": "₹2,00,000/year"
+      },
+      {
+        "name": "CEPT University",
+        "location": "Ahmedabad, GJ",
+        "fees": "₹2,50,000/year"
+      },
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Sathyabama Institute",
+        "location": "Chennai, TN",
+        "fees": "₹1,80,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Architect",
+        "avgSalary": "₹4 – ₹12 LPA"
+      },
+      {
+        "role": "Urban Planner",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Interior Designer",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Landscape Architect",
+        "avgSalary": "₹4 – ₹9 LPA"
+      },
+      {
+        "role": "Real Estate Developer",
+        "avgSalary": "₹6 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NATA",
+      "JEE Paper 2",
+      "State-level entrance exams"
+    ],
+    "syllabus": [
+      "Year 1: Architectural Drawing, Building Construction, History of Architecture, Design Studio",
+      "Year 2: Structural Systems, Environmental Science, Design Studio II, Site Planning",
+      "Year 3: Urban Design, Building Services, Architectural Theory, Design Studio III",
+      "Year 4: Advanced Design, Professional Practice, Electives, Design Studio IV",
+      "Year 5: Thesis Project, Internship, Dissertation"
+    ],
+    "faqs": [
+      {
+        "q": "What is NATA?",
+        "a": "NATA (National Aptitude Test in Architecture) is the primary entrance exam for B.Arch conducted by the Council of Architecture."
+      },
+      {
+        "q": "Can I do B.Arch without Maths in 12th?",
+        "a": "No, Mathematics is compulsory in 12th grade for B.Arch admission."
+      }
+    ]
+  },
+  {
+    "id": "bplan",
+    "name": "B.Plan",
+    "fullForm": "Bachelor of Planning",
+    "category": "Architecture",
+    "icon": "fa-solid fa-city",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with Mathematics, minimum 50%; JEE Main Paper 2B",
+    "admissionProcess": "JEE Main Paper 2B / State entrance / NATA",
+    "avgFees": "₹50,000 – ₹3,00,000/year",
+    "avgSalary": "₹4 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Urban and Regional Planning",
+      "Transport Planning",
+      "Environmental Planning",
+      "Rural Planning",
+      "Housing Planning"
+    ],
+    "skills": [
+      "GIS & Remote Sensing",
+      "AutoCAD",
+      "Urban Design",
+      "Policy Analysis",
+      "Land Use Planning"
+    ],
+    "description": "B.Plan is a four-year undergraduate program in urban and regional planning covering land use, transportation, housing, and environmental planning.",
+    "highlights": [
+      "Growing demand in Smart City projects",
+      "Government planning departments (CMDA, DTCP)",
+      "Opportunities in real estate and infrastructure consulting"
+    ],
+    "topColleges": [
+      {
+        "name": "School of Planning and Architecture (SPA)",
+        "location": "New Delhi",
+        "fees": "₹50,000/year"
+      },
+      {
+        "name": "IIT Kharagpur",
+        "location": "Kharagpur, WB",
+        "fees": "₹2,00,000/year"
+      },
+      {
+        "name": "NIT Calicut",
+        "location": "Kozhikode, KL",
+        "fees": "₹1,50,000/year"
+      },
+      {
+        "name": "Anna University (Planning)",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Urban Planner (Govt.)",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "GIS Analyst",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Infrastructure Consultant",
+        "avgSalary": "₹6 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "JEE Main Paper 2B",
+      "NATA",
+      "State Planning Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Physical Planning, Drawing, Social Science, Planning History",
+      "Year 2: Urban Design, Transport Planning, GIS, Environmental Studies",
+      "Year 3: Housing, Regional Planning, Electives, Studio",
+      "Year 4: Thesis, Internship, Urban Policy"
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between B.Plan and B.Arch?",
+        "a": "B.Arch focuses on building design; B.Plan focuses on city and region-level planning."
+      }
+    ]
+  }
+]

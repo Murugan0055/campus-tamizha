@@ -1,0 +1,159 @@
+[
+  {
+    "id": "bsc-agri",
+    "name": "B.Sc Agriculture",
+    "fullForm": "Bachelor of Science in Agriculture",
+    "category": "Agriculture",
+    "icon": "fa-solid fa-seedling",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB/PCM or Agriculture, minimum 50%",
+    "admissionProcess": "State-level entrance (TNAU) / ICAR AIEEA / Merit",
+    "avgFees": "₹10,000 – ₹1,50,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": false,
+    "specializations": [
+      "Crop Science",
+      "Agribusiness Management",
+      "Horticulture",
+      "Soil Science"
+    ],
+    "skills": [
+      "Plant Pathology",
+      "Farm Management",
+      "Agricultural Economics",
+      "Modern Irrigation"
+    ],
+    "description": "B.Sc Agriculture is a four-year program covering crop science, horticulture, soil science, agricultural engineering, and agribusiness.",
+    "highlights": [
+      "Essential for India's agricultural sector",
+      "Government job opportunities (NABARD, FCI, ICAR)",
+      "Scope in agritech startups"
+    ],
+    "topColleges": [
+      {
+        "name": "TNAU (Tamil Nadu Agricultural University)",
+        "location": "Coimbatore, TN",
+        "fees": "₹12,500/year"
+      },
+      {
+        "name": "IARI (Pusa)",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Agricultural Officer (Govt.)",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Agronomist",
+        "avgSalary": "₹3 – ₹7 LPA"
+      },
+      {
+        "role": "Agricultural Scientist (ICAR)",
+        "avgSalary": "₹7 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "TNAU Entrance",
+      "ICAR AIEEA",
+      "State CET"
+    ],
+    "syllabus": [
+      "Year 1: Fundamentals of Agriculture, Botany, Chemistry, Agronomy, Soil Science",
+      "Year 2: Crop Production, Entomology, Plant Pathology, Genetics",
+      "Year 3: Animal Husbandry, Horticulture, Agricultural Economics",
+      "Year 4: Agribusiness Management, Advanced electives, Village attachment, Project work"
+    ],
+    "faqs": [
+      {
+        "q": "Is B.Sc Agriculture a good career option?",
+        "a": "Yes, with India's focus on agricultural modernization and agritech, there are growing opportunities."
+      }
+    ]
+  },
+  {
+    "id": "bsc-forestry",
+    "name": "B.Sc Forestry",
+    "fullForm": "Bachelor of Science in Forestry",
+    "category": "Agriculture",
+    "icon": "fa-solid fa-tree",
+    "duration": "4 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 with PCB or Agriculture, minimum 50%; ICAR / State entrance",
+    "admissionProcess": "ICAR AIEEA / State Forestry Entrance / Merit",
+    "avgFees": "₹10,000 – ₹1,00,000/year",
+    "avgSalary": "₹3 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Silviculture",
+      "Forest Management",
+      "Wildlife Management",
+      "Agroforestry",
+      "Forest Products"
+    ],
+    "skills": [
+      "Forest Surveying",
+      "Wildlife Conservation",
+      "GIS & Remote Sensing",
+      "Forest Policy"
+    ],
+    "description": "B.Sc Forestry is a four-year program covering forest ecology, silviculture, wildlife management, and forest policy. Graduates work in forest departments and conservation organizations.",
+    "highlights": [
+      "Gateway to Indian Forest Service (IFS) via UPSC",
+      "Range Forest Officer (RFO) eligibility",
+      "Growing conservation and eco-tourism opportunities",
+      "ICAR-recognized degree"
+    ],
+    "topColleges": [
+      {
+        "name": "TNAU Forestry College",
+        "location": "Mettupalayam, TN",
+        "fees": "₹12,500/year"
+      },
+      {
+        "name": "Forest Research Institute (FRI)",
+        "location": "Dehradun, UK",
+        "fees": "₹20,000/year"
+      },
+      {
+        "name": "Kerala Agricultural University (Forestry)",
+        "location": "Thrissur, KL",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Forest Guard / Range Officer",
+        "avgSalary": "₹3.5 – ₹8 LPA"
+      },
+      {
+        "role": "Wildlife Biologist",
+        "avgSalary": "₹4 – ₹10 LPA"
+      },
+      {
+        "role": "Environmental Consultant",
+        "avgSalary": "₹4 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "ICAR AIEEA",
+      "State Forestry Entrance",
+      "TNAU Entrance"
+    ],
+    "syllabus": [
+      "Year 1: Forest Botany, Ecology, Soil Science, Silviculture",
+      "Year 2: Forest Mensuration, Wildlife, Wood Technology",
+      "Year 3: Forest Policy, Agroforestry, Forest Economics",
+      "Year 4: Extension, Field Training, Internship, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can B.Sc Forestry graduates appear for IFS?",
+        "a": "Yes, B.Sc Forestry (or related subjects) qualifies for UPSC Indian Forest Service exam."
+      }
+    ]
+  }
+]

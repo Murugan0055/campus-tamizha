@@ -1,0 +1,237 @@
+[
+  {
+    "id": "ca",
+    "name": "CA",
+    "fullForm": "Chartered Accountancy",
+    "category": "Professional / Commerce",
+    "icon": "fa-solid fa-calculator",
+    "duration": "3 – 5 Years (varies)",
+    "level": "Professional Certification",
+    "eligibility": "10+2 / Graduation (Foundation route or Direct Entry)",
+    "admissionProcess": "ICAI Foundation / Direct Entry after Graduation",
+    "avgFees": "₹30,000 – ₹1,00,000 (total ICAI fees)",
+    "avgSalary": "₹7 – ₹30 LPA",
+    "popular": true,
+    "specializations": [
+      "Audit & Assurance",
+      "Taxation (Direct & Indirect)",
+      "Corporate Finance",
+      "Management Accounting",
+      "Forensic Accounting"
+    ],
+    "skills": [
+      "Financial Reporting",
+      "Tax Planning",
+      "Audit Procedures",
+      "Company Law",
+      "GST & Income Tax"
+    ],
+    "description": "CA (Chartered Accountancy) is India's most prestigious professional accounting qualification, awarded by the Institute of Chartered Accountants of India (ICAI). It consists of three levels: Foundation, Intermediate, and Final.",
+    "highlights": [
+      "Most respected finance qualification in India",
+      "Global recognition – ICAI is one of the world's largest accounting bodies",
+      "Average salary ₹7-15 LPA for fresh CAs; Big4 firms offer ₹15-30 LPA",
+      "Can practice independently as a Chartered Accountant",
+      "MNC, Big4, government, and PSU opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "ICAI (Institute of Chartered Accountants of India)",
+        "location": "Pan-India",
+        "fees": "₹30,000 (Foundation to Final)"
+      },
+      {
+        "name": "ICAI Regional Office Chennai",
+        "location": "Chennai, TN",
+        "fees": "₹30,000"
+      },
+      {
+        "name": "ICAI Regional Office Coimbatore",
+        "location": "Coimbatore, TN",
+        "fees": "₹30,000"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Chartered Accountant (Big4)",
+        "avgSalary": "₹12 – ₹30 LPA"
+      },
+      {
+        "role": "Finance Manager",
+        "avgSalary": "₹8 – ₹20 LPA"
+      },
+      {
+        "role": "Tax Consultant",
+        "avgSalary": "₹5 – ₹15 LPA"
+      },
+      {
+        "role": "Internal Auditor",
+        "avgSalary": "₹6 – ₹18 LPA"
+      },
+      {
+        "role": "CFO (with experience)",
+        "avgSalary": "₹30 – ₹1 Crore+ LPA"
+      }
+    ],
+    "entranceExams": [
+      "CA Foundation",
+      "CA Intermediate",
+      "CA Final"
+    ],
+    "syllabus": [
+      "Foundation: Principles of Accounting, Business Laws, Quantitative Aptitude, Business Economics",
+      "Intermediate: Advanced Accounting, Corporate Laws, Cost Management, Taxation (GST + Income Tax), Audit",
+      "Final: Financial Reporting (Ind AS/IFRS), Strategic Management, Advanced Audit, Direct Tax, Indirect Tax, Risk Management",
+      "Articleship: 3 years mandatory practical training under a CA firm"
+    ],
+    "faqs": [
+      {
+        "q": "How long does it take to become a CA?",
+        "a": "Minimum 3-4 years after 12th (Foundation to Final + Articleship)."
+      },
+      {
+        "q": "What is the CA pass rate?",
+        "a": "CA Final pass rate is typically 10-20%, making it one of India's toughest exams."
+      }
+    ]
+  },
+  {
+    "id": "cma",
+    "name": "CMA",
+    "fullForm": "Cost and Management Accountancy",
+    "category": "Professional / Commerce",
+    "icon": "fa-solid fa-coins",
+    "duration": "3 – 4 Years",
+    "level": "Professional Certification",
+    "eligibility": "10+2 / Graduation (Foundation / Direct Entry)",
+    "admissionProcess": "ICMAI Foundation / Direct Entry",
+    "avgFees": "₹20,000 – ₹50,000 (total ICMAI fees)",
+    "avgSalary": "₹5 – ₹18 LPA",
+    "popular": false,
+    "specializations": [
+      "Cost Audit",
+      "Management Accounting",
+      "Financial Analysis",
+      "Industrial Finance"
+    ],
+    "skills": [
+      "Cost Accounting",
+      "Budget Management",
+      "Cost Audit",
+      "MIS Reports"
+    ],
+    "description": "CMA (Cost and Management Accountant) is a professional qualification by ICMAI focusing on cost accounting, financial management, and management accounting for manufacturing and services industries.",
+    "highlights": [
+      "Recognized for Cost Audit under Companies Act",
+      "Strong demand in manufacturing companies",
+      "Easier than CA with good salary prospects",
+      "Government, PSU, and private sector opportunities"
+    ],
+    "topColleges": [
+      {
+        "name": "ICMAI (Institute of Cost Accountants of India)",
+        "location": "Pan-India",
+        "fees": "₹20,000"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Cost Accountant",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Financial Analyst",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Management Consultant",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CMA Foundation",
+      "CMA Intermediate",
+      "CMA Final"
+    ],
+    "syllabus": [
+      "Foundation: Fundamentals of Accounting, Business Laws, Economics",
+      "Intermediate: Cost Accounting, Operations Management, Company Accounts, Tax Laws",
+      "Final: Corporate Laws, Strategic Finance, Cost Audit, Management Accounting"
+    ],
+    "faqs": [
+      {
+        "q": "Is CMA better than CA?",
+        "a": "CA has broader scope; CMA is better for manufacturing and cost management roles."
+      }
+    ]
+  },
+  {
+    "id": "cs",
+    "name": "CS",
+    "fullForm": "Company Secretary",
+    "category": "Professional / Commerce",
+    "icon": "fa-solid fa-file-contract",
+    "duration": "2 – 4 Years",
+    "level": "Professional Certification",
+    "eligibility": "10+2 / Graduation",
+    "admissionProcess": "ICSI Foundation / Executive route",
+    "avgFees": "₹15,000 – ₹30,000 (total ICSI fees)",
+    "avgSalary": "₹5 – ₹15 LPA",
+    "popular": false,
+    "specializations": [
+      "Corporate Governance",
+      "Securities Law",
+      "Corporate Law",
+      "SEBI Compliance"
+    ],
+    "skills": [
+      "Corporate Law",
+      "Compliance Management",
+      "Board Management",
+      "SEBI Regulations"
+    ],
+    "description": "CS (Company Secretary) is a professional qualification by ICSI for corporate governance, secretarial practice, and compliance management. CS professionals are mandatory for all listed companies.",
+    "highlights": [
+      "Mandatory in listed companies",
+      "Growing demand due to regulatory compliance",
+      "Can practice as a Company Secretary in Practice (CSP)"
+    ],
+    "topColleges": [
+      {
+        "name": "ICSI (Institute of Company Secretaries of India)",
+        "location": "Pan-India",
+        "fees": "₹15,000"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Company Secretary",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Compliance Officer",
+        "avgSalary": "₹5 – ₹12 LPA"
+      },
+      {
+        "role": "Legal Manager",
+        "avgSalary": "₹8 – ₹18 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CS Foundation",
+      "CS Executive",
+      "CS Professional"
+    ],
+    "syllabus": [
+      "Foundation: Business Environment, Business Management, Accounting",
+      "Executive: Company Law, SEBI Regulations, Tax Laws, Economic Laws",
+      "Professional: Advanced Company Law, Governance, Secretarial Audit, Arbitration"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do CS while pursuing graduation?",
+        "a": "Yes, many students pursue CS alongside B.Com or BBA."
+      }
+    ]
+  }
+]

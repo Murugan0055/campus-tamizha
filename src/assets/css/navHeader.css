@@ -53,7 +53,7 @@
   font-weight: 600;
   color: var(--blackColor);
   text-decoration: none;
-  padding: 8px 0;
+  padding: 12px 0;
   transition: color 0.3s ease;
   font-family: var(--bodyFont);
 }
@@ -62,7 +62,7 @@
 .headerarea__main__menu nav ul li a::after {
   content: '';
   position: absolute;
-  bottom: 0;
+  bottom: 6px;
   left: 0;
   width: 0;
   height: 2px;
@@ -242,6 +242,23 @@
 }
 
 /* ── Responsive Spacing Fixes ── */
+@media (max-width: 1200px) {
+  .headerarea {
+    background: #ffffff !important;
+    padding: 20px 0 !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .headerarea__main__menu nav ul {
+    gap: 15px !important;
+  }
+
+  .headerarea__main__menu nav ul li a {
+    font-size: 14px !important;
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 991px) {
   .desktop__menu__wrapper {
     display: none !important;

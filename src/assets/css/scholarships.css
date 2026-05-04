@@ -12,7 +12,7 @@
 /* ── Hero Section ── */
 .schol__hero {
   position: relative;
-  padding: 140px 20px 80px;
+  padding: 160px 20px 80px;
   background: linear-gradient(135deg, rgba(95, 45, 237, 0.08), rgba(242, 39, 126, 0.05));
   border-bottom: 1px solid rgba(95, 45, 237, 0.1);
   overflow: hidden;
@@ -324,6 +324,10 @@
 
 /* Responsiveness */
 @media (max-width: 768px) {
+  .cp__section {
+    padding: 100px 0 60px;
+  }
+
   .schol__hero {
     padding: 120px 20px 60px;
   }
@@ -357,3 +361,8 @@
     justify-content: center;
   }
 }
+
+/* Global Mobile Header Overlap Fix */
+@media (max-width: 991px) { .schol__hero { padding-top: 110px !important; } }
+@media (max-width: 768px) { .schol__hero { padding-top: 100px !important; } }
+@media (max-width: 576px) { .schol__hero { padding-top: 90px !important; } }

@@ -41,7 +41,7 @@
 
 /* ── Hero ── */
 .cd__hero {
-  padding: 110px 0 30px;
+  padding: 160px 0 30px;
   background: linear-gradient(175deg, #f8f6ff 0%, #f0ecff 50%, transparent 100%);
   position: relative;
   z-index: 1;
@@ -1247,3 +1247,8 @@
     gap: 8px;
   }
 }
+
+/* Global Mobile Header Overlap Fix */
+@media (max-width: 991px) { .cd__hero { padding-top: 110px !important; } }
+@media (max-width: 768px) { .cd__hero { padding-top: 100px !important; } }
+@media (max-width: 576px) { .cd__hero { padding-top: 90px !important; } }

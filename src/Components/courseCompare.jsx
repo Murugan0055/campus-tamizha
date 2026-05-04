@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import coursesData from '../data/coursesData.json';
+import coursesData from '../data/courses';
 import '../assets/css/courseCompare.css';
 
 export default function CourseCompare() {

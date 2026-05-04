@@ -1,0 +1,151 @@
+[
+  {
+    "id": "bcom",
+    "name": "B.Com",
+    "fullForm": "Bachelor of Commerce",
+    "category": "Commerce",
+    "icon": "fa-solid fa-indian-rupee-sign",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream (Commerce preferred), minimum 50%",
+    "admissionProcess": "Merit-based / CUET for central universities",
+    "avgFees": "₹10,000 – ₹3,00,000/year",
+    "avgSalary": "₹3 – ₹6 LPA",
+    "popular": true,
+    "specializations": [
+      "Accounting & Finance",
+      "Banking & Insurance",
+      "Taxation",
+      "Marketing",
+      "International Business"
+    ],
+    "skills": [
+      "Accounting",
+      "Financial Literacy",
+      "Taxation Principles",
+      "Auditing",
+      "Business Math"
+    ],
+    "description": "B.Com is a three-year undergraduate program covering accounting, economics, taxation, business law, and financial management.",
+    "highlights": [
+      "Foundation for CA, ICWA, CS certifications",
+      "Wide career options in banking, finance, accounting",
+      "Low fees in government colleges"
+    ],
+    "topColleges": [
+      {
+        "name": "SRCC (Shri Ram College of Commerce)",
+        "location": "New Delhi",
+        "fees": "₹28,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "PSG College of Arts & Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹25,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Accountant",
+        "avgSalary": "₹3 – ₹5 LPA"
+      },
+      {
+        "role": "Tax Consultant",
+        "avgSalary": "₹4 – ₹8 LPA"
+      },
+      {
+        "role": "Financial Analyst",
+        "avgSalary": "₹5 – ₹10 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "IPU CET",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: Financial Accounting, Business Economics, Business Law, Business Communication",
+      "Year 2: Corporate Accounting, Cost Accounting, Taxation (Income Tax), Business Statistics",
+      "Year 3: Auditing, Management Accounting, Financial Management, Project / Internship"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do CA while doing B.Com?",
+        "a": "Yes, many students pursue CA alongside B.Com. It's one of the most common combinations in India."
+      }
+    ]
+  },
+  {
+    "id": "mcom",
+    "name": "M.Com",
+    "fullForm": "Master of Commerce",
+    "category": "Commerce",
+    "icon": "fa-solid fa-chart-pie",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "B.Com or equivalent with minimum 50%",
+    "admissionProcess": "Merit-based / University entrance exam",
+    "avgFees": "₹5,000 – ₹1,50,000/year",
+    "avgSalary": "₹4 – ₹8 LPA",
+    "popular": false,
+    "specializations": [
+      "Investment Banking",
+      "Corporate Finance",
+      "Advanced Taxation",
+      "Banking Management"
+    ],
+    "skills": [
+      "Advanced Financial Analysis",
+      "Investment Research",
+      "Strategic Management"
+    ],
+    "description": "M.Com is a postgraduate program that deepens knowledge in commerce, accounting, taxation, and finance.",
+    "highlights": [
+      "Essential for NET/SET and teaching careers",
+      "Advanced finance and accounting knowledge",
+      "Low cost in government universities"
+    ],
+    "topColleges": [
+      {
+        "name": "Madras University",
+        "location": "Chennai, TN",
+        "fees": "₹8,000/year"
+      },
+      {
+        "name": "Delhi School of Economics",
+        "location": "New Delhi",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Assistant Professor",
+        "avgSalary": "₹5 – ₹10 LPA"
+      },
+      {
+        "role": "Financial Controller",
+        "avgSalary": "₹8 – ₹15 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET PG",
+      "TANCET",
+      "University-specific exams"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Accounting, Managerial Economics, Research Methodology",
+      "Year 2: Strategic Management, International Finance, Electives, Dissertation"
+    ],
+    "faqs": [
+      {
+        "q": "Is M.Com better than MBA?",
+        "a": "M.Com suits academic/accounting careers; MBA is better for managerial and corporate roles."
+      }
+    ]
+  }
+]

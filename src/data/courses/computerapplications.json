@@ -1,0 +1,159 @@
+[
+  {
+    "id": "bca",
+    "name": "BCA",
+    "fullForm": "Bachelor of Computer Applications",
+    "category": "Computer Applications",
+    "icon": "fa-solid fa-laptop-code",
+    "duration": "3 Years",
+    "level": "Undergraduate",
+    "eligibility": "10+2 in any stream (Maths in 12th preferred), minimum 50%",
+    "admissionProcess": "Merit-based / University entrance exams",
+    "avgFees": "₹20,000 – ₹2,50,000/year",
+    "avgSalary": "₹3 – ₹7 LPA",
+    "popular": true,
+    "specializations": [
+      "Web Development",
+      "App Development",
+      "Cloud Computing",
+      "Database Management"
+    ],
+    "skills": [
+      "Programming",
+      "Logic Building",
+      "Database Management",
+      "UI/UX Awareness"
+    ],
+    "description": "BCA is a three-year program focused on computer applications, programming, software development, and web technologies.",
+    "highlights": [
+      "IT career without engineering entrance exam",
+      "Gateway to MCA for advanced IT roles",
+      "Growing demand for web/app developers"
+    ],
+    "topColleges": [
+      {
+        "name": "Christ University",
+        "location": "Bangalore, KA",
+        "fees": "₹2,25,000/year"
+      },
+      {
+        "name": "Loyola College",
+        "location": "Chennai, TN",
+        "fees": "₹40,000/year"
+      },
+      {
+        "name": "PSG College of Arts & Science",
+        "location": "Coimbatore, TN",
+        "fees": "₹30,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Software Developer",
+        "avgSalary": "₹3.5 – ₹7 LPA"
+      },
+      {
+        "role": "Web Developer",
+        "avgSalary": "₹3 – ₹6 LPA"
+      },
+      {
+        "role": "Database Administrator",
+        "avgSalary": "₹4 – ₹8 LPA"
+      }
+    ],
+    "entranceExams": [
+      "CUET",
+      "IPU CET",
+      "AIMA UGAT",
+      "State-level merit"
+    ],
+    "syllabus": [
+      "Year 1: C Programming, Mathematics, Digital Electronics, PC Software",
+      "Year 2: Data Structures, Java, DBMS (SQL), Operating Systems, Computer Networks",
+      "Year 3: Python, Software Engineering, Cloud Computing, Electives, Project"
+    ],
+    "faqs": [
+      {
+        "q": "Can I do MCA after BCA?",
+        "a": "Yes, BCA + MCA is a popular combination equivalent to B.Tech in IT roles."
+      }
+    ]
+  },
+  {
+    "id": "mca",
+    "name": "MCA",
+    "fullForm": "Master of Computer Applications",
+    "category": "Computer Applications",
+    "icon": "fa-solid fa-code",
+    "duration": "2 Years",
+    "level": "Postgraduate",
+    "eligibility": "BCA / B.Sc (CS/IT) / Any degree with Mathematics, minimum 50%",
+    "admissionProcess": "NIMCET / TANCET / University entrance exams",
+    "avgFees": "₹25,000 – ₹3,00,000/year",
+    "avgSalary": "₹5 – ₹12 LPA",
+    "popular": false,
+    "specializations": [
+      "Artificial Intelligence",
+      "Cyber Security",
+      "Full Stack Development",
+      "Mobile Computing"
+    ],
+    "skills": [
+      "Advanced Programming",
+      "System Architecture",
+      "Agile Management"
+    ],
+    "description": "MCA is a two-year postgraduate program providing advanced knowledge in software development, AI/ML, cloud computing, and system design.",
+    "highlights": [
+      "Equivalent to M.Tech for IT roles",
+      "Specializations in AI, ML, Cloud, Cybersecurity"
+    ],
+    "topColleges": [
+      {
+        "name": "NIT Trichy",
+        "location": "Tiruchirappalli, TN",
+        "fees": "₹35,000/year"
+      },
+      {
+        "name": "Anna University",
+        "location": "Chennai, TN",
+        "fees": "₹25,000/year"
+      },
+      {
+        "name": "Bharathiar University",
+        "location": "Coimbatore, TN",
+        "fees": "₹15,000/year"
+      }
+    ],
+    "jobOpportunities": [
+      {
+        "role": "Senior Software Developer",
+        "avgSalary": "₹6 – ₹15 LPA"
+      },
+      {
+        "role": "Cloud Architect",
+        "avgSalary": "₹10 – ₹25 LPA"
+      },
+      {
+        "role": "AI/ML Engineer",
+        "avgSalary": "₹8 – ₹20 LPA"
+      }
+    ],
+    "entranceExams": [
+      "NIMCET",
+      "TANCET",
+      "CUET PG",
+      "MAH MCA CET"
+    ],
+    "syllabus": [
+      "Year 1: Advanced Programming (Java/.NET), DBMS, Data Structures, AI, Computer Networks",
+      "Year 2: Cloud Computing, Machine Learning, Electives, Industry internship, Major Project"
+    ],
+    "faqs": [
+      {
+        "q": "Is MCA still relevant in 2025?",
+        "a": "Yes, MCA is highly relevant covering modern topics like AI, Cloud, and Cybersecurity."
+      }
+    ]
+  }
+]

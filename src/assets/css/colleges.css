@@ -69,7 +69,7 @@
 
 /* ── Hero Banner ── */
 .colleges__hero {
-  padding: 130px 0 60px;
+  padding: 160px 0 80px;
   background: linear-gradient(175deg, rgba(95, 45, 237, 0.05) 0%, rgba(242, 39, 126, 0.02) 100%);
   position: relative;
   border-bottom: 1px solid var(--borderColor);
@@ -393,13 +393,7 @@
   border-color: rgba(95, 45, 237, 0.2);
 }
 
-.colleges__card__link {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  color: inherit;
-  text-decoration: none;
-}
+
 
 /* Card Image */
 .colleges__card__img {
@@ -511,31 +505,66 @@
 }
 
 /* Card Footer CTA */
+.colleges__card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  color: inherit;
+  text-decoration: none;
+}
+
 .colleges__card__footer {
-  padding: 16px 24px;
-  background: rgba(95, 45, 237, 0.03);
+  padding: 12px 20px;
+  background: var(--whiteColor);
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 10px;
   border-top: 1px solid var(--borderColor);
+  margin-top: auto;
+}
+
+.colleges__card__btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
   font-weight: 700;
-  color: var(--primaryColor);
-  font-size: 14px;
+  text-decoration: none;
   transition: all 0.3s;
+  cursor: pointer;
 }
 
-.colleges__card__footer i {
-  margin-left: 8px;
-  transition: transform 0.3s;
-}
-
-.colleges__card:hover .colleges__card__footer {
+.colleges__card__btn--details {
   background: var(--primaryColor);
-  color: #fff;
+  color: #fff !important;
+  box-shadow: 0 4px 12px rgba(95, 45, 237, 0.15);
 }
 
-.colleges__card:hover .colleges__card__footer i {
-  transform: translateX(4px);
+.colleges__card__btn--details:hover {
+  background: #4a21bf;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(95, 45, 237, 0.25);
+}
+
+.colleges__card__btn--web {
+  background: var(--whiteColor);
+  color: var(--primaryColor) !important;
+  border: 1.5px solid var(--primaryColor);
+}
+
+.colleges__card__btn--web:hover {
+  background: var(--primaryColor);
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(95, 45, 237, 0.15);
+}
+
+.colleges__card__btn i {
+  font-size: 11px;
 }
 
 /* ── Empty State ── */
@@ -560,6 +589,10 @@
    Responsive
    ═══════════════════════════════════════ */
 @media (max-width: 991px) {
+  .colleges__hero {
+    padding-top: 140px !important;
+  }
+
   .colleges__hero__grid {
     grid-template-columns: 1fr;
     text-align: center;
@@ -579,6 +612,8 @@
 
   .colleges__hero__stats {
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
   }
 
   .colleges__hero h1 {
@@ -594,20 +629,36 @@
   .colleges__toolbar {
     flex-direction: column;
     align-items: flex-start;
-    gap: 16px;
+    gap: 20px;
+    padding: 20px;
   }
 
   .colleges__toolbar__left {
     width: 100%;
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--borderColor);
   }
 
   .colleges__toolbar__right {
     width: 100%;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 20px;
   }
 
-  .colleges__filter__group select {
-    flex: 1;
+  .colleges__filter__group {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .colleges__custom__dropdown {
+    width: 100%;
+    min-width: 100% !important;
+  }
+
+  .colleges__filter__group label {
+    margin-bottom: 8px;
   }
 }
 
@@ -714,4 +765,207 @@
   text-transform: uppercase;
   letter-spacing: 0.5px;
   margin-left: 4px;
+}
+
+/* ── Load More ── */
+.colleges__loadmore {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  padding-bottom: 20px;
+}
+
+.colleges__loadmore__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 32px;
+  background: var(--whiteColor);
+  border: 2px solid var(--primaryColor);
+  border-radius: 50px;
+  color: var(--primaryColor);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 12px rgba(95, 45, 237, 0.1);
+}
+
+.colleges__loadmore__btn i {
+  font-size: 14px;
+  transition: transform 0.3s;
+}
+
+.colleges__loadmore__btn:hover {
+  background: var(--primaryColor);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(95, 45, 237, 0.25);
+}
+
+.colleges__loadmore__btn:hover i {
+  transform: translateY(3px);
+}
+
+.colleges__loadmore__btn:active {
+  transform: translateY(-1px);
+}
+
+/* ── View Toggle ── */
+.colleges__view__toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bodyBg);
+  padding: 4px;
+  border-radius: 10px;
+  border: 1.5px solid var(--borderColor);
+}
+.colleges__view__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--contentColor);
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.colleges__view__btn:hover {
+  color: var(--primaryColor);
+  background: rgba(95, 45, 237, 0.05);
+}
+.colleges__view__btn.active {
+  background: var(--primaryColor);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(95, 45, 237, 0.25);
+}
+
+/* ── Map View ── */
+.colleges__map__wrapper {
+  margin-top: 10px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--borderColor);
+  background: var(--whiteColor);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+.colleges__leaflet__map {
+  width: 100%;
+  height: 600px;
+  z-index: 1;
+}
+.colleges__map__info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  background: rgba(95, 45, 237, 0.03);
+  border-top: 1px solid var(--borderColor);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--contentColor);
+}
+.colleges__map__info i {
+  color: var(--primaryColor);
+  font-size: 14px;
+}
+
+/* ── Map Popup ── */
+.colleges__popup__content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 200px;
+}
+.colleges__popup__content strong {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--blackColor);
+  font-family: var(--headingFont);
+  line-height: 1.3;
+}
+.colleges__popup__district {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--contentColor);
+}
+.colleges__popup__district i {
+  color: var(--primaryColor);
+  font-size: 11px;
+}
+.colleges__popup__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+.colleges__popup__badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #10b981;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.colleges__popup__badge--cat {
+  background: rgba(95, 45, 237, 0.1);
+  color: var(--primaryColor);
+}
+.colleges__popup__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 6px 14px;
+  background: var(--primaryColor);
+  color: #fff !important;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s;
+  width: fit-content;
+}
+.colleges__popup__link:hover {
+  background: #7c4dff;
+}
+.colleges__popup__link i {
+  font-size: 10px;
+  transition: transform 0.3s;
+}
+.colleges__popup__link:hover i {
+  transform: translateX(3px);
+}
+
+/* Leaflet popup overrides */
+.leaflet-popup-content-wrapper {
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12) !important;
+  padding: 4px !important;
+}
+.leaflet-popup-content {
+  margin: 12px 14px !important;
+  font-family: var(--bodyFont) !important;
+}
+.leaflet-popup-tip {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+@media (max-width: 768px) {
+  .colleges__view__toggle {
+    align-self: flex-end;
+  }
+  .colleges__leaflet__map {
+    height: 400px;
+  }
 }
